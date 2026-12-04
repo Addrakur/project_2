@@ -1,40 +1,70 @@
 [gd_scene format=4 uid="uid://bswti3ik2kxnt"]
 
 [ext_resource type="Script" uid="uid://bnvqoglkbsle4" path="res://worlds/world.gd" id="1_ghtr8"]
-[ext_resource type="Texture2D" uid="uid://csslt33x3txpn" path="res://assets/forest/sky.png" id="2_7mn85"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/sky.png" id="2_7mn85"]
+
 [ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="2_go0av"]
+
 [ext_resource type="PackedScene" uid="uid://b2veygecyn7qe" path="res://screen_manager/screen_manager.tscn" id="3_aqq5l"]
-[ext_resource type="Texture2D" uid="uid://ddun1glula64k" path="res://assets/forest/mountains_3.png" id="3_cby42"]
-[ext_resource type="Texture2D" uid="uid://c4myw8whi44li" path="res://assets/tilesets/forest_background_1.png" id="3_o8xi3"]
-[ext_resource type="Texture2D" uid="uid://2sdrhuuik31r" path="res://assets/forest/mountains_2.png" id="4_epqdx"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/mountains_3.png" id="3_cby42"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/tilesets/forest_background_1.png" id="3_o8xi3"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/mountains_2.png" id="4_epqdx"]
+
 [ext_resource type="PackedScene" uid="uid://bx2l4ln2h5uh" path="res://testes/player.tscn" id="4_f8ene"]
+
 [ext_resource type="PackedScene" uid="uid://c808w8eva3r0w" path="res://screen_manager/screen.tscn" id="4_yfak3"]
-[ext_resource type="Texture2D" uid="uid://bcbxinejiio36" path="res://assets/forest/mountains_1.png" id="5_ctc8y"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/mountains_1.png" id="5_ctc8y"]
+
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="5_tgkf7"]
-[ext_resource type="Texture2D" uid="uid://b6h8j68j8117e" path="res://assets/forest/trees_2.png" id="6_ib2iy"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/trees_2.png" id="6_ib2iy"]
+
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="6_r121x"]
-[ext_resource type="Texture2D" uid="uid://bs87wf6qftf7a" path="res://assets/forest/trees_1.png" id="7_4o5x1"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/trees_1.png" id="7_4o5x1"]
+
 [ext_resource type="PackedScene" uid="uid://cff54k45oxdfx" path="res://testes/fragile_ground.tscn" id="7_6jt6c"]
+
 [ext_resource type="PackedScene" uid="uid://0k4iaeeb2hhh" path="res://componentes/fuel_pickup.tscn" id="7_fag3t"]
-[ext_resource type="Texture2D" uid="uid://cxbvyw32peltm" path="res://assets/forest/tree_1.png" id="8_ib2iy"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/tree_1.png" id="8_ib2iy"]
+
 [ext_resource type="TileSet" uid="uid://pcfudolxen4w" path="res://assets/tilesets/mushroom_tile.tres" id="8_tgkf7"]
+
 [ext_resource type="PackedScene" uid="uid://cckpemnvqsmct" path="res://screen_manager/screen_changer.tscn" id="9_y3abq"]
+
 [ext_resource type="PackedScene" uid="uid://bufx41cujorwi" path="res://componentes/moving_plat.tscn" id="9_y6lqt"]
+
 [ext_resource type="Script" uid="uid://c6q8tsrrnwhev" path="res://screen_manager/screen.gd" id="11_tti22"]
+
 [ext_resource type="PackedScene" uid="uid://sfv4u8eql4q3" path="res://componentes/kill_player_area.tscn" id="12_pngrs"]
+
 [ext_resource type="TileSet" uid="uid://b0nwkdtc1b4pi" path="res://assets/tilesets/stone_tileset.tres" id="16_josvm"]
+
 [ext_resource type="PackedScene" uid="uid://bc0h52fcbkhl2" path="res://componentes/level_select.tscn" id="18_wpuex"]
-[ext_resource type="Texture2D" uid="uid://dny3ct4dkvfm8" path="res://assets/forest/plat_creature.png" id="19_7mn85"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/plat_creature.png" id="19_7mn85"]
+
 [ext_resource type="PackedScene" uid="uid://cwejeh6yahf8j" path="res://componentes/screen_select_button.tscn" id="19_vblt4"]
-[ext_resource type="Texture2D" uid="uid://fbci847out4s" path="res://assets/forest/plat_creature_2.png" id="20_cby42"]
-[ext_resource type="Texture2D" uid="uid://clhjy03c35jly" path="res://assets/forest/moving_enemy.png" id="22_epqdx"]
-[ext_resource type="Texture2D" uid="uid://u1xofxugo8ta" path="res://assets/forest/moving_enemy_small.png" id="23_epqdx"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/plat_creature_2.png" id="20_cby42"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/moving_enemy.png" id="22_epqdx"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/moving_enemy_small.png" id="23_epqdx"]
+
 [ext_resource type="PackedScene" uid="uid://r2goq7l07d0g" path="res://componentes/rotate_object.tscn" id="24_ctc8y"]
+
 [ext_resource type="TileSet" uid="uid://bsl41so0vdc8w" path="res://assets/tilesets/vines_tile_set.tres" id="29_ib2iy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g8a7o"]
 texture = ExtResource("3_o8xi3")
-texture_region_size = Vector2i(32, 32)
+texture_region_size = Vector2i(16, 16)
 1:0/0 = 0
 1:0/0/terrain_set = 0
 1:0/0/terrain = 0
@@ -144,7 +174,7 @@ texture_region_size = Vector2i(32, 32)
 3:3/0/terrains_peering_bit/top_right_corner = 0
 
 [sub_resource type="TileSet" id="TileSet_715fp"]
-tile_size = Vector2i(32, 32)
+tile_size = Vector2i(16, 16)
 terrain_set_0/mode = 0
 terrain_set_0/terrain_0/name = "Terrain 0"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
@@ -155,31 +185,32 @@ script = ExtResource("6_r121x")
 duration = 0.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1pdh2"]
-size = Vector2(2448, 752)
+size = Vector2(1224, 376)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wpuex"]
-size = Vector2(2064, 1264)
+size = Vector2(1032, 632)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vblt4"]
-size = Vector2(1600, 976)
+size = Vector2(800, 488)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gr0id"]
-size = Vector2(2112, 1488)
+size = Vector2(1056, 744)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvxpo"]
-size = Vector2(1776, 1056)
+size = Vector2(888, 528)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k4lyo"]
-size = Vector2(3216, 2016)
+size = Vector2(1608, 1008)
 
 [sub_resource type="Curve2D" id="Curve2D_pngrs"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 10320, -1216, 0, 0, 0, 0, 10720, -1216, 0, 0, 0, 0, 10720, -1936, 0, 0, 0, 0, 11216, -1936)
+"points": PackedVector2Array(0, 0, 0, 0, 5160, -608, 0, 0, 0, 0, 5360, -608, 0, 0, 0, 0, 5360, -968, 0, 0, 0, 0, 5608, -968)
 }
 point_count = 4
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y6lqt"]
-size = Vector2(128, 32)
+size = Vector2(64, 16)
 
 [sub_resource type="Animation" id="Animation_5ymgr"]
 resource_name = "1"
@@ -256,12 +287,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_y6lqt"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 11488, -1920, 0, 0, 0, 0, 11824, -1920, 0, 0, 0, 0, 11824, -1616, 0, 0, 0, 0, 12688, -1616, 0, 0, 0, 0, 12688, -2096)
+"points": PackedVector2Array(0, 0, 0, 0, 5744, -960, 0, 0, 0, 0, 5912, -960, 0, 0, 0, 0, 5912, -808, 0, 0, 0, 0, 6344, -808, 0, 0, 0, 0, 6344, -1048)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tti22"]
-size = Vector2(128, 32)
+size = Vector2(64, 16)
 
 [sub_resource type="Animation" id="Animation_y3abq"]
 resource_name = "1"
@@ -337,7 +369,7 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6gwt"]
-size = Vector2(2368, 1968)
+size = Vector2(1184, 984)
 
 [sub_resource type="Animation" id="Animation_1pdh2"]
 resource_name = "1"
@@ -403,24 +435,26 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_tti22"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 15120, -2288, 0, 0, 0, 0, 15120, -1232, 0, 0, 0, 0, 13680, -1232)
+"points": PackedVector2Array(0, 0, 0, 0, 7560, -1144, 0, 0, 0, 0, 7560, -616, 0, 0, 0, 0, 6840, -616)
 }
 point_count = 3
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y3abq"]
-size = Vector2(224, 32)
+size = Vector2(112, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03hfi"]
-size = Vector2(2224, 1328)
+size = Vector2(1112, 664)
 
 [sub_resource type="Curve2D" id="Curve2D_y3abq"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 16752, -672, 0, 0, 0, 0, 16752, -320)
+"points": PackedVector2Array(0, 0, 0, 0, 8376, -336, 0, 0, 0, 0, 8376, -160)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1pdh2"]
-radius = 50.0
+radius = 25
 
 [sub_resource type="Animation" id="Animation_vblt4"]
 resource_name = "1"
@@ -463,18 +497,20 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_josvm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 16848, -848, 0, 0, 0, 0, 17392, -848)
+"points": PackedVector2Array(0, 0, 0, 0, 8424, -424, 0, 0, 0, 0, 8696, -424)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wpuex"]
-radius = 50.0
+radius = 25
 
 [sub_resource type="Curve2D" id="Curve2D_1pdh2"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 18192, -1232, 0, 0, 0, 0, 18192, -2528)
+"points": PackedVector2Array(0, 0, 0, 0, 9096, -616, 0, 0, 0, 0, 9096, -1264)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="Animation" id="Animation_wvxpo"]
 resource_name = "1"
@@ -516,12 +552,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_wpuex"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 17920, -1120, 0, 0, 0, 0, 17920, -2368, 0, 0, 0, 0, 18592, -2368)
+"points": PackedVector2Array(0, 0, 0, 0, 8960, -560, 0, 0, 0, 0, 8960, -1184, 0, 0, 0, 0, 9296, -1184)
 }
 point_count = 3
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vaq7k"]
-size = Vector2(128, 32)
+size = Vector2(64, 16)
 
 [sub_resource type="Animation" id="Animation_t6gwt"]
 resource_name = "1"
@@ -636,70 +673,75 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_vblt4"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 19264, -2672, 0, 0, 0, 0, 19264, -2480)
+"points": PackedVector2Array(0, 0, 0, 0, 9632, -1336, 0, 0, 0, 0, 9632, -1240)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y3abq"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_gr0id"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 19392, -2672, 0, 0, 0, 0, 19392, -2480)
+"points": PackedVector2Array(0, 0, 0, 0, 9696, -1336, 0, 0, 0, 0, 9696, -1240)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_josvm"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_nif4j"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 19440, -2304, 0, 0, 0, 0, 19664, -2304)
+"points": PackedVector2Array(0, 0, 0, 0, 9720, -1152, 0, 0, 0, 0, 9832, -1152)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vblt4"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_wvxpo"]
 _data = {
-"points": PackedVector2Array(127.776344, -0.5131581, -127.776344, 0.5131581, 19968, -2224, 0.513158, -95.447395, -0.513158, 95.447395, 19840, -2128, -127.776344, 0, 127.776344, 0, 19968, -2032, -1.026316, 95.447395, 1.026316, -95.447395, 20096, -2128, 128.2895, 0.513158, -128.2895, -0.513158, 19968, -2224)
+"points": PackedVector2Array(63.888172, -0.25657905, -63.888172, 0.25657905, 9984, -1112, 0.256579, -47.7236975, -0.256579, 47.7236975, 9920, -1064, -63.888172, 0, 63.888172, 0, 9984, -1016, -0.513158, 47.7236975, 0.513158, -47.7236975, 10048, -1064, 64.14475, 0.256579, -64.14475, -0.256579, 9984, -1112)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gr0id"]
-radius = 16.000128
+radius = 8.000064
 
 [sub_resource type="Curve2D" id="Curve2D_k4lyo"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 20752, -2384, 0, 0, 0, 0, 23168, -2384)
+"points": PackedVector2Array(0, 0, 0, 0, 10376, -1192, 0, 0, 0, 0, 11584, -1192)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_josvm"]
-size = Vector2(1296, 32)
+size = Vector2(648, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_te83i"]
-size = Vector2(1096, 32)
+size = Vector2(548, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03k06"]
-size = Vector2(4864, 32)
+size = Vector2(2432, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5ymgr"]
-size = Vector2(600, 32)
+size = Vector2(300, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_twc1r"]
-size = Vector2(3512, 32)
+size = Vector2(1756, 16)
 
 [node name="world_1" type="Node2D" unique_id=772700506 node_paths=PackedStringArray("player")]
 script = ExtResource("1_ghtr8")
 player = NodePath("objs/player")
-gravity = 120.0
+gravity = 60
 metadata/_custom_type_script = "uid://bnvqoglkbsle4"
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=149902118]
 scroll_scale = Vector2(0, 0)
-repeat_size = Vector2(1608, 0)
+repeat_size = Vector2(804, 0)
 repeat_times = 4
 
 [node name="Sky" type="Sprite2D" parent="Parallax2D" unique_id=1509069319]
@@ -707,7 +749,7 @@ texture = ExtResource("2_7mn85")
 
 [node name="Parallax2D2" type="Parallax2D" parent="." unique_id=449304252]
 scroll_scale = Vector2(0.02, 0.02)
-repeat_size = Vector2(1608, 0)
+repeat_size = Vector2(804, 0)
 repeat_times = 4
 
 [node name="Mountains3" type="Sprite2D" parent="Parallax2D2" unique_id=394348513]
@@ -715,7 +757,7 @@ texture = ExtResource("3_cby42")
 
 [node name="Parallax2D3" type="Parallax2D" parent="." unique_id=538304259]
 scroll_scale = Vector2(0.04, 0.04)
-repeat_size = Vector2(1608, 0)
+repeat_size = Vector2(804, 0)
 repeat_times = 4
 
 [node name="Mountains2" type="Sprite2D" parent="Parallax2D3" unique_id=791075037]
@@ -723,7 +765,7 @@ texture = ExtResource("4_epqdx")
 
 [node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1665422593]
 scroll_scale = Vector2(0.08, 0.08)
-repeat_size = Vector2(1608, 0)
+repeat_size = Vector2(804, 0)
 repeat_times = 4
 
 [node name="Mountains1" type="Sprite2D" parent="Parallax2D4" unique_id=1993445660]
@@ -731,7 +773,7 @@ texture = ExtResource("5_ctc8y")
 
 [node name="Parallax2D5" type="Parallax2D" parent="." unique_id=913293586]
 scroll_scale = Vector2(0.1, 0.1)
-repeat_size = Vector2(1608, 0)
+repeat_size = Vector2(804, 0)
 repeat_times = 4
 
 [node name="Trees2" type="Sprite2D" parent="Parallax2D5" unique_id=1921904831]
@@ -739,25 +781,25 @@ texture = ExtResource("6_ib2iy")
 
 [node name="Parallax2D6" type="Parallax2D" parent="." unique_id=1553273430]
 scroll_scale = Vector2(0.15, 0.15)
-repeat_size = Vector2(1608, 0)
+repeat_size = Vector2(804, 0)
 repeat_times = 4
 
 [node name="Trees1" type="Sprite2D" parent="Parallax2D6" unique_id=1758420341]
 texture = ExtResource("7_4o5x1")
 
 [node name="Tree1" type="Sprite2D" parent="." unique_id=2006154033]
-position = Vector2(528, -96)
+position = Vector2(264, -48)
 texture = ExtResource("8_ib2iy")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=967580903]
 physics_interpolation_mode = 1
-position = Vector2(533.3333, -44)
-zoom = Vector2(0.6, 0.6)
+position = Vector2(266.66665, -22)
+zoom = Vector2(1.2, 1.2)
 process_callback = 0
 limit_left = 0
-limit_top = -496
-limit_right = 2448
-limit_bottom = 256
+limit_top = -248
+limit_right = 1224
+limit_bottom = 128
 editor_draw_limits = true
 
 [node name="PhantomCameraHost" type="Node" parent="Camera2D" unique_id=683274094]
@@ -781,11 +823,11 @@ default_checkpoint = NodePath("1")
 
 [node name="0" type="Node2D" parent="screen_manager/screen_0" unique_id=340959178 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(533.3333, -44)
+position = Vector2(266.66665, -22)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -795,14 +837,15 @@ metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_0" unique_id=538050605]
 visible = false
-position = Vector2(1224, -120)
+position = Vector2(612, -60)
 shape = SubResource("RectangleShape2D_1pdh2")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_0" unique_id=44341000]
-position = Vector2(368, 112)
+position = Vector2(184, 56)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_0" unique_id=636094112]
-position = Vector2(2368, -144)
+position = Vector2(1184, -72)
 
 [node name="screen_changer_0_1" parent="screen_manager/screen_0" unique_id=679052599 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -813,7 +856,7 @@ checkpoint = NodePath("../../screen_1/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_0/screen_changer_0_1" unique_id=33617385]
 visible = false
-polygon = PackedVector2Array(2448, -528, 2448, -112, 2480, -112, 2480, -528)
+polygon = PackedVector2Array(1224, -264, 1224, -56, 1240, -56, 1240, -264)
 
 [node name="screen_1" type="Node2D" parent="screen_manager" unique_id=1785742325 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("11_tti22")
@@ -823,11 +866,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_1" unique_id=258961497 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(2949.3333, 32)
+position = Vector2(1474.66665, 16)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -837,14 +880,15 @@ metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_1" unique_id=254686148]
 visible = false
-position = Vector2(3448, -248)
+position = Vector2(1724, -124)
 shape = SubResource("RectangleShape2D_wpuex")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_1" unique_id=1027488651]
-position = Vector2(2496, -144)
+position = Vector2(1248, -72)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_1" unique_id=1245962885]
-position = Vector2(4384, -560)
+position = Vector2(2192, -280)
 
 [node name="screen_changer_1_0" parent="screen_manager/screen_1" unique_id=1614891798 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -855,7 +899,7 @@ checkpoint = NodePath("../../screen_0/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_1/screen_changer_1_0" unique_id=1532219268]
 visible = false
-polygon = PackedVector2Array(2416, -496, 2416, -112, 2384, -112, 2384, -496)
+polygon = PackedVector2Array(1208, -248, 1208, -56, 1192, -56, 1192, -248)
 
 [node name="screen_changer_1_2" parent="screen_manager/screen_1" unique_id=1055570203 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -866,7 +910,7 @@ checkpoint = NodePath("../../screen_2/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_1/screen_changer_1_2" unique_id=2003457881]
 visible = false
-polygon = PackedVector2Array(4480, -528, 4480, -928, 4512, -928, 4512, -528)
+polygon = PackedVector2Array(2240, -264, 2240, -464, 2256, -464, 2256, -264)
 
 [node name="screen_2" type="Node2D" parent="screen_manager" unique_id=1123460827 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("11_tti22")
@@ -876,11 +920,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_2" unique_id=1085579204 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(4981.3335, -636)
+position = Vector2(2490.66675, -318)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -889,14 +933,15 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_2" unique_id=1775858700]
-position = Vector2(5248, -824)
+position = Vector2(2624, -412)
 shape = SubResource("RectangleShape2D_vblt4")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_2" unique_id=629924477]
-position = Vector2(4544, -560)
+position = Vector2(2272, -280)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_2" unique_id=519267813]
-position = Vector2(5968, -464)
+position = Vector2(2984, -232)
 
 [node name="screen_changer_2_1" parent="screen_manager/screen_2" unique_id=1360110756 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -907,7 +952,7 @@ checkpoint = NodePath("../../screen_1/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_2/screen_changer_2_1" unique_id=715234193]
 visible = false
-polygon = PackedVector2Array(4416, -896, 4416, -528, 4448, -528, 4448, -896)
+polygon = PackedVector2Array(2208, -448, 2208, -264, 2224, -264, 2224, -448)
 
 [node name="screen_changer_2_3" parent="screen_manager/screen_2" unique_id=1710852528 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -918,10 +963,10 @@ checkpoint = NodePath("../../screen_3/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_2/screen_changer_2_3" unique_id=675565283]
 visible = false
-polygon = PackedVector2Array(6048, -784, 6048, -432, 6080, -432, 6080, -784)
+polygon = PackedVector2Array(3024, -392, 3024, -216, 3040, -216, 3040, -392)
 
 [node name="fragile_ground" parent="screen_manager/screen_2" unique_id=1305648895 instance=ExtResource("7_6jt6c")]
-position = Vector2(5712, -960)
+position = Vector2(2856, -480)
 
 [node name="screen_3" type="Node2D" parent="screen_manager" unique_id=275719502 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("11_tti22")
@@ -931,11 +976,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_3" unique_id=552640110 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(6549.3335, -652)
+position = Vector2(3274.66675, -326)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -944,22 +989,23 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_3" unique_id=1625436963]
-position = Vector2(7072, -1096)
+position = Vector2(3536, -548)
 shape = SubResource("RectangleShape2D_gr0id")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_3" unique_id=1496995337]
-position = Vector2(6096, -464)
+position = Vector2(3048, -232)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_3" unique_id=584165279]
-position = Vector2(8048, -1552)
+position = Vector2(4024, -776)
 
 [node name="objs" type="Node2D" parent="screen_manager/screen_3" unique_id=206771256]
 
 [node name="fuel_pickup" parent="screen_manager/screen_3/objs" unique_id=956028455 instance=ExtResource("7_fag3t")]
-position = Vector2(6592, -1264)
+position = Vector2(3296, -632)
 
 [node name="fuel_pickup2" parent="screen_manager/screen_3/objs" unique_id=1073746165 instance=ExtResource("7_fag3t")]
-position = Vector2(7504, -1616)
+position = Vector2(3752, -808)
 
 [node name="screen_changer_3_2" parent="screen_manager/screen_3" unique_id=324167373 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -970,7 +1016,7 @@ checkpoint = NodePath("../../screen_2/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_3/screen_changer_3_2" unique_id=592762558]
 visible = false
-polygon = PackedVector2Array(6016, -736, 6016, -432, 5984, -432, 5984, -736)
+polygon = PackedVector2Array(3008, -368, 3008, -216, 2992, -216, 2992, -368)
 
 [node name="screen_changer_3_4" parent="screen_manager/screen_3" unique_id=411859387 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -981,7 +1027,7 @@ checkpoint = NodePath("../../screen_4/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_3/screen_changer_3_4" unique_id=166561802]
 visible = false
-polygon = PackedVector2Array(8128, -1520, 8128, -1680, 8160, -1680, 8160, -1520)
+polygon = PackedVector2Array(4064, -760, 4064, -840, 4080, -840, 4080, -760)
 
 [node name="screen_4" type="Node2D" parent="screen_manager" unique_id=401867640 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("11_tti22")
@@ -991,11 +1037,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_4" unique_id=597304935 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(8629.333, -972)
+position = Vector2(4314.6665, -486)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1004,14 +1050,15 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_4" unique_id=1651669081]
-position = Vector2(8984, -1200)
+position = Vector2(4492, -600)
 shape = SubResource("RectangleShape2D_wvxpo")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_4" unique_id=1676730419]
-position = Vector2(8176, -1552)
+position = Vector2(4088, -776)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_4" unique_id=550711076]
-position = Vector2(9792, -1136)
+position = Vector2(4896, -568)
 
 [node name="screen_changer_4_3" parent="screen_manager/screen_4" unique_id=880303204 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1022,7 +1069,7 @@ checkpoint = NodePath("../../screen_3/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_4/screen_changer_4_3" unique_id=1158562699]
 visible = false
-polygon = PackedVector2Array(8064, -1520, 8064, -1680, 8096, -1680, 8096, -1520)
+polygon = PackedVector2Array(4032, -760, 4032, -840, 4048, -840, 4048, -760)
 
 [node name="screen_changer_4_5" parent="screen_manager/screen_4" unique_id=612257012 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1033,24 +1080,24 @@ checkpoint = NodePath("../../screen_5/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_4/screen_changer_4_5" unique_id=1216458216]
 visible = false
-polygon = PackedVector2Array(9872, -1104, 9872, -1360, 9904, -1360, 9904, -1104)
+polygon = PackedVector2Array(4936, -552, 4936, -680, 4952, -680, 4952, -552)
 
 [node name="objs" type="Node2D" parent="screen_manager/screen_4" unique_id=760627013]
 
 [node name="fuel_pickup3" parent="screen_manager/screen_4/objs" unique_id=275373930 instance=ExtResource("7_fag3t")]
-position = Vector2(8432, -1264)
+position = Vector2(4216, -632)
 
 [node name="fuel_pickup4" parent="screen_manager/screen_4/objs" unique_id=362488924 instance=ExtResource("7_fag3t")]
-position = Vector2(8640, -1216)
+position = Vector2(4320, -608)
 
 [node name="fuel_pickup5" parent="screen_manager/screen_4/objs" unique_id=292409951 instance=ExtResource("7_fag3t")]
-position = Vector2(9056, -960)
+position = Vector2(4528, -480)
 
 [node name="fuel_pickup6" parent="screen_manager/screen_4/objs" unique_id=700981282 instance=ExtResource("7_fag3t")]
-position = Vector2(9344, -1088)
+position = Vector2(4672, -544)
 
 [node name="fragile_ground" parent="screen_manager/screen_4" unique_id=228910512 instance=ExtResource("7_6jt6c")]
-position = Vector2(8336, -1488)
+position = Vector2(4168, -744)
 
 [node name="screen_5" type="Node2D" parent="screen_manager" unique_id=1222902849 node_paths=PackedStringArray("camera", "default_checkpoint", "start_on_touch_plats")]
 script = ExtResource("11_tti22")
@@ -1061,11 +1108,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_5" unique_id=803160796 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(10373.333, -1340)
+position = Vector2(5186.6665, -670)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1074,14 +1121,15 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_5" unique_id=774190910]
-position = Vector2(11448, -2048)
+position = Vector2(5724, -1024)
 shape = SubResource("RectangleShape2D_k4lyo")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_5" unique_id=724696076]
-position = Vector2(9920, -1136)
+position = Vector2(4960, -568)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_5" unique_id=467382497]
-position = Vector2(12976, -2352)
+position = Vector2(6488, -1176)
 
 [node name="screen_changer_5_4" parent="screen_manager/screen_5" unique_id=889215582 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1092,7 +1140,7 @@ checkpoint = NodePath("../../screen_4/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_5/screen_changer_5_4" unique_id=1510695033]
 visible = false
-polygon = PackedVector2Array(9808, -1104, 9808, -1360, 9840, -1360, 9840, -1104)
+polygon = PackedVector2Array(4904, -552, 4904, -680, 4920, -680, 4920, -552)
 
 [node name="screen_changer_5_6" parent="screen_manager/screen_5" unique_id=731746821 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1103,7 +1151,7 @@ checkpoint = NodePath("../../screen_6/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_5/screen_changer_5_6" unique_id=144009226]
 visible = false
-polygon = PackedVector2Array(13056, -3072, 13056, -2320, 13088, -2320, 13088, -3072)
+polygon = PackedVector2Array(6528, -1536, 6528, -1160, 6544, -1160, 6544, -1536)
 
 [node name="objs" type="Node2D" parent="screen_manager/screen_5" unique_id=1785221018]
 
@@ -1111,24 +1159,25 @@ polygon = PackedVector2Array(13056, -3072, 13056, -2320, 13088, -2320, 13088, -3
 curve = SubResource("Curve2D_pngrs")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_5/objs/plat_1" unique_id=991463958]
-position = Vector2(10320, -1216)
+position = Vector2(5160, -608)
 rotates = false
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="screen_manager/screen_5/objs/plat_1/PathFollow2D" unique_id=457875067]
 remote_path = NodePath("../../moving_plat")
 
 [node name="moving_plat" parent="screen_manager/screen_5/objs/plat_1" unique_id=1188621071 node_paths=PackedStringArray("animation") instance=ExtResource("9_y6lqt")]
-position = Vector2(10320, -1216)
+position = Vector2(5160, -608)
 start_on_touch = true
 animation = NodePath("../AnimationPlayer")
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_5/objs/plat_1/moving_plat" unique_id=817694311]
-position = Vector2(0, 6.1035156e-05)
+position = Vector2(0, 0.000030517578)
 texture = ExtResource("19_7mn85")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_5/objs/plat_1/moving_plat" unique_id=28163309]
 shape = SubResource("RectangleShape2D_y6lqt")
 one_way_collision = true
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="screen_manager/screen_5/objs/plat_1" unique_id=1340406088]
 root_node = NodePath("../..")
@@ -1138,24 +1187,25 @@ libraries/ = SubResource("AnimationLibrary_te83i")
 curve = SubResource("Curve2D_y6lqt")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_5/objs/plat_2" unique_id=488101400]
-position = Vector2(11488, -1920)
+position = Vector2(5744, -960)
 rotates = false
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="screen_manager/screen_5/objs/plat_2/PathFollow2D" unique_id=1925846393]
 remote_path = NodePath("../../moving_plat")
 
 [node name="moving_plat" parent="screen_manager/screen_5/objs/plat_2" unique_id=1006874273 node_paths=PackedStringArray("animation") instance=ExtResource("9_y6lqt")]
-position = Vector2(11488, -1920)
+position = Vector2(5744, -960)
 start_on_touch = true
 animation = NodePath("../AnimationPlayer")
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_5/objs/plat_2/moving_plat" unique_id=2139999183]
-position = Vector2(0, 1.5258789e-05)
+position = Vector2(0, 0.0000076293945)
 texture = ExtResource("19_7mn85")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_5/objs/plat_2/moving_plat" unique_id=1289481502]
 shape = SubResource("RectangleShape2D_tti22")
 one_way_collision = true
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="screen_manager/screen_5/objs/plat_2" unique_id=506731287]
 libraries/ = SubResource("AnimationLibrary_1pdh2")
@@ -1169,11 +1219,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_6" unique_id=245846461 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(13557.333, -1388)
+position = Vector2(6778.6665, -694)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1182,14 +1232,15 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_6" unique_id=341181747]
-position = Vector2(14208, -2072)
+position = Vector2(7104, -1036)
 shape = SubResource("RectangleShape2D_t6gwt")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_6" unique_id=606066455]
-position = Vector2(13104, -2352)
+position = Vector2(6552, -1176)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_6" unique_id=1682005495]
-position = Vector2(13456, -1200)
+position = Vector2(6728, -600)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="screen_manager/screen_6" unique_id=2013456631]
 root_node = NodePath("../objs/plat_3")
@@ -1204,7 +1255,7 @@ checkpoint = NodePath("../../screen_5/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_6/screen_changer_6_5" unique_id=796846458]
 visible = false
-polygon = PackedVector2Array(13024, -3056, 13024, -2320, 12992, -2320, 12992, -3056)
+polygon = PackedVector2Array(6512, -1528, 6512, -1160, 6496, -1160, 6496, -1528)
 
 [node name="screen_changer_6_7" parent="screen_manager/screen_6" unique_id=1883508604 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1215,7 +1266,7 @@ checkpoint = NodePath("../../screen_7/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_6/screen_changer_6_7" unique_id=365633242]
 visible = false
-polygon = PackedVector2Array(13376, -1072, 13472, -1072, 13472, -1104, 13376, -1104)
+polygon = PackedVector2Array(6688, -536, 6736, -536, 6736, -552, 6688, -552)
 
 [node name="objs" type="Node2D" parent="screen_manager/screen_6" unique_id=1133301094]
 
@@ -1223,34 +1274,35 @@ polygon = PackedVector2Array(13376, -1072, 13472, -1072, 13472, -1104, 13376, -1
 curve = SubResource("Curve2D_tti22")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_6/objs/plat_3" unique_id=467650168]
-position = Vector2(15120, -2288)
+position = Vector2(7560, -1144)
 rotates = false
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="screen_manager/screen_6/objs/plat_3/PathFollow2D" unique_id=361422039]
 remote_path = NodePath("../../moving_plat")
 
 [node name="moving_plat" parent="screen_manager/screen_6/objs/plat_3" unique_id=459745729 node_paths=PackedStringArray("animation") instance=ExtResource("9_y6lqt")]
-position = Vector2(15120, -2288)
+position = Vector2(7560, -1144)
 start_on_touch = true
 animation = NodePath("../../../AnimationPlayer")
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_6/objs/plat_3/moving_plat" unique_id=1193542934]
-position = Vector2(2.728484e-12, 6.1035156e-05)
+position = Vector2(1.364242e-12, 0.000030517578)
 texture = ExtResource("20_cby42")
 flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_6/objs/plat_3/moving_plat" unique_id=1206269063]
 shape = SubResource("RectangleShape2D_y3abq")
 one_way_collision = true
+one_way_collision_margin = 0.5
 
 [node name="screen_7" parent="screen_manager" unique_id=852187978 node_paths=PackedStringArray("camera", "default_checkpoint") instance=ExtResource("4_yfak3")]
 camera = NodePath("0")
 default_checkpoint = NodePath("1")
 
 [node name="0" type="Node2D" parent="screen_manager/screen_7" unique_id=1389092507]
-position = Vector2(13424, -752)
+position = Vector2(6712, -376)
 script = ExtResource("5_tgkf7")
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(1, 1)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1258,27 +1310,27 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_7" unique_id=374691910]
-position = Vector2(13408, -1008)
+position = Vector2(6704, -504)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_7" unique_id=1369728162]
-position = Vector2(14016, -496)
+position = Vector2(7008, -248)
 
 [node name="objs" type="Node2D" parent="screen_manager/screen_7" unique_id=908632031]
 
 [node name="fuel_pickup" parent="screen_manager/screen_7/objs" unique_id=1875174437 instance=ExtResource("7_fag3t")]
-position = Vector2(13312, -608)
+position = Vector2(6656, -304)
 
 [node name="fuel_pickup2" parent="screen_manager/screen_7/objs" unique_id=1215698384 instance=ExtResource("7_fag3t")]
-position = Vector2(13472, -736)
+position = Vector2(6736, -368)
 
 [node name="fuel_pickup3" parent="screen_manager/screen_7/objs" unique_id=104173331 instance=ExtResource("7_fag3t")]
-position = Vector2(13616, -864)
+position = Vector2(6808, -432)
 
 [node name="fuel_pickup4" parent="screen_manager/screen_7/objs" unique_id=1529093188 instance=ExtResource("7_fag3t")]
-position = Vector2(13936, -816)
+position = Vector2(6968, -408)
 
 [node name="fuel_pickup5" parent="screen_manager/screen_7/objs" unique_id=331110566 instance=ExtResource("7_fag3t")]
-position = Vector2(13792, -576)
+position = Vector2(6896, -288)
 
 [node name="screen_changer_7_6" parent="screen_manager/screen_7" unique_id=1853649137 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1289,7 +1341,7 @@ checkpoint = NodePath("../../screen_6/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_7/screen_changer_7_6" unique_id=570960901]
 visible = false
-polygon = PackedVector2Array(13392, -1152, 13456, -1152, 13456, -1184, 13392, -1184)
+polygon = PackedVector2Array(6696, -576, 6728, -576, 6728, -592, 6696, -592)
 
 [node name="screen_changer_7_8" parent="screen_manager/screen_7" unique_id=2114819542 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1300,16 +1352,16 @@ checkpoint = NodePath("../../screen_8/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_7/screen_changer_7_8" unique_id=304843811]
 visible = false
-polygon = PackedVector2Array(14080, -576, 14080, -464, 14112, -464, 14112, -576)
+polygon = PackedVector2Array(7040, -288, 7040, -232, 7056, -232, 7056, -288)
 
 [node name="screen_8" parent="screen_manager" unique_id=364261811 node_paths=PackedStringArray("camera", "default_checkpoint") instance=ExtResource("4_yfak3")]
 camera = NodePath("0")
 default_checkpoint = NodePath("1")
 
 [node name="0" type="Node2D" parent="screen_manager/screen_8" unique_id=1091490966]
-position = Vector2(14704, -304)
+position = Vector2(7352, -152)
 script = ExtResource("5_tgkf7")
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(1, 1)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1317,10 +1369,10 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_8" unique_id=927140216]
-position = Vector2(14112, -496)
+position = Vector2(7056, -248)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_8" unique_id=831359069]
-position = Vector2(15296, -240)
+position = Vector2(7648, -120)
 
 [node name="screen_changer_8_7" parent="screen_manager/screen_8" unique_id=68138230 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1331,7 +1383,7 @@ checkpoint = NodePath("../../screen_7/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_8/screen_changer_8_7" unique_id=295363850]
 visible = false
-polygon = PackedVector2Array(14016, -592, 14016, -464, 14048, -464, 14048, -592)
+polygon = PackedVector2Array(7008, -296, 7008, -232, 7024, -232, 7024, -296)
 
 [node name="screen_changer_8_9" parent="screen_manager/screen_8" unique_id=1175497236 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1342,7 +1394,7 @@ checkpoint = NodePath("../../screen_9/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_8/screen_changer_8_9" unique_id=300040825]
 visible = false
-polygon = PackedVector2Array(15392, -208, 15360, -208, 15360, -304, 15392, -304)
+polygon = PackedVector2Array(7696, -104, 7680, -104, 7680, -152, 7696, -152)
 
 [node name="screen_9" type="Node2D" parent="screen_manager" unique_id=376736927 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("11_tti22")
@@ -1353,11 +1405,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_9" unique_id=1274751620 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(15861.333, -252)
+position = Vector2(7930.6665, -126)
 script = ExtResource("5_tgkf7")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(1.2, 1.2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1366,14 +1418,15 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="camera_limit" type="CollisionShape2D" parent="screen_manager/screen_9" unique_id=1320963564]
-position = Vector2(16440, -616)
+position = Vector2(8220, -308)
 shape = SubResource("RectangleShape2D_03hfi")
+one_way_collision_margin = 0.5
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_9" unique_id=1345351621]
-position = Vector2(15392, -240)
+position = Vector2(7696, -120)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_9" unique_id=30209547]
-position = Vector2(17504, -976)
+position = Vector2(8752, -488)
 
 [node name="objs" type="Node2D" parent="screen_manager/screen_9" unique_id=172763916]
 
@@ -1381,7 +1434,7 @@ position = Vector2(17504, -976)
 curve = SubResource("Curve2D_y3abq")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_9/objs/Path2D" unique_id=1199148074]
-position = Vector2(16752, -672)
+position = Vector2(8376, -336)
 rotation = 1.5707964
 rotates = false
 
@@ -1389,12 +1442,13 @@ rotates = false
 remote_path = NodePath("../../kill_player_area")
 
 [node name="kill_player_area" parent="screen_manager/screen_9/objs/Path2D" unique_id=1945798405 node_paths=PackedStringArray("screen_manager") instance=ExtResource("12_pngrs")]
-position = Vector2(16752, -672)
+position = Vector2(8376, -336)
 rotation = 1.5707964
 screen_manager = NodePath("../../../..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_9/objs/Path2D/kill_player_area" unique_id=1281816747]
 shape = SubResource("CircleShape2D_1pdh2")
+one_way_collision_margin = 0.5
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_9/objs/Path2D/kill_player_area" unique_id=238893427]
 texture = ExtResource("22_epqdx")
@@ -1406,7 +1460,7 @@ libraries/ = SubResource("AnimationLibrary_gr0id")
 curve = SubResource("Curve2D_josvm")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_9/objs/Path2D2" unique_id=546828170]
-position = Vector2(16848, -848)
+position = Vector2(8424, -424)
 rotation = 1.5707964
 rotates = false
 
@@ -1414,12 +1468,13 @@ rotates = false
 remote_path = NodePath("../../kill_player_area")
 
 [node name="kill_player_area" parent="screen_manager/screen_9/objs/Path2D2" unique_id=781123308 node_paths=PackedStringArray("screen_manager") instance=ExtResource("12_pngrs")]
-position = Vector2(16848, -848)
+position = Vector2(8424, -424)
 rotation = 1.5707964
 screen_manager = NodePath("../../../..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_9/objs/Path2D2/kill_player_area" unique_id=1257169946]
 shape = SubResource("CircleShape2D_wpuex")
+one_way_collision_margin = 0.5
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_9/objs/Path2D2/kill_player_area" unique_id=258931075]
 texture = ExtResource("22_epqdx")
@@ -1436,7 +1491,7 @@ checkpoint = NodePath("../../screen_8/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_9/screen_changer_9_8" unique_id=1088769107]
 visible = false
-polygon = PackedVector2Array(15296, -208, 15296, -304, 15328, -304, 15328, -208)
+polygon = PackedVector2Array(7648, -104, 7648, -152, 7664, -152, 7664, -104)
 
 [node name="screen_changer_9_10" parent="screen_manager/screen_9" unique_id=1298020845 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1447,7 +1502,7 @@ checkpoint = NodePath("../../screen_10/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_9/screen_changer_9_10" unique_id=415110808]
 visible = false
-polygon = PackedVector2Array(17600, -944, 17600, -1328, 17568, -1328, 17536, -1328, 17536, -1296, 17568, -1296, 17568, -944)
+polygon = PackedVector2Array(8800, -472, 8800, -664, 8784, -664, 8768, -664, 8768, -648, 8784, -648, 8784, -472)
 
 [node name="screen_10" type="Node2D" parent="screen_manager" unique_id=72889488 node_paths=PackedStringArray("camera", "default_checkpoint", "start_on_touch_plats")]
 script = ExtResource("11_tti22")
@@ -1458,12 +1513,12 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_10" unique_id=952657123 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(18192, -1232)
+position = Vector2(9096, -616)
 script = ExtResource("5_tgkf7")
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../path_camera")
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(1, 1)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1475,10 +1530,10 @@ metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 curve = SubResource("Curve2D_1pdh2")
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_10" unique_id=2070421142]
-position = Vector2(17600, -976)
+position = Vector2(8800, -488)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_10" unique_id=625462545]
-position = Vector2(18784, -2416)
+position = Vector2(9392, -1208)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="screen_manager/screen_10" unique_id=2145160532]
 root_node = NodePath("../moving_plat")
@@ -1488,7 +1543,7 @@ libraries/ = SubResource("AnimationLibrary_k4lyo")
 curve = SubResource("Curve2D_wpuex")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_10/moving_plat" unique_id=581135797]
-position = Vector2(17920, -1120)
+position = Vector2(8960, -560)
 rotation = -1.5707964
 rotates = false
 
@@ -1497,17 +1552,18 @@ rotation = 1.5707964
 remote_path = NodePath("../../moving_plat")
 
 [node name="moving_plat" parent="screen_manager/screen_10/moving_plat" unique_id=556941075 node_paths=PackedStringArray("animation") instance=ExtResource("9_y6lqt")]
-position = Vector2(17920, -1120)
+position = Vector2(8960, -560)
 start_on_touch = true
 animation = NodePath("../../AnimationPlayer")
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_10/moving_plat/moving_plat" unique_id=1500512344]
-position = Vector2(0.00029945374, -1.5258789e-05)
+position = Vector2(0.00014972687, -0.0000076293945)
 texture = ExtResource("19_7mn85")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_10/moving_plat/moving_plat" unique_id=555339997]
 shape = SubResource("RectangleShape2D_vaq7k")
 one_way_collision = true
+one_way_collision_margin = 0.5
 
 [node name="screen_changer_10_9" parent="screen_manager/screen_10" unique_id=1203471347 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1518,7 +1574,7 @@ checkpoint = NodePath("../../screen_9/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_10/screen_changer_10_9" unique_id=240059548]
 visible = false
-polygon = PackedVector2Array(17504, -944, 17504, -1312, 17536, -1312, 17536, -944)
+polygon = PackedVector2Array(8752, -472, 8752, -656, 8768, -656, 8768, -472)
 
 [node name="screen_changer_10_11" parent="screen_manager/screen_10" unique_id=274587188 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1529,7 +1585,7 @@ checkpoint = NodePath("../../screen_11/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_10/screen_changer_10_11" unique_id=210413619]
 visible = false
-polygon = PackedVector2Array(18848, -2592, 18848, -2384, 18880, -2384, 18880, -2624)
+polygon = PackedVector2Array(9424, -1296, 9424, -1192, 9440, -1192, 9440, -1312)
 
 [node name="screen_11" type="Node2D" parent="screen_manager" unique_id=1917820949 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("11_tti22")
@@ -1539,9 +1595,9 @@ moving_objs_animation = [NodePath("AnimationPlayer")]
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_11" unique_id=337448830]
-position = Vector2(19472, -2384)
+position = Vector2(9736, -1192)
 script = ExtResource("5_tgkf7")
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(1, 1)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1549,10 +1605,10 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_11" unique_id=697606281]
-position = Vector2(18880, -2416)
+position = Vector2(9440, -1208)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_11" unique_id=1303767738]
-position = Vector2(20064, -2576)
+position = Vector2(10032, -1288)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="screen_manager/screen_11" unique_id=386300119]
 root_node = NodePath("../obs_1/PathFollow2D")
@@ -1562,9 +1618,9 @@ libraries/ = SubResource("AnimationLibrary_5ymgr")
 curve = SubResource("Curve2D_vblt4")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_11/obs_1" unique_id=1803721563]
-position = Vector2(19264, -2480)
+position = Vector2(9632, -1240)
 rotation = 1.5707964
-progress = 192.0
+progress = 96
 rotates = false
 
 [node name="kill_player_area" parent="screen_manager/screen_11/obs_1/PathFollow2D" unique_id=1608977502 node_paths=PackedStringArray("screen_manager") instance=ExtResource("12_pngrs")]
@@ -1572,6 +1628,7 @@ screen_manager = NodePath("../../../..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_11/obs_1/PathFollow2D/kill_player_area" unique_id=1342515765]
 shape = SubResource("CircleShape2D_y3abq")
+one_way_collision_margin = 0.5
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_11/obs_1/PathFollow2D/kill_player_area" unique_id=1234015680]
 texture = ExtResource("23_epqdx")
@@ -1584,7 +1641,7 @@ rotation_speed = 100.0
 curve = SubResource("Curve2D_gr0id")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_11/obs_2" unique_id=1528041471]
-position = Vector2(19392, -2672)
+position = Vector2(9696, -1336)
 rotation = 1.5707964
 rotates = false
 
@@ -1593,6 +1650,7 @@ screen_manager = NodePath("../../../..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_11/obs_2/PathFollow2D/kill_player_area" unique_id=44538952]
 shape = SubResource("CircleShape2D_josvm")
+one_way_collision_margin = 0.5
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_11/obs_2/PathFollow2D/kill_player_area" unique_id=880182106]
 texture = ExtResource("23_epqdx")
@@ -1601,7 +1659,7 @@ texture = ExtResource("23_epqdx")
 curve = SubResource("Curve2D_nif4j")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_11/obs_3" unique_id=1719260064]
-position = Vector2(19440, -2304)
+position = Vector2(9720, -1152)
 rotates = false
 
 [node name="kill_player_area" parent="screen_manager/screen_11/obs_3/PathFollow2D" unique_id=1168080981 node_paths=PackedStringArray("screen_manager") instance=ExtResource("12_pngrs")]
@@ -1609,6 +1667,7 @@ screen_manager = NodePath("../../../..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_11/obs_3/PathFollow2D/kill_player_area" unique_id=1239292596]
 shape = SubResource("CircleShape2D_vblt4")
+one_way_collision_margin = 0.5
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_11/obs_3/PathFollow2D/kill_player_area" unique_id=1871960529]
 texture = ExtResource("23_epqdx")
@@ -1617,7 +1676,7 @@ texture = ExtResource("23_epqdx")
 curve = SubResource("Curve2D_wvxpo")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="screen_manager/screen_11/obs_4" unique_id=26582004]
-position = Vector2(19968, -2224)
+position = Vector2(9984, -1112)
 rotation = 3.1375763
 rotates = false
 
@@ -1626,6 +1685,7 @@ screen_manager = NodePath("../../../..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="screen_manager/screen_11/obs_4/PathFollow2D/kill_player_area" unique_id=263125910]
 shape = SubResource("CircleShape2D_gr0id")
+one_way_collision_margin = 0.5
 
 [node name="Icon" type="Sprite2D" parent="screen_manager/screen_11/obs_4/PathFollow2D/kill_player_area" unique_id=1279143511]
 rotation = -3.1415925
@@ -1640,7 +1700,7 @@ checkpoint = NodePath("../../screen_10/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_11/screen_changer_11_10" unique_id=1365100309]
 visible = false
-polygon = PackedVector2Array(18784, -2528, 18784, -2384, 18816, -2384, 18816, -2560)
+polygon = PackedVector2Array(9392, -1264, 9392, -1192, 9408, -1192, 9408, -1280)
 
 [node name="screen_changer_11_12" parent="screen_manager/screen_11" unique_id=226320745 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1651,7 +1711,7 @@ checkpoint = NodePath("../../screen_12/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_11/screen_changer_11_12" unique_id=1230071179]
 visible = false
-polygon = PackedVector2Array(20128, -2544, 20128, -2768, 20160, -2768, 20160, -2544)
+polygon = PackedVector2Array(10064, -1272, 10064, -1384, 10080, -1384, 10080, -1272)
 
 [node name="screen_12" type="Node2D" parent="screen_manager" unique_id=1989087656 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("11_tti22")
@@ -1661,12 +1721,12 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_12" unique_id=1206461000 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(20752, -2384)
+position = Vector2(10376, -1192)
 script = ExtResource("5_tgkf7")
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../camera_path")
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(1, 1)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1674,10 +1734,10 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_12" unique_id=1553921352]
-position = Vector2(20160, -2576)
+position = Vector2(10080, -1288)
 
 [node name="2" type="Marker2D" parent="screen_manager/screen_12" unique_id=2067807922]
-position = Vector2(23760, -2480)
+position = Vector2(11880, -1240)
 
 [node name="camera_path" type="Path2D" parent="screen_manager/screen_12" unique_id=1562715796]
 curve = SubResource("Curve2D_k4lyo")
@@ -1685,34 +1745,34 @@ curve = SubResource("Curve2D_k4lyo")
 [node name="objs" type="Node2D" parent="screen_manager/screen_12" unique_id=1758043939]
 
 [node name="fragile_ground" parent="screen_manager/screen_12/objs" unique_id=1503622654 instance=ExtResource("7_6jt6c")]
-position = Vector2(20672, -2464)
+position = Vector2(10336, -1232)
 
 [node name="fragile_ground2" parent="screen_manager/screen_12/objs" unique_id=1758385246 instance=ExtResource("7_6jt6c")]
-position = Vector2(21280, -2416)
+position = Vector2(10640, -1208)
 
 [node name="fragile_ground3" parent="screen_manager/screen_12/objs" unique_id=880583692 instance=ExtResource("7_6jt6c")]
-position = Vector2(21440, -2416)
+position = Vector2(10720, -1208)
 
 [node name="fragile_ground4" parent="screen_manager/screen_12/objs" unique_id=962329799 instance=ExtResource("7_6jt6c")]
-position = Vector2(21600, -2416)
+position = Vector2(10800, -1208)
 
 [node name="fragile_ground5" parent="screen_manager/screen_12/objs" unique_id=94273168 instance=ExtResource("7_6jt6c")]
-position = Vector2(21760, -2416)
+position = Vector2(10880, -1208)
 
 [node name="fragile_ground6" parent="screen_manager/screen_12/objs" unique_id=554202743 instance=ExtResource("7_6jt6c")]
-position = Vector2(22048, -2416)
+position = Vector2(11024, -1208)
 
 [node name="fragile_ground7" parent="screen_manager/screen_12/objs" unique_id=1436413130 instance=ExtResource("7_6jt6c")]
-position = Vector2(22208, -2416)
+position = Vector2(11104, -1208)
 
 [node name="fragile_ground8" parent="screen_manager/screen_12/objs" unique_id=1411484793 instance=ExtResource("7_6jt6c")]
-position = Vector2(22368, -2416)
+position = Vector2(11184, -1208)
 
 [node name="fragile_ground9" parent="screen_manager/screen_12/objs" unique_id=1571089719 instance=ExtResource("7_6jt6c")]
-position = Vector2(23008, -2400)
+position = Vector2(11504, -1200)
 
 [node name="fragile_ground10" parent="screen_manager/screen_12/objs" unique_id=1400000179 instance=ExtResource("7_6jt6c")]
-position = Vector2(23168, -2400)
+position = Vector2(11584, -1200)
 
 [node name="screen_changer_12_11" parent="screen_manager/screen_12" unique_id=2007575530 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1723,7 +1783,7 @@ checkpoint = NodePath("../../screen_11/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_12/screen_changer_12_11" unique_id=810944910]
 visible = false
-polygon = PackedVector2Array(20064, -2768, 20064, -2544, 20096, -2544, 20096, -2768)
+polygon = PackedVector2Array(10032, -1384, 10032, -1272, 10048, -1272, 10048, -1384)
 
 [node name="screen_changer_12_13" parent="screen_manager/screen_12" unique_id=1165663281 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1734,7 +1794,7 @@ checkpoint = NodePath("../../screen_13/1")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_12/screen_changer_12_13" unique_id=1303349006]
 visible = false
-polygon = PackedVector2Array(23824, -2448, 23824, -2704, 23856, -2704, 23856, -2448)
+polygon = PackedVector2Array(11912, -1224, 11912, -1352, 11928, -1352, 11928, -1224)
 
 [node name="screen_13" type="Node2D" parent="screen_manager" unique_id=2122473227 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("11_tti22")
@@ -1743,8 +1803,9 @@ default_checkpoint = NodePath("1")
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="screen_manager/screen_13" unique_id=1898224993]
-position = Vector2(24128, -2560)
+position = Vector2(12064, -1280)
 script = ExtResource("5_tgkf7")
+zoom = Vector2(2, 2)
 tween_resource = SubResource("Resource_fag3t")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1752,7 +1813,7 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="1" type="Marker2D" parent="screen_manager/screen_13" unique_id=161808766]
-position = Vector2(23856, -2480)
+position = Vector2(11928, -1240)
 
 [node name="screen_changer_13_12" parent="screen_manager/screen_13" unique_id=2090041185 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("9_y3abq")]
 screen_manager = NodePath("../..")
@@ -1763,13 +1824,15 @@ checkpoint = NodePath("../../screen_12/2")
 
 [node name="Polygon2D" type="Polygon2D" parent="screen_manager/screen_13/screen_changer_13_12" unique_id=1300078952]
 visible = false
-polygon = PackedVector2Array(23760, -2448, 23760, -2704, 23792, -2704, 23792, -2448)
+polygon = PackedVector2Array(11880, -1224, 11880, -1352, 11896, -1352, 11896, -1224)
 
 [node name="objs" type="Node2D" parent="." unique_id=1171310487]
 
 [node name="player" parent="objs" unique_id=493830883 node_paths=PackedStringArray("screen_manager") instance=ExtResource("4_f8ene")]
-position = Vector2(336, 32)
+position = Vector2(168, 16)
 screen_manager = NodePath("../../screen_manager")
+safe_margin = 0.04
+floor_snap_length = 0.5
 
 [node name="rock" type="TileMapLayer" parent="objs" unique_id=1937624579]
 tile_map_data = PackedByteArray("AAAaAAIAAgAKAAEAAAAbAAIAAgAKAAEAAAAcAAIAAgALAAEAAAAcAAEAAgALAAEAAAAcAAAAAgALAAAAAAAbAAAAAgAKAAAAAAAaAAAAAgAKAAAAAAAaAAEAAgAKAAEAAAAbAAEAAgAKAAEAAAAaAAMAAgAKAAEAAAAbAAMAAgAKAAEAAAAcAAMAAgALAAEAAAAaAAQAAgAKAAEAAAAbAAQAAgAKAAEAAAAcAAQAAgALAAEAAABtAPj/AgAJAAAAAABuAPj/AgAKAAAAAABvAPj/AgAKAAAAAABwAPj/AgAKAAAAAABxAPj/AgALAAAAAABxAPn/AgALAAIAAABwAPn/AgAKAAIAAABvAPn/AgAKAAMAAABuAPn/AgAKAAEAAABtAPn/AgAJAAEAAABtAPr/AgAJAAIAAABuAPr/AgAKAAIAAABvAPr/AgALAAIAAAB5APP/AgAJAAAAAAB6APP/AgAKAAAAAAB7APP/AgAKAAAAAAB8APP/AgAKAAAAAAB9APP/AgALAAAAAAB9APT/AgALAAEAAAB9APX/AgALAAIAAAB8APX/AgAKAAIAAAB7APX/AgAKAAIAAAB6APX/AgAKAAIAAAB5APX/AgAJAAIAAAB5APT/AgAJAAEAAAB6APT/AgAKAAEAAAB7APT/AgAKAAEAAAB8APT/AgAKAAEAAACfAOn/AgAJAAAAAACgAOn/AgAKAAAAAAChAOn/AgAKAAAAAACfAOr/AgAJAAIAAACgAOr/AgAKAAIAAAChAOr/AgALAAMAAAChAOv/AgAJAAIAAACiAOv/AgAKAAIAAACiAOr/AgAKAAEAAACiAOn/AgAKAAAAAACjAOv/AgALAAIAAACjAOr/AgALAAEAAACjAOn/AgALAAAAAADOAOr/AgAJAAAAAADPAOr/AgAKAAAAAADQAOr/AgALAAAAAADQAOv/AgALAAIAAADPAOv/AgAKAAIAAADOAOv/AgAJAAIAAADWAOT/AgAJAAAAAADXAOT/AgAKAAAAAADYAOT/AgAKAAAAAADZAOT/AgAKAAAAAADaAOT/AgALAAAAAADaAOX/AgALAAIAAADZAOX/AgAKAAIAAADYAOX/AgAKAAMAAADXAOX/AgAKAAEAAADWAOX/AgAJAAEAAADWAOb/AgAJAAIAAADXAOb/AgAKAAIAAADYAOb/AgALAAIAAADPAN//AgALAAAAAADOAN//AgAKAAAAAADNAN//AgAKAAAAAADMAN//AgAJAAAAAADMAOD/AgAJAAIAAADNAOD/AgAKAAIAAADOAOD/AgAKAAIAAADPAOD/AgALAAIAAADoAM//AgAJAAAAAADpAM//AgAKAAAAAADqAM//AgAKAAAAAADrAM//AgAKAAAAAADsAM//AgALAAAAAADsAND/AgALAAEAAADsANH/AgALAAEAAADsANL/AgALAAIAAADrANL/AgAKAAIAAADqANL/AgAJAAIAAADoAND/AgAJAAEAAADpAND/AgAKAAEAAADqAND/AgAKAAEAAADrAND/AgAKAAEAAADrANH/AgAKAAEAAADqANH/AgALAAMAAADpANH/AgAKAAIAAACmAbL/AgAJAAAAAACnAbL/AgAKAAAAAACoAbL/AgAKAAAAAACpAbL/AgALAAAAAACpAbP/AgALAAIAAACoAbP/AgAKAAIAAACnAbP/AgAKAAIAAACmAbP/AgAJAAIAAAC1AbT/AgAJAAAAAAC2AbT/AgAKAAAAAAC3AbT/AgAKAAAAAAC4AbT/AgALAAAAAAC4AbX/AgALAAIAAAC3AbX/AgAKAAIAAAC2AbX/AgAKAAIAAAC1AbX/AgAJAAIAAADHAbf/AgAJAAAAAADIAbf/AgAKAAAAAADJAbf/AgAKAAAAAADKAbf/AgAKAAAAAADLAbf/AgALAAAAAADLAbj/AgALAAEAAADLAbn/AgALAAIAAADKAbn/AgAKAAIAAADJAbj/AgALAAMAAADIAbj/AgAKAAIAAADHAbj/AgAJAAIAAADKAbj/AgAKAAEAAADJAbn/AgAJAAIAAADXAcX/AgAJAAAAAADYAcX/AgAKAAAAAADZAcX/AgALAAAAAADZAcb/AgAIAAMAAADaAcb/AgALAAAAAADaAcf/AgALAAEAAADaAcj/AgALAAIAAADZAcj/AgAKAAMAAADZAcn/AgALAAIAAADYAcn/AgAKAAIAAADXAcn/AgAJAAIAAADXAcj/AgALAAMAAADWAcj/AgAJAAIAAADWAcf/AgAJAAEAAADXAcf/AgAKAAEAAADYAcf/AgAKAAEAAADYAcb/AgAKAAEAAADXAcb/AgAJAAMAAADWAcb/AgAJAAAAAADZAcf/AgAKAAEAAADYAcj/AgAKAAEAAAC+AbL/AgAMAAEAAAC/AbL/AgAKAAAAAADAAbL/AgAKAAAAAADBAbL/AgAMAAAAAADBAbP/AgALAAEAAADAAbP/AgAKAAEAAAC/AbP/AgAKAAEAAAC+AbP/AgAJAAMAAAC9AbP/AgAMAAEAAAC9AbT/AgAJAAEAAAC+AbT/AgAKAAEAAAC/AbT/AgAKAAEAAADAAbT/AgAKAAEAAADBAbT/AgAIAAMAAADCAbT/AgAMAAAAAADCAbX/AgALAAEAAADBAbX/AgAKAAEAAADAAbX/AgAKAAEAAAC/AbX/AgAKAAEAAAC+AbX/AgAKAAEAAAC9AbX/AgAJAAEAAAC9Abb/AgAJAAIAAAC+Abb/AgAKAAIAAAC/Abb/AgALAAMAAAC/Abf/AgAJAAEAAAC/Abj/AgAJAAIAAADAAbj/AgAKAAIAAADBAbj/AgALAAIAAADBAbf/AgALAAEAAADBAbb/AgAKAAMAAADCAbb/AgALAAIAAADAAbb/AgAKAAEAAADAAbf/AgAKAAEAAADTAdH/AgAJAAIAAADUAdH/AgAKAAIAAADVAdH/AgALAAIAAADSAdD/AgAJAAIAAADTAdD/AgALAAMAAADUAdD/AgAKAAEAAADVAdD/AgAKAAMAAADWAdD/AgAKAAIAAADXAdD/AgALAAIAAADXAc//AgALAAEAAADWAc//AgAKAAEAAADVAc//AgAKAAEAAADUAc//AgAKAAEAAADTAc//AgAJAAMAAADSAc//AgAJAAAAAADTAc7/AgAJAAEAAADTAc3/AgAMAAEAAADUAc3/AgAKAAAAAADUAc7/AgAKAAEAAADVAc7/AgAIAAMAAADVAc3/AgAMAAAAAADWAc7/AgAKAAAAAADXAc7/AgAMAAAAAADaAc3/AgAJAAAAAADbAc3/AgAKAAAAAADcAc3/AgAKAAAAAADdAc3/AgAMAAAAAADeAc7/AgALAAAAAADdAc7/AgAIAAMAAADcAc7/AgAKAAEAAADbAc7/AgAKAAEAAADaAc7/AgAJAAMAAADZAc7/AgAMAAEAAADZAc//AgAJAAEAAADaAc//AgAKAAEAAADbAc//AgAKAAEAAADcAc//AgAKAAEAAADdAc//AgAKAAMAAADeAc//AgALAAIAAADdAdD/AgALAAEAAADcAdD/AgAKAAEAAADbAdD/AgALAAMAAADaAdD/AgAKAAIAAADZAdD/AgAJAAIAAADbAdH/AgAJAAIAAADcAdH/AgAKAAIAAADdAdH/AgALAAIAAAAaAAUAAgAKAAIAAAAbAAUAAgAKAAIAAAAcAAUAAgALAAIAAABEAdr/AgAJAAAAAABFAdr/AgAKAAAAAABGAdr/AgAKAAAAAABHAdr/AgAKAAAAAABIAdr/AgAMAAAAAABIAdv/AgAIAAMAAABJAdv/AgAKAAAAAABKAdv/AgAKAAAAAABLAdv/AgAKAAAAAABMAdv/AgAKAAAAAABNAdv/AgAKAAAAAABOAdv/AgAKAAAAAABPAdv/AgAKAAAAAABQAdv/AgAKAAAAAABRAdv/AgAJAAMAAABRAdr/AgAMAAEAAABSAdr/AgAJAAMAAABSAdn/AgAJAAEAAABSAdj/AgAJAAEAAABSAdf/AgALAAMAAABRAdf/AgAJAAIAAABRAdb/AgAJAAEAAABRAdX/AgAJAAEAAABRAdT/AgAJAAEAAABRAdP/AgALAAMAAABQAdP/AgAKAAIAAABPAdP/AgAJAAIAAABPAdL/AgAJAAAAAABQAdL/AgAKAAAAAABRAdL/AgAJAAMAAABEAdv/AgAJAAIAAABFAdv/AgAKAAIAAABGAdv/AgAKAAIAAABHAdv/AgALAAMAAABHAdz/AgAJAAIAAABIAdz/AgAKAAIAAABJAdz/AgAKAAIAAABKAdz/AgAKAAIAAABLAdz/AgAKAAIAAABMAdz/AgAKAAIAAABNAdz/AgAKAAIAAABOAdz/AgAKAAIAAABPAdz/AgAKAAIAAABQAdz/AgAKAAIAAABRAdz/AgAKAAIAAABSAdz/AgAKAAIAAABSAdv/AgAKAAEAAABTAdr/AgALAAEAAABTAdn/AgALAAEAAABTAdj/AgALAAEAAABTAdf/AgALAAEAAABTAdb/AgALAAEAAABSAdb/AgAKAAEAAABSAdX/AgAKAAEAAABSAdT/AgAKAAEAAABSAdP/AgAKAAEAAABSAdL/AgAKAAEAAABAAdr/AgALAAAAAABAAdv/AgALAAIAAAA/Adv/AgAJAAIAAAA/Adr/AgAIAAAAAAA+Adr/AgAJAAIAAAA+Adn/AgAJAAEAAAA+Adj/AgALAAMAAAA9Adj/AgAKAAIAAAA/Adj/AgALAAEAAAA/Adn/AgALAAEAAAA/Adf/AgALAAEAAAA/Adb/AgAKAAMAAABAAdb/AgAKAAIAAABBAdb/AgAKAAIAAABCAdb/AgAKAAIAAABDAdb/AgAKAAIAAABEAdb/AgAKAAIAAABFAdb/AgAKAAIAAABGAdb/AgAKAAIAAABHAdb/AgAKAAIAAABIAdb/AgAKAAIAAABJAdb/AgAKAAIAAABKAdb/AgAKAAIAAABLAdb/AgALAAIAAABLAdX/AgAKAAMAAABMAdX/AgALAAIAAABMAdT/AgALAAEAAABMAdP/AgALAAEAAABMAdL/AgALAAEAAABLAdL/AgAKAAEAAABLAdP/AgAKAAEAAABLAdT/AgAKAAEAAABKAdT/AgAKAAEAAABKAdX/AgAKAAEAAABJAdX/AgAKAAEAAABIAdX/AgAKAAEAAABHAdX/AgAKAAEAAABGAdX/AgAKAAEAAABFAdX/AgAKAAEAAABEAdX/AgAKAAEAAABDAdX/AgAKAAEAAABCAdX/AgAKAAEAAABBAdX/AgAKAAEAAABAAdX/AgAKAAEAAAA/AdX/AgAKAAEAAAA+AdX/AgAKAAEAAAA+Adb/AgAKAAEAAAA+Adf/AgAKAAEAAAA9Adf/AgAKAAEAAAA8Adj/AgAJAAIAAAA8Adf/AgALAAMAAAA7Adf/AgAJAAIAAAA7Adb/AgALAAMAAAA8Adb/AgAKAAEAAAA9Adb/AgAKAAEAAAA6Adb/AgAKAAIAAAA5Adb/AgAJAAIAAAA5AdX/AgALAAMAAAA4AdX/AgAKAAIAAAA6AdX/AgAKAAEAAAA7AdX/AgAKAAEAAAA8AdX/AgAKAAEAAAA9AdX/AgAKAAEAAAA5AdT/AgAKAAEAAAA4AdT/AgAKAAEAAAA6AdT/AgAKAAEAAAA7AdT/AgAKAAEAAAA8AdT/AgAKAAEAAAA9AdT/AgAIAAMAAABMAdH/AgALAAEAAABMAdD/AgALAAEAAABMAc//AgALAAEAAABMAc7/AgALAAAAAABLAc7/AgAJAAAAAABLAc//AgAJAAEAAABLAdD/AgAJAAMAAABLAdH/AgAKAAEAAABKAdP/AgAKAAEAAABJAdP/AgAJAAMAAABJAdT/AgAKAAEAAABIAdT/AgAJAAMAAABHAdT/AgAKAAAAAABGAdT/AgAKAAAAAABFAdT/AgAKAAAAAABKAdL/AgAJAAMAAABKAdH/AgAJAAEAAABKAdD/AgAJAAAAAABJAdL/AgAJAAAAAABIAdP/AgAJAAAAAABEAdT/AgAKAAAAAABDAdT/AgAKAAAAAABCAdT/AgAKAAAAAABBAdT/AgAKAAAAAABAAdT/AgAKAAAAAAA/AdT/AgAKAAAAAAA+AdT/AgAKAAAAAABTAdv/AgALAAEAAABTAdz/AgALAAIAAABTAdX/AgALAAEAAABTAdT/AgALAAEAAABTAdP/AgALAAEAAABTAdL/AgALAAEAAABSAdH/AgAKAAEAAABRAdH/AgAJAAEAAABRAdD/AgAJAAEAAABRAc//AgAJAAAAAABSAc//AgAKAAAAAABTAc//AgALAAAAAABTAdD/AgALAAEAAABTAdH/AgALAAEAAABSAdD/AgAKAAEAAADoANH/AgAJAAIAAAAZAAAAAgAJAAAAAAAZAAEAAgAJAAEAAAAZAAIAAgAJAAMAAAAZAAMAAgAKAAEAAAAZAAQAAgAKAAEAAAAZAAUAAgAKAAIAAAAYAAUAAgAKAAIAAAAYAAQAAgAKAAEAAAAYAAMAAgAKAAEAAAAYAAIAAgAKAAAAAAAXAAIAAgAKAAAAAAAWAAIAAgAJAAAAAAAWAAMAAgAJAAEAAAAXAAMAAgAKAAEAAAAXAAQAAgAKAAEAAAAWAAQAAgAJAAEAAAAWAAUAAgAJAAIAAAAXAAUAAgAKAAIAAACZAOX/AgAKAAIAAACaAOX/AgALAAIAAACYAOX/AgAKAAIAAACYAOT/AgAKAAAAAACZAOT/AgAKAAAAAACaAOT/AgALAAAAAACXAOX/AgAJAAIAAACXAOT/AgAJAAAAAAA=")
@@ -1787,28 +1850,34 @@ tile_set = ExtResource("29_ib2iy")
 screen_manager = NodePath("../../screen_manager")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=1270457398]
-position = Vector2(13416, -384)
+position = Vector2(6708, -192)
 shape = SubResource("RectangleShape2D_josvm")
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=1801534370]
-position = Vector2(18300, -848)
+position = Vector2(9150, -424)
 shape = SubResource("RectangleShape2D_te83i")
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=1618850293]
-position = Vector2(21360, -2000)
+position = Vector2(10680, -1000)
 shape = SubResource("RectangleShape2D_03k06")
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=1624121327]
-position = Vector2(15156, -1072)
+position = Vector2(7578, -536)
 shape = SubResource("RectangleShape2D_5ymgr")
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=463055011]
-position = Vector2(7392, -336)
+position = Vector2(3696, -168)
 shape = SubResource("RectangleShape2D_josvm")
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=1564228523]
-position = Vector2(15812, 64)
+position = Vector2(7906, 32)
 shape = SubResource("RectangleShape2D_twc1r")
+one_way_collision_margin = 0.5
 
 [node name="screen_select" parent="." unique_id=1091239571 node_paths=PackedStringArray("panel") instance=ExtResource("18_wpuex")]
 panel = NodePath("Panel")
@@ -1915,24 +1984,24 @@ screen_manager = NodePath("../../../../../screen_manager")
 new_screen = NodePath("../../../../../screen_manager/screen_13")
 
 [node name="Label" type="Label" parent="." unique_id=1036803873]
-offset_left = 1744.0
-offset_right = 2016.0
-offset_bottom = 369.0
-theme_override_font_sizes/font_size = 270
+offset_left = 872
+offset_right = 1008
+offset_bottom = 184.5
+theme_override_font_sizes/font_size = 135
 text = "1"
 
 [node name="Label2" type="Label" parent="." unique_id=966539687]
-offset_left = 3072.0
-offset_top = -720.0
-offset_right = 3344.0
-offset_bottom = -351.0
-theme_override_font_sizes/font_size = 270
+offset_left = 1536
+offset_top = -360
+offset_right = 1672
+offset_bottom = -175.5
+theme_override_font_sizes/font_size = 135
 text = "1"
 
 [node name="Label3" type="Label" parent="." unique_id=1106617302]
-offset_left = 5184.0
-offset_top = -432.0
-offset_right = 5456.0
-offset_bottom = -63.0
-theme_override_font_sizes/font_size = 270
+offset_left = 2592
+offset_top = -216
+offset_right = 2728
+offset_bottom = -31.5
+theme_override_font_sizes/font_size = 135
 text = "1"

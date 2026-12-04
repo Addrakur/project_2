@@ -1,23 +1,41 @@
 [gd_scene format=4 uid="uid://077eo1dbp8l8"]
 
 [ext_resource type="Script" uid="uid://bnvqoglkbsle4" path="res://worlds/world.gd" id="1_xw1xx"]
+
 [ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="2_858ox"]
+
 [ext_resource type="Script" uid="uid://cmnl8rde72dq3" path="res://screen_manager/screen_manager.gd" id="3_66mp7"]
+
 [ext_resource type="PackedScene" uid="uid://bx2l4ln2h5uh" path="res://testes/player.tscn" id="4_66mp7"]
+
 [ext_resource type="Script" uid="uid://c6q8tsrrnwhev" path="res://screen_manager/screen.gd" id="4_shcc5"]
+
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="5_5q6nr"]
+
 [ext_resource type="PackedScene" uid="uid://sfv4u8eql4q3" path="res://componentes/kill_player_area.tscn" id="5_kneej"]
+
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="6_14hpg"]
+
 [ext_resource type="PackedScene" uid="uid://l1do0crllgv2" path="res://componentes/no_gravity_area.tscn" id="7_f8rr5"]
+
 [ext_resource type="PackedScene" uid="uid://cckpemnvqsmct" path="res://screen_manager/screen_changer.tscn" id="8_ygbqc"]
-[ext_resource type="Texture2D" uid="uid://u1xofxugo8ta" path="res://assets/forest/moving_enemy_small.png" id="9_l8vdu"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/moving_enemy_small.png" id="9_l8vdu"]
+
 [ext_resource type="TileSet" uid="uid://crsmnwdfxnb7y" path="res://assets/tilesets/kill_tileset.tres" id="10_l2u01"]
-[ext_resource type="Texture2D" uid="uid://clhjy03c35jly" path="res://assets/forest/moving_enemy.png" id="10_sfp2s"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/forest/moving_enemy.png" id="10_sfp2s"]
+
 [ext_resource type="PackedScene" uid="uid://bs5c8ijf6lcnb" path="res://componentes/path_trace.tscn" id="11_h4kwi"]
+
 [ext_resource type="PackedScene" uid="uid://bc0h52fcbkhl2" path="res://componentes/level_select.tscn" id="12_or5nk"]
+
 [ext_resource type="PackedScene" uid="uid://bufx41cujorwi" path="res://componentes/moving_plat.tscn" id="13_jbrhb"]
+
 [ext_resource type="PackedScene" uid="uid://cwejeh6yahf8j" path="res://componentes/screen_select_button.tscn" id="13_l8vdu"]
-[ext_resource type="Texture2D" uid="uid://33ri277wn0iu" path="res://icon.svg" id="14_dsiu5"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/icon.png" id="14_dsiu5"]
+
 [ext_resource type="TileSet" uid="uid://rgrth2qygjbm" path="res://assets/tilesets/placeholder_ground.tres" id="14_ygbqc"]
 
 [sub_resource type="Resource" id="Resource_l2u01"]
@@ -25,40 +43,44 @@ script = ExtResource("6_14hpg")
 duration = 0.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kgh6r"]
-size = Vector2(1272, 624)
+size = Vector2(636, 312)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l8bk6"]
-size = Vector2(1952, 616)
+size = Vector2(976, 308)
 
 [sub_resource type="Curve2D" id="Curve2D_or5nk"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 3592, -656, 0, 0, 0, 0, 4240, -656)
+"points": PackedVector2Array(0, 0, 0, 0, 1796, -328, 0, 0, 0, 0, 2120, -328)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="Curve2D" id="Curve2D_l8vdu"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 5040, -408, 0, 0, 0, 0, 5584, -408)
+"points": PackedVector2Array(0, 0, 0, 0, 2520, -204, 0, 0, 0, 0, 2792, -204)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="Curve2D" id="Curve2D_sfp2s"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 6384, -688, 0, 0, 0, 0, 6384, -1320)
+"points": PackedVector2Array(0, 0, 0, 0, 3192, -344, 0, 0, 0, 0, 3192, -660)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hx05f"]
-size = Vector2(1712, 512)
+size = Vector2(856, 256)
 
 [sub_resource type="Curve2D" id="Curve2D_h4kwi"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 7056, -1520, 0, 0, 0, 0, 7056, -1360)
+"points": PackedVector2Array(0, 0, 0, 0, 3528, -760, 0, 0, 0, 0, 3528, -680)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kgh6r"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Animation" id="Animation_l8vdu"]
 resource_name = "1"
@@ -101,12 +123,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_ygbqc"]
 _data = {
-"points": PackedVector2Array(0.16589862, -64.41872, -0.16589862, 64.41872, 7648, -1536, -96.226494, -0.31863075, 96.226494, 0.31863075, 7776, -1440, 0, 56.726814, 0, -56.726814, 7904, -1536, 88.579346, -0.6372615, -88.579346, 0.6372615, 7776, -1632, -0.5266624, -64.51614, 0.5266624, 64.51614, 7648, -1536)
+"points": PackedVector2Array(0.08294931, -32.20936, -0.08294931, 32.20936, 3824, -768, -48.113247, -0.159315375, 48.113247, 0.159315375, 3888, -720, 0, 28.363407, 0, -28.363407, 3952, -768, 44.289673, -0.31863075, -44.289673, 0.31863075, 3888, -816, -0.2633312, -32.25807, 0.2633312, 32.25807, 3824, -768)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_l8bk6"]
-radius = 16.000053
+radius = 8.0000265
 
 [sub_resource type="Animation" id="Animation_wp772"]
 resource_name = "1"
@@ -148,16 +171,17 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_safmn"]
-size = Vector2(896, 880)
+size = Vector2(448, 440)
 
 [sub_resource type="Curve2D" id="Curve2D_wp772"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 9008, -1328, 0, 0, 0, 0, 9136, -1328)
+"points": PackedVector2Array(0, 0, 0, 0, 4504, -664, 0, 0, 0, 0, 4568, -664)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hx05f"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Animation" id="Animation_dsiu5"]
 resource_name = "1"
@@ -200,12 +224,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_7l771"]
 _data = {
-"points": PackedVector2Array(0, -24.657372, 0, 24.657372, 9008, -1168, -40.696632, 0.23939195, 40.696632, -0.23939195, 9072, -1120, -0.23939197, 23.699802, 0.23939197, -23.699802, 9136, -1168, 39.739067, 0.23939197, -39.739067, -0.23939197, 9072, -1216, -0.47878394, -23.699806, 0.47878394, 23.699806, 9008, -1168)
+"points": PackedVector2Array(0, -12.328686, 0, 12.328686, 4504, -584, -20.348316, 0.119695975, 20.348316, -0.119695975, 4536, -560, -0.119695985, 11.849901, 0.119695985, -11.849901, 4568, -584, 19.8695335, 0.119695985, -19.8695335, -0.119695985, 4536, -608, -0.23939197, -11.849903, 0.23939197, 11.849903, 4504, -584)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_safmn"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Animation" id="Animation_b3mph"]
 resource_name = "1"
@@ -247,16 +272,17 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tbs8b"]
-size = Vector2(1288, 504)
+size = Vector2(644, 252)
 
 [sub_resource type="Curve2D" id="Curve2D_jbrhb"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 9600, -1088, 0, 0, 0, 0, 9600, -896)
+"points": PackedVector2Array(0, 0, 0, 0, 4800, -544, 0, 0, 0, 0, 4800, -448)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tbs8b"]
-radius = 32.984844
+radius = 16.492422
 
 [sub_resource type="Animation" id="Animation_h4kwi"]
 resource_name = "1"
@@ -299,12 +325,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_dsiu5"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 9728, -1216, 0, 0, 0, 0, 9888, -1056)
+"points": PackedVector2Array(0, 0, 0, 0, 4864, -608, 0, 0, 0, 0, 4944, -528)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_0sbul"]
-radius = 33.94043
+radius = 16.970215
 
 [sub_resource type="Animation" id="Animation_htdgr"]
 resource_name = "1"
@@ -347,12 +374,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_5i2g2"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 9928, -1216, 0, 0, 0, 0, 10496, -1216)
+"points": PackedVector2Array(0, 0, 0, 0, 4964, -608, 0, 0, 0, 0, 5248, -608)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_lk3av"]
-radius = 32.0
+radius = 16
 
 [sub_resource type="Animation" id="Animation_g02p2"]
 resource_name = "1"
@@ -395,45 +423,50 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_htdgr"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 11000, -992, 0, 0, 0, 0, 11872, -992)
+"points": PackedVector2Array(0, 0, 0, 0, 5500, -496, 0, 0, 0, 0, 5936, -496)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="Curve2D" id="Curve2D_b3mph"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 10736, -976, 0, 0, 0, 0, 11368, -976)
+"points": PackedVector2Array(0, 0, 0, 0, 5368, -488, 0, 0, 0, 0, 5684, -488)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cmw4r"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_krgl0"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 10736, -944, 0, 0, 0, 0, 11368, -944)
+"points": PackedVector2Array(0, 0, 0, 0, 5368, -472, 0, 0, 0, 0, 5684, -472)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vmmvf"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_g02p2"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 10736, -912, 0, 0, 0, 0, 11368, -912)
+"points": PackedVector2Array(0, 0, 0, 0, 5368, -456, 0, 0, 0, 0, 5684, -456)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_msi7d"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_p3t8e"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 10736, -880, 0, 0, 0, 0, 11368, -880)
+"points": PackedVector2Array(0, 0, 0, 0, 5368, -440, 0, 0, 0, 0, 5684, -440)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4vr20"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Animation" id="Animation_mf7hm"]
 resource_name = "1"
@@ -548,48 +581,53 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_mf7hm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 11952, -1104, 0, 0, 0, 0, 11952, -1008)
+"points": PackedVector2Array(0, 0, 0, 0, 5976, -552, 0, 0, 0, 0, 5976, -504)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6n0s8"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_hoqrm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 11984, -1104, 0, 0, 0, 0, 11984, -1008)
+"points": PackedVector2Array(0, 0, 0, 0, 5992, -552, 0, 0, 0, 0, 5992, -504)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_h45re"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_neorj"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 12016, -1104, 0, 0, 0, 0, 12016, -1008)
+"points": PackedVector2Array(0, 0, 0, 0, 6008, -552, 0, 0, 0, 0, 6008, -504)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_dyrfe"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_1gvqk"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 12048, -1104, 0, 0, 0, 0, 12048, -1008)
+"points": PackedVector2Array(0, 0, 0, 0, 6024, -552, 0, 0, 0, 0, 6024, -504)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_teg3r"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_hiq0h"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 12080, -1104, 0, 0, 0, 0, 12080, -1008)
+"points": PackedVector2Array(0, 0, 0, 0, 6040, -552, 0, 0, 0, 0, 6040, -504)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_727eo"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Animation" id="Animation_neorj"]
 resource_name = "1"
@@ -728,27 +766,30 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_1lmth"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 12512, -1024, 0, 0, 0, 0, 13056, -1024)
+"points": PackedVector2Array(0, 0, 0, 0, 6256, -512, 0, 0, 0, 0, 6528, -512)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_on3h0"]
-radius = 40.0
+radius = 20
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kpjlo"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_u43j4"]
 _data = {
-"points": PackedVector2Array(0.13512914, -31.215149, -0.13512914, 31.215149, -24, 64, -32.296192, 0.13513193, 32.296192, -0.13513193, 32, 120, 1.3821777e-06, 31.620539, -1.3821777e-06, -31.620539, 88, 64, 32.296192, 0.13512911, -32.296192, -0.13512911, 32, 8, -1.4007092e-06, -32.16106, 1.4007092e-06, 32.16106, -24, 64)
+"points": PackedVector2Array(0.06756457, -15.6075745, -0.06756457, 15.6075745, -12, 32, -16.148096, 0.067565965, 16.148096, -0.067565965, 16, 60, 6.9108885e-7, 15.8102695, -6.9108885e-7, -15.8102695, 44, 32, 16.148096, 0.067564555, -16.148096, -0.067564555, 16, 4, -7.003546e-7, -16.08053, 7.003546e-7, 16.08053, -12, 32)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="Curve2D" id="Curve2D_pwjrm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 80, -64, 0, 0, 0, 0, 24, -120)
+"points": PackedVector2Array(0, 0, 0, 0, 40, -32, 0, 0, 0, 0, 12, -60)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="Animation" id="Animation_hiq0h"]
 resource_name = "1"
@@ -815,66 +856,73 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_io8ps"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 13520, -816, 0, 0, 0, 0, 13520, -1112)
+"points": PackedVector2Array(0, 0, 0, 0, 6760, -408, 0, 0, 0, 0, 6760, -556)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vbrah"]
-radius = 40.0
+radius = 20
 
 [sub_resource type="Curve2D" id="Curve2D_gnnvi"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 13904, -704, 0, 0, 0, 0, 13624, -704)
+"points": PackedVector2Array(0, 0, 0, 0, 6952, -352, 0, 0, 0, 0, 6812, -352)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_dxfjl"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_gjbpm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 592, 296, 0, 0, 0, 0, 848, 296)
+"points": PackedVector2Array(0, 0, 0, 0, 296, 148, 0, 0, 0, 0, 424, 148)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_28dub"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_ne54p"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 14256, -768, 0, 0, 0, 0, 14000, -768)
+"points": PackedVector2Array(0, 0, 0, 0, 7128, -384, 0, 0, 0, 0, 7000, -384)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6aucr"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_ov5c5"]
 _data = {
-"points": PackedVector2Array(-44.158913, -0.019784868, 44.158913, 0.019784868, 14096, -848, 0.23741351, 35.63181, -0.23741351, -35.63181, 14168, -912, 43.76322, -0.1978446, -43.76322, 0.1978446, 14096, -976, 0.019784465, -35.63181, -0.019784465, 35.63181, 14024, -912, -43.78301, 0, 43.78301, 0, 14096, -848)
+"points": PackedVector2Array(-22.0794565, -0.009892434, 22.0794565, 0.009892434, 7048, -424, 0.118706755, 17.815905, -0.118706755, -17.815905, 7084, -456, 21.88161, -0.0989223, -21.88161, 0.0989223, 7048, -488, 0.0098922325, -17.815905, -0.0098922325, 17.815905, 7012, -456, -21.891505, 0, 21.891505, 0, 7048, -424)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_r6rwd"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_xiotr"]
 _data = {
-"points": PackedVector2Array(-44.613956, 0.21762906, 44.613956, -0.21762906, 13840, -976, 0, -35.691166, 0, 35.691166, 13912, -912, 44.1787, 0, -44.1787, 0, 13840, -848, 0, 35.691166, 0, -35.691166, 13768, -912, -43.52581, -0.21762906, 43.52581, 0.21762906, 13840, -976)
+"points": PackedVector2Array(-22.306978, 0.10881453, 22.306978, -0.10881453, 6920, -488, 0, -17.845583, 0, 17.845583, 6956, -456, 22.08935, 0, -22.08935, 0, 6920, -424, 0, 17.845583, 0, -17.845583, 6884, -456, -21.762905, -0.10881453, 21.762905, 0.10881453, 6920, -488)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_guvay"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Curve2D" id="Curve2D_kyukn"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 13968, -976, 0, 0, 0, 0, 13968, -848)
+"points": PackedVector2Array(0, 0, 0, 0, 6984, -488, 0, 0, 0, 0, 6984, -424)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6rg43"]
-radius = 16.0
+radius = 8
 
 [sub_resource type="Animation" id="Animation_u43j4"]
 resource_name = "1"
@@ -1091,12 +1139,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_dna5h"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 14560, -952, 0, 0, 0, 0, 14728, -976)
+"points": PackedVector2Array(0, 0, 0, 0, 7280, -476, 0, 0, 0, 0, 7364, -488)
 }
 point_count = 2
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lk3av"]
-size = Vector2(80, 32)
+size = Vector2(40, 16)
 
 [sub_resource type="Animation" id="Animation_ov5c5"]
 resource_name = "1"
@@ -1152,12 +1201,13 @@ _data = {
 
 [sub_resource type="Curve2D" id="Curve2D_k3m20"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 14520, -1200, 0, 0, 0, 0, 14520, -1040, 0, 0, 0, 0, 14840, -1040, 0, 0, 0, 0, 14840, -1200, 0, 0, 0, 0, 14520, -1200)
+"points": PackedVector2Array(0, 0, 0, 0, 7260, -600, 0, 0, 0, 0, 7260, -520, 0, 0, 0, 0, 7420, -520, 0, 0, 0, 0, 7420, -600, 0, 0, 0, 0, 7260, -600)
 }
 point_count = 5
+bake_interval = 2.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cmw4r"]
-size = Vector2(16, 112)
+size = Vector2(8, 56)
 
 [sub_resource type="Animation" id="Animation_4vriq"]
 resource_name = "1"
@@ -1199,10 +1249,10 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0sbul"]
-size = Vector2(402, 20)
+size = Vector2(201, 10)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ygbqc"]
-size = Vector2(1009, 20)
+size = Vector2(504.5, 10)
 
 [node name="world_3" type="Node2D" unique_id=1238504135 node_paths=PackedStringArray("player")]
 script = ExtResource("1_xw1xx")
@@ -1211,8 +1261,8 @@ metadata/_custom_type_script = "uid://bnvqoglkbsle4"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=299520503]
 physics_interpolation_mode = 1
-position = Vector2(400, -137)
-zoom = Vector2(0.8, 0.8)
+position = Vector2(200, -68.5)
+zoom = Vector2(1.6, 1.6)
 process_callback = 0
 editor_draw_limits = true
 
@@ -1237,11 +1287,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="0" type="Node2D" parent="ScreenManager/screen_0" unique_id=1649477202 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(400, -137)
+position = Vector2(200, -68.5)
 script = ExtResource("5_5q6nr")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1250,20 +1300,22 @@ limit_target = NodePath("../CollisionShape2D")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="0_1" type="Marker2D" parent="ScreenManager/screen_0" unique_id=1349251189]
-position = Vector2(64, -40)
+position = Vector2(32, -20)
 
 [node name="0_2" type="Marker2D" parent="ScreenManager/screen_0" unique_id=1379050603]
-position = Vector2(1232, -360)
+position = Vector2(616, -180)
 
 [node name="no_gravity_area" parent="ScreenManager/screen_0" unique_id=1481833113 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_0/no_gravity_area" unique_id=938068439]
-polygon = PackedVector2Array(216, -128, 344, -128, 504, -320, 608, -320, 744, -184, 600, -184, 600, 72, 976, 72, 976, -280, 880, -280, 880, -528, 216, -528)
+polygon = PackedVector2Array(108, -64, 172, -64, 252, -160, 304, -160, 372, -92, 300, -92, 300, 36, 488, 36, 488, -140, 440, -140, 440, -264, 108, -264)
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_0" unique_id=128095793]
-position = Vector2(636, -224)
+position = Vector2(318, -112)
 shape = SubResource("RectangleShape2D_kgh6r")
+one_way_collision_margin = 0.5
 
 [node name="screen_changer_0_1" parent="ScreenManager/screen_0" unique_id=1807783727 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1274,7 +1326,7 @@ checkpoint = NodePath("../../screen_1/1_1")
 
 [node name="CollisionPolygon2D" type="Polygon2D" parent="ScreenManager/screen_0/screen_changer_0_1" unique_id=1006815606]
 visible = false
-polygon = PackedVector2Array(1288, -456, 1288, -344, 1320, -344, 1320, -456)
+polygon = PackedVector2Array(644, -228, 644, -172, 660, -172, 660, -228)
 
 [node name="screen_1" type="Node2D" parent="ScreenManager" unique_id=1692048564 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("4_shcc5")
@@ -1284,11 +1336,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="1" type="Node2D" parent="ScreenManager/screen_1" unique_id=499786584 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(1672, -537)
+position = Vector2(836, -268.5)
 script = ExtResource("5_5q6nr")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1297,20 +1349,22 @@ limit_target = NodePath("../CollisionShape2D")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_1" unique_id=1831116807]
-position = Vector2(2248, -620)
+position = Vector2(1124, -310)
 shape = SubResource("RectangleShape2D_l8bk6")
+one_way_collision_margin = 0.5
 
 [node name="1_1" type="Marker2D" parent="ScreenManager/screen_1" unique_id=1467304598]
-position = Vector2(1312, -360)
+position = Vector2(656, -180)
 
 [node name="1_2" type="Marker2D" parent="ScreenManager/screen_1" unique_id=1894019069]
-position = Vector2(3184, -488)
+position = Vector2(1592, -244)
 
 [node name="no_gravity_area" parent="ScreenManager/screen_1" unique_id=540811244 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_1/no_gravity_area" unique_id=1282419980]
-polygon = PackedVector2Array(1520, -568, 1672, -720, 1760, -632, 3048, -632, 3048, -400, 1688, -400)
+polygon = PackedVector2Array(760, -284, 836, -360, 880, -316, 1524, -316, 1524, -200, 844, -200)
+one_way_collision_margin = 0.5
 
 [node name="screen_changer_1_0" parent="ScreenManager/screen_1" unique_id=1104413851 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1321,7 +1375,7 @@ checkpoint = NodePath("../../screen_0/0_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_1/screen_changer_1_0" unique_id=1194967081]
 visible = false
-polygon = PackedVector2Array(1256, -344, 1224, -344, 1224, -456, 1256, -456)
+polygon = PackedVector2Array(628, -172, 612, -172, 612, -228, 628, -228)
 
 [node name="screen_changer_1_2" parent="ScreenManager/screen_1" unique_id=2009514250 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1332,7 +1386,7 @@ checkpoint = NodePath("../../screen_2/2_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_1/screen_changer_1_2" unique_id=140463650]
 visible = false
-polygon = PackedVector2Array(3272, -472, 3272, -584, 3240, -584, 3240, -472)
+polygon = PackedVector2Array(1636, -236, 1636, -292, 1620, -292, 1620, -236)
 
 [node name="screen_2" type="Node2D" parent="ScreenManager" unique_id=1671433858 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("4_shcc5")
@@ -1342,12 +1396,12 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="2" type="Node2D" parent="ScreenManager/screen_2" unique_id=902898238 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(3592, -656)
+position = Vector2(1796, -328)
 script = ExtResource("5_5q6nr")
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../Path2D")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1355,10 +1409,10 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="2_1" type="Marker2D" parent="ScreenManager/screen_2" unique_id=1897992983]
-position = Vector2(3264, -488)
+position = Vector2(1632, -244)
 
 [node name="2_2" type="Marker2D" parent="ScreenManager/screen_2" unique_id=336688545]
-position = Vector2(4600, -520)
+position = Vector2(2300, -260)
 
 [node name="Path2D" type="Path2D" parent="ScreenManager/screen_2" unique_id=1639973162]
 curve = SubResource("Curve2D_or5nk")
@@ -1367,13 +1421,15 @@ curve = SubResource("Curve2D_or5nk")
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_2/no_gravity_area" unique_id=1157614915]
-polygon = PackedVector2Array(3352, -608, 3464, -608, 3464, -667.28876, 3464, -704, 3352, -704)
+polygon = PackedVector2Array(1676, -304, 1732, -304, 1732, -333.64438, 1732, -352, 1676, -352)
+one_way_collision_margin = 0.5
 
 [node name="no_gravity_area2" parent="ScreenManager/screen_2" unique_id=1061930044 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_2/no_gravity_area2" unique_id=1233612665]
-polygon = PackedVector2Array(4040, -728, 4040, -840, 4552, -840, 4552, -464, 4184, -464)
+polygon = PackedVector2Array(2020, -364, 2020, -420, 2276, -420, 2276, -232, 2092, -232)
+one_way_collision_margin = 0.5
 
 [node name="screen_changer_2_1" parent="ScreenManager/screen_2" unique_id=1739649866 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 visible = false
@@ -1384,7 +1440,7 @@ door_shape = NodePath("Polygon2D")
 checkpoint = NodePath("../../screen_1/1_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_2/screen_changer_2_1" unique_id=1536365474]
-polygon = PackedVector2Array(3176, -472, 3176, -584, 3208, -584, 3208, -472)
+polygon = PackedVector2Array(1588, -236, 1588, -292, 1604, -292, 1604, -236)
 
 [node name="screen_changer_2_3" parent="ScreenManager/screen_2" unique_id=224198358 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1395,7 +1451,7 @@ checkpoint = NodePath("../../screen_3/3_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_2/screen_changer_2_3" unique_id=1784182238]
 visible = false
-polygon = PackedVector2Array(4688, -504, 4688, -584, 4656, -584, 4656, -504)
+polygon = PackedVector2Array(2344, -252, 2344, -292, 2328, -292, 2328, -252)
 
 [node name="screen_3" type="Node2D" parent="ScreenManager" unique_id=2083347948 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("4_shcc5")
@@ -1405,12 +1461,12 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="3" type="Node2D" parent="ScreenManager/screen_3" unique_id=2028786785 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(5040, -408)
+position = Vector2(2520, -204)
 script = ExtResource("5_5q6nr")
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../Path2D")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1418,10 +1474,10 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="3_1" type="Marker2D" parent="ScreenManager/screen_3" unique_id=135880039]
-position = Vector2(4680, -520)
+position = Vector2(2340, -260)
 
 [node name="3_2" type="Marker2D" parent="ScreenManager/screen_3" unique_id=787976021]
-position = Vector2(5944, -520)
+position = Vector2(2972, -260)
 
 [node name="Path2D" type="Path2D" parent="ScreenManager/screen_3" unique_id=589885876]
 curve = SubResource("Curve2D_l8vdu")
@@ -1430,7 +1486,8 @@ curve = SubResource("Curve2D_l8vdu")
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_3/no_gravity_area" unique_id=217302476]
-polygon = PackedVector2Array(4840, -360, 4728, -360, 4728, -208, 5712, -208, 5712, -472, 5368, -472, 5368, -352, 5168, -352, 5168, -424, 5072, -424, 5072, -360)
+polygon = PackedVector2Array(2420, -180, 2364, -180, 2364, -104, 2856, -104, 2856, -236, 2684, -236, 2684, -176, 2584, -176, 2584, -212, 2536, -212, 2536, -180)
+one_way_collision_margin = 0.5
 
 [node name="screen_changer_3_2" parent="ScreenManager/screen_3" unique_id=1830007156 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1441,7 +1498,7 @@ checkpoint = NodePath("../../screen_2/2_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_3/screen_changer_3_2" unique_id=2008609290]
 visible = false
-polygon = PackedVector2Array(4592, -504, 4592, -584, 4624, -584, 4624, -504)
+polygon = PackedVector2Array(2296, -252, 2296, -292, 2312, -292, 2312, -252)
 
 [node name="screen_changer_3_4" parent="ScreenManager/screen_3" unique_id=1734314743 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1452,7 +1509,7 @@ checkpoint = NodePath("../../screen_4/4_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_3/screen_changer_3_4" unique_id=1879270070]
 visible = false
-polygon = PackedVector2Array(6024, -504, 6024, -584, 6000, -584, 6000, -504)
+polygon = PackedVector2Array(3012, -252, 3012, -292, 3000, -292, 3000, -252)
 
 [node name="screen_4" type="Node2D" parent="ScreenManager" unique_id=1796996438 node_paths=PackedStringArray("camera", "default_checkpoint")]
 script = ExtResource("4_shcc5")
@@ -1462,12 +1519,12 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="4" type="Node2D" parent="ScreenManager/screen_4" unique_id=1144993778 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(6384, -688)
+position = Vector2(3192, -344)
 script = ExtResource("5_5q6nr")
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../Path2D")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1478,34 +1535,38 @@ metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 curve = SubResource("Curve2D_sfp2s")
 
 [node name="4_1" type="Marker2D" parent="ScreenManager/screen_4" unique_id=835437318]
-position = Vector2(6016, -520)
+position = Vector2(3008, -260)
 
 [node name="4_2" type="Marker2D" parent="ScreenManager/screen_4" unique_id=1393657498]
-position = Vector2(6744, -1384)
+position = Vector2(3372, -692)
 
 [node name="no_gravity_area2" parent="ScreenManager/screen_4" unique_id=1233539665 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_4/no_gravity_area2" unique_id=1765595208]
-polygon = PackedVector2Array(6600, -760, 6464, -968, 6728, -968, 6728, -760)
+polygon = PackedVector2Array(3300, -380, 3232, -484, 3364, -484, 3364, -380)
+one_way_collision_margin = 0.5
 
 [node name="no_gravity_area" parent="ScreenManager/screen_4" unique_id=1450640945 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_4/no_gravity_area" unique_id=1350481642]
-polygon = PackedVector2Array(6296, -776, 6296, -640, 6440, -640, 6504, -704, 6432, -776)
+polygon = PackedVector2Array(3148, -388, 3148, -320, 3220, -320, 3252, -352, 3216, -388)
+one_way_collision_margin = 0.5
 
 [node name="no_gravity_area3" parent="ScreenManager/screen_4" unique_id=1793989873 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_4/no_gravity_area3" unique_id=543764569]
-polygon = PackedVector2Array(6040, -856, 6208, -856, 6208, -1120, 6040, -1120)
+polygon = PackedVector2Array(3020, -428, 3104, -428, 3104, -560, 3020, -560)
+one_way_collision_margin = 0.5
 
 [node name="no_gravity_area4" parent="ScreenManager/screen_4" unique_id=56506988 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_4/no_gravity_area4" unique_id=664112668]
-polygon = PackedVector2Array(6040, -1312, 6184, -1312, 6184, -1512, 6040, -1512)
+polygon = PackedVector2Array(3020, -656, 3092, -656, 3092, -756, 3020, -756)
+one_way_collision_margin = 0.5
 
 [node name="screen_changer_4_3" parent="ScreenManager/screen_4" unique_id=1512439459 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1516,7 +1577,7 @@ checkpoint = NodePath("../../screen_3/3_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_4/screen_changer_4_3" unique_id=1948888732]
 visible = false
-polygon = PackedVector2Array(5936, -504, 5936, -584, 5968, -584, 5968, -504)
+polygon = PackedVector2Array(2968, -252, 2968, -292, 2984, -292, 2984, -252)
 
 [node name="screen_changer_4_5" parent="ScreenManager/screen_4" unique_id=1918959504 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1527,7 +1588,7 @@ checkpoint = NodePath("../../screen_5/5_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_4/screen_changer_4_5" unique_id=427504712]
 visible = false
-polygon = PackedVector2Array(6832, -1368, 6832, -1528, 6800, -1512, 6800, -1368)
+polygon = PackedVector2Array(3416, -684, 3416, -764, 3400, -756, 3400, -684)
 
 [node name="screen_5" type="Node2D" parent="ScreenManager" unique_id=864584462 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -1538,11 +1599,11 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="5" type="Node2D" parent="ScreenManager/screen_5" unique_id=76084207 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(7184, -1529)
+position = Vector2(3592, -764.5)
 script = ExtResource("5_5q6nr")
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -1551,28 +1612,31 @@ limit_target = NodePath("../CollisionShape2D")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_5" unique_id=924426894]
-position = Vector2(7640, -1560)
+position = Vector2(3820, -780)
 shape = SubResource("RectangleShape2D_hx05f")
+one_way_collision_margin = 0.5
 
 [node name="5_1" type="Marker2D" parent="ScreenManager/screen_5" unique_id=1757735192]
-position = Vector2(6824, -1384)
+position = Vector2(3412, -692)
 
 [node name="5_2" type="Marker2D" parent="ScreenManager/screen_5" unique_id=315766029]
-position = Vector2(8456, -1608)
+position = Vector2(4228, -804)
 
 [node name="no_gravity_area" parent="ScreenManager/screen_5" unique_id=1371304741 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_5/no_gravity_area" unique_id=1521291744]
-polygon = PackedVector2Array(7176, -1408, 7168, -1544, 7264, -1640, 7264, -1496)
+polygon = PackedVector2Array(3588, -704, 3584, -772, 3632, -820, 3632, -748)
+one_way_collision_margin = 0.5
 
 [node name="enemy_1" type="Path2D" parent="ScreenManager/screen_5" unique_id=1135682272]
 curve = SubResource("Curve2D_h4kwi")
 
 [node name="path_trace" parent="ScreenManager/screen_5/enemy_1" unique_id=1462285140 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_5/enemy_1" unique_id=926748381]
-position = Vector2(7056, -1520)
+position = Vector2(3528, -760)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_5/enemy_1/PathFollow2D" unique_id=492780754 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -1583,16 +1647,17 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_5/enemy_1/PathFollow2D/kill_player_area" unique_id=1763617741]
 shape = SubResource("CircleShape2D_kgh6r")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_5/enemy_1" unique_id=2069561166]
 libraries/ = SubResource("AnimationLibrary_h4kwi")
 
 [node name="enemy_2" type="Path2D" parent="ScreenManager/screen_5" unique_id=799995382]
-position = Vector2(0, -56)
+position = Vector2(0, -28)
 curve = SubResource("Curve2D_ygbqc")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_5/enemy_2" unique_id=1937288180]
-position = Vector2(7648, -1536)
+position = Vector2(3824, -768)
 rotation = 1.5733734
 rotates = false
 
@@ -1605,6 +1670,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_5/enemy_2/PathFollow2D/kill_player_area" unique_id=1700374920]
 shape = SubResource("CircleShape2D_l8bk6")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_5/enemy_2" unique_id=56294283]
 libraries/ = SubResource("AnimationLibrary_dsiu5")
@@ -1618,7 +1684,7 @@ checkpoint = NodePath("../../screen_4/4_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_5/screen_changer_5_4" unique_id=296635313]
 visible = false
-polygon = PackedVector2Array(6736, -1368, 6736, -1512, 6768, -1512, 6768, -1368)
+polygon = PackedVector2Array(3368, -684, 3368, -756, 3384, -756, 3384, -684)
 
 [node name="screen_changer_5_6" parent="ScreenManager/screen_5" unique_id=1437356608 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1629,7 +1695,7 @@ checkpoint = NodePath("../../screen_6/6_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_5/screen_changer_5_6" unique_id=887291293]
 visible = false
-polygon = PackedVector2Array(8544, -1592, 8544, -1704, 8512, -1704, 8512, -1592)
+polygon = PackedVector2Array(4272, -796, 4272, -852, 4256, -852, 4256, -796)
 
 [node name="screen_6" type="Node2D" parent="ScreenManager" unique_id=50829541 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -1640,8 +1706,9 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="6" type="Node2D" parent="ScreenManager/screen_6" unique_id=1207834609 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(8816, -1116)
+position = Vector2(4408, -558)
 script = ExtResource("5_5q6nr")
+zoom = Vector2(2, 2)
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
 tween_resource = SubResource("Resource_l2u01")
@@ -1652,28 +1719,31 @@ limit_target = NodePath("../CollisionShape2D")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="6_1" type="Marker2D" parent="ScreenManager/screen_6" unique_id=632486420]
-position = Vector2(8536, -1608)
+position = Vector2(4268, -804)
 
 [node name="6_2" type="Marker2D" parent="ScreenManager/screen_6" unique_id=688305982]
-position = Vector2(9352, -968)
+position = Vector2(4676, -484)
 
 [node name="no_gravity_area" parent="ScreenManager/screen_6" unique_id=1232447451 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_6/no_gravity_area" unique_id=56562266]
-polygon = PackedVector2Array(8664, -1592, 8664, -1488, 8976, -1488, 8976, -1056, 9168, -1056, 9168, -1576, 8960, -1576, 8872, -1664, 8800, -1592)
+polygon = PackedVector2Array(4332, -796, 4332, -744, 4488, -744, 4488, -528, 4584, -528, 4584, -788, 4480, -788, 4436, -832, 4400, -796)
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_6" unique_id=646764563]
-position = Vector2(8944, -1376)
+position = Vector2(4472, -688)
 shape = SubResource("RectangleShape2D_safmn")
+one_way_collision_margin = 0.5
 
 [node name="linha_reta" type="Path2D" parent="ScreenManager/screen_6" unique_id=1625460377]
 curve = SubResource("Curve2D_wp772")
 
 [node name="path_trace" parent="ScreenManager/screen_6/linha_reta" unique_id=1262242176 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_6/linha_reta" unique_id=1445507579]
-position = Vector2(9008, -1328)
+position = Vector2(4504, -664)
 
 [node name="kill_player_area" parent="ScreenManager/screen_6/linha_reta/PathFollow2D" unique_id=1776851951 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../..")
@@ -1683,6 +1753,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_6/linha_reta/PathFollow2D/kill_player_area" unique_id=1884212107]
 shape = SubResource("CircleShape2D_hx05f")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_6/linha_reta" unique_id=31588530]
 libraries/ = SubResource("AnimationLibrary_htdgr")
@@ -1691,7 +1762,7 @@ libraries/ = SubResource("AnimationLibrary_htdgr")
 curve = SubResource("Curve2D_7l771")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_6/circular" unique_id=436301179]
-position = Vector2(9008, -1168)
+position = Vector2(4504, -584)
 rotation = 1.5707964
 rotates = false
 
@@ -1703,6 +1774,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_6/circular/PathFollow2D/kill_player_area" unique_id=88662430]
 shape = SubResource("CircleShape2D_safmn")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_6/circular" unique_id=47685753]
 libraries/ = SubResource("AnimationLibrary_g02p2")
@@ -1716,7 +1788,7 @@ checkpoint = NodePath("../../screen_5/5_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_6/screen_changer_6_5" unique_id=1840589536]
 visible = false
-polygon = PackedVector2Array(8448, -1592, 8448, -1704, 8480, -1704, 8480, -1592)
+polygon = PackedVector2Array(4224, -796, 4224, -852, 4240, -852, 4240, -796)
 
 [node name="screen_changer_6_7" parent="ScreenManager/screen_6" unique_id=1041865281 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1727,7 +1799,7 @@ checkpoint = NodePath("../../screen_7/7_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_6/screen_changer_6_7" unique_id=1811979765]
 visible = false
-polygon = PackedVector2Array(9440, -952, 9440, -1032, 9408, -1032, 9408, -952)
+polygon = PackedVector2Array(4720, -476, 4720, -516, 4704, -516, 4704, -476)
 
 [node name="screen_7" type="Node2D" parent="ScreenManager" unique_id=638871416 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -1738,8 +1810,9 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="7" type="Node2D" parent="ScreenManager/screen_7" unique_id=1009149390 node_paths=PackedStringArray("follow_target")]
 top_level = true
-position = Vector2(9712, -980)
+position = Vector2(4856, -490)
 script = ExtResource("5_5q6nr")
+zoom = Vector2(2, 2)
 follow_mode = 1
 follow_target = NodePath("../../../objs/player")
 tween_resource = SubResource("Resource_l2u01")
@@ -1750,40 +1823,44 @@ limit_target = NodePath("../camera_limit")
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="7_1" type="Marker2D" parent="ScreenManager/screen_7" unique_id=158188992]
-position = Vector2(9432, -968)
+position = Vector2(4716, -484)
 
 [node name="7_2" type="Marker2D" parent="ScreenManager/screen_7" unique_id=2037486762]
-position = Vector2(10640, -1064)
+position = Vector2(5320, -532)
 
 [node name="camera_limit" type="CollisionShape2D" parent="ScreenManager/screen_7" unique_id=999833488]
-position = Vector2(10036, -1052)
+position = Vector2(5018, -526)
 shape = SubResource("RectangleShape2D_tbs8b")
+one_way_collision_margin = 0.5
 
 [node name="no_gravity_area" parent="ScreenManager/screen_7" unique_id=440655924 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_7/no_gravity_area" unique_id=1241766311]
-polygon = PackedVector2Array(9536, -848, 9536, -1304, 10632, -1304, 10632, -1152, 10552, -1152, 10552, -1024, 9952, -1024, 9952, -848)
+polygon = PackedVector2Array(4768, -424, 4768, -652, 5316, -652, 5316, -576, 5276, -576, 5276, -512, 4976, -512, 4976, -424)
+one_way_collision_margin = 0.5
 
 [node name="enemy_1" type="Path2D" parent="ScreenManager/screen_7" unique_id=1475241007]
 curve = SubResource("Curve2D_jbrhb")
 
 [node name="path_trace" parent="ScreenManager/screen_7/enemy_1" unique_id=285612244 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_7/enemy_1" unique_id=2061807355]
-position = Vector2(9600, -1088)
+position = Vector2(4800, -544)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_7/enemy_1/PathFollow2D" unique_id=1370861711 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../..")
 
 [node name="MovingEnemy" type="Sprite2D" parent="ScreenManager/screen_7/enemy_1/PathFollow2D/kill_player_area" unique_id=691470534]
-position = Vector2(-0.32641602, 0.32617188)
+position = Vector2(-0.16320801, 0.16308594)
 scale = Vector2(0.8202686, 0.8202686)
 texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_7/enemy_1/PathFollow2D/kill_player_area" unique_id=1155067145]
 shape = SubResource("CircleShape2D_tbs8b")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_7/enemy_1" unique_id=9344288]
 libraries/ = SubResource("AnimationLibrary_wp772")
@@ -1792,9 +1869,10 @@ libraries/ = SubResource("AnimationLibrary_wp772")
 curve = SubResource("Curve2D_dsiu5")
 
 [node name="path_trace" parent="ScreenManager/screen_7/enemy_2" unique_id=456284489 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_7/enemy_2" unique_id=1627637828]
-position = Vector2(9728, -1216)
+position = Vector2(4864, -608)
 rotation = 0.7853982
 rotates = false
 
@@ -1808,6 +1886,7 @@ texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_7/enemy_2/PathFollow2D/kill_player_area" unique_id=439642397]
 shape = SubResource("CircleShape2D_0sbul")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_7/enemy_2" unique_id=1581660913]
 libraries/ = SubResource("AnimationLibrary_b3mph")
@@ -1816,9 +1895,10 @@ libraries/ = SubResource("AnimationLibrary_b3mph")
 curve = SubResource("Curve2D_5i2g2")
 
 [node name="path_trace" parent="ScreenManager/screen_7/enemy_3" unique_id=1632946227 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_7/enemy_3" unique_id=1971352028]
-position = Vector2(9928, -1216)
+position = Vector2(4964, -608)
 
 [node name="kill_player_area" parent="ScreenManager/screen_7/enemy_3/PathFollow2D" unique_id=1848557013 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../..")
@@ -1829,6 +1909,7 @@ texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_7/enemy_3/PathFollow2D/kill_player_area" unique_id=438637519]
 shape = SubResource("CircleShape2D_lk3av")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_7/enemy_3" unique_id=1115228370]
 libraries/ = SubResource("AnimationLibrary_mf7hm")
@@ -1842,7 +1923,7 @@ checkpoint = NodePath("../../screen_6/6_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_7/screen_changer_7_6" unique_id=1549783977]
 visible = false
-polygon = PackedVector2Array(9344, -952, 9344, -1032, 9376, -1032, 9376, -952)
+polygon = PackedVector2Array(4672, -476, 4672, -516, 4688, -516, 4688, -476)
 
 [node name="screen_changer_7_8" parent="ScreenManager/screen_7" unique_id=438946653 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -1853,7 +1934,7 @@ checkpoint = NodePath("../../screen_8/8_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_7/screen_changer_7_8" unique_id=860826971]
 visible = false
-polygon = PackedVector2Array(10728, -1048, 10728, -1128, 10696, -1128, 10696, -1048)
+polygon = PackedVector2Array(5364, -524, 5364, -564, 5348, -564, 5348, -524)
 
 [node name="screen_8" type="Node2D" parent="ScreenManager" unique_id=52639923 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -1864,8 +1945,9 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="8" type="Node2D" parent="ScreenManager/screen_8" unique_id=1688586240 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(11000, -992)
+position = Vector2(5500, -496)
 script = ExtResource("5_5q6nr")
+zoom = Vector2(2, 2)
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../camera_path")
@@ -1879,16 +1961,17 @@ metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 curve = SubResource("Curve2D_htdgr")
 
 [node name="8_1" type="Marker2D" parent="ScreenManager/screen_8" unique_id=1496673464]
-position = Vector2(10720, -1064)
+position = Vector2(5360, -532)
 
 [node name="8_2" type="Marker2D" parent="ScreenManager/screen_8" unique_id=526421887]
-position = Vector2(12152, -1000)
+position = Vector2(6076, -500)
 
 [node name="no_gravity_area" parent="ScreenManager/screen_8" unique_id=162609240 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_8/no_gravity_area" unique_id=1574856818]
-polygon = PackedVector2Array(11496, -1104, 11496, -848, 12104, -848, 12104, -1136)
+polygon = PackedVector2Array(5748, -552, 5748, -424, 6052, -424, 6052, -568)
+one_way_collision_margin = 0.5
 
 [node name="enemies_1" type="Node2D" parent="ScreenManager/screen_8" unique_id=191574813]
 
@@ -1896,9 +1979,10 @@ polygon = PackedVector2Array(11496, -1104, 11496, -848, 12104, -848, 12104, -113
 curve = SubResource("Curve2D_b3mph")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_1/enemy_1" unique_id=1763609883 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="enemy_1" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_1/enemy_1" unique_id=1628219883]
-position = Vector2(10736, -976)
+position = Vector2(5368, -488)
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_1/enemy_1/enemy_1" unique_id=1303252962 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../../..")
@@ -1908,14 +1992,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_1/enemy_1/enemy_1/kill_player_area" unique_id=1424299225]
 shape = SubResource("CircleShape2D_cmw4r")
+one_way_collision_margin = 0.5
 
 [node name="enemy_2" type="Path2D" parent="ScreenManager/screen_8/enemies_1" unique_id=2004744409]
 curve = SubResource("Curve2D_krgl0")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_1/enemy_2" unique_id=1417473599 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="enemy_2" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_1/enemy_2" unique_id=1334804673]
-position = Vector2(10736, -944)
+position = Vector2(5368, -472)
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_1/enemy_2/enemy_2" unique_id=661257537 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../../..")
@@ -1925,14 +2011,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_1/enemy_2/enemy_2/kill_player_area" unique_id=2072069913]
 shape = SubResource("CircleShape2D_vmmvf")
+one_way_collision_margin = 0.5
 
 [node name="enemy_3" type="Path2D" parent="ScreenManager/screen_8/enemies_1" unique_id=1606584605]
 curve = SubResource("Curve2D_g02p2")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_1/enemy_3" unique_id=1594970073 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="enemy_3" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_1/enemy_3" unique_id=633238121]
-position = Vector2(10736, -912)
+position = Vector2(5368, -456)
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_1/enemy_3/enemy_3" unique_id=536857012 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../../..")
@@ -1942,14 +2030,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_1/enemy_3/enemy_3/kill_player_area" unique_id=2053136243]
 shape = SubResource("CircleShape2D_msi7d")
+one_way_collision_margin = 0.5
 
 [node name="enemy_4" type="Path2D" parent="ScreenManager/screen_8/enemies_1" unique_id=831763732]
 curve = SubResource("Curve2D_p3t8e")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_1/enemy_4" unique_id=2026895009 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="enemy_4" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_1/enemy_4" unique_id=502280892]
-position = Vector2(10736, -880)
+position = Vector2(5368, -440)
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_1/enemy_4/enemy_4" unique_id=747084982 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../../..")
@@ -1959,6 +2049,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_1/enemy_4/enemy_4/kill_player_area" unique_id=134745615]
 shape = SubResource("CircleShape2D_4vr20")
+one_way_collision_margin = 0.5
 
 [node name="enemies_1" type="AnimationPlayer" parent="ScreenManager/screen_8/enemies_1" unique_id=243386352]
 libraries/ = SubResource("AnimationLibrary_neorj")
@@ -1969,9 +2060,10 @@ libraries/ = SubResource("AnimationLibrary_neorj")
 curve = SubResource("Curve2D_mf7hm")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_2/1" unique_id=2026845064 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="1" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_2/1" unique_id=369700259]
-position = Vector2(11952, -1104)
+position = Vector2(5976, -552)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_2/1/1" unique_id=482860378 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -1982,14 +2074,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_2/1/1/kill_player_area" unique_id=1898097858]
 shape = SubResource("CircleShape2D_6n0s8")
+one_way_collision_margin = 0.5
 
 [node name="2" type="Path2D" parent="ScreenManager/screen_8/enemies_2" unique_id=820622513]
 curve = SubResource("Curve2D_hoqrm")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_2/2" unique_id=1841260314 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="2" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_2/2" unique_id=2098475584]
-position = Vector2(11984, -1104)
+position = Vector2(5992, -552)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_2/2/2" unique_id=1322623735 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2000,14 +2094,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_2/2/2/kill_player_area" unique_id=131922566]
 shape = SubResource("CircleShape2D_h45re")
+one_way_collision_margin = 0.5
 
 [node name="3" type="Path2D" parent="ScreenManager/screen_8/enemies_2" unique_id=1260252843]
 curve = SubResource("Curve2D_neorj")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_2/3" unique_id=1897923302 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="3" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_2/3" unique_id=365418966]
-position = Vector2(12016, -1104)
+position = Vector2(6008, -552)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_2/3/3" unique_id=709525658 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2018,14 +2114,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_2/3/3/kill_player_area" unique_id=217217310]
 shape = SubResource("CircleShape2D_dyrfe")
+one_way_collision_margin = 0.5
 
 [node name="4" type="Path2D" parent="ScreenManager/screen_8/enemies_2" unique_id=1922974614]
 curve = SubResource("Curve2D_1gvqk")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_2/4" unique_id=150996741 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="4" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_2/4" unique_id=323172505]
-position = Vector2(12048, -1104)
+position = Vector2(6024, -552)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_2/4/4" unique_id=2086298518 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2036,14 +2134,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_2/4/4/kill_player_area" unique_id=758787293]
 shape = SubResource("CircleShape2D_teg3r")
+one_way_collision_margin = 0.5
 
 [node name="5" type="Path2D" parent="ScreenManager/screen_8/enemies_2" unique_id=518002467]
 curve = SubResource("Curve2D_hiq0h")
 
 [node name="path_trace" parent="ScreenManager/screen_8/enemies_2/5" unique_id=2127355582 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="5" type="PathFollow2D" parent="ScreenManager/screen_8/enemies_2/5" unique_id=866029117]
-position = Vector2(12080, -1104)
+position = Vector2(6040, -552)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_8/enemies_2/5/5" unique_id=274314404 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2054,6 +2154,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_8/enemies_2/5/5/kill_player_area" unique_id=1680334448]
 shape = SubResource("CircleShape2D_727eo")
+one_way_collision_margin = 0.5
 
 [node name="enemies_2" type="AnimationPlayer" parent="ScreenManager/screen_8/enemies_2" unique_id=1237177984]
 libraries/ = SubResource("AnimationLibrary_hiq0h")
@@ -2067,7 +2168,7 @@ checkpoint = NodePath("../../screen_7/7_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_8/screen_changer_8_7" unique_id=1324022912]
 visible = false
-polygon = PackedVector2Array(10632, -1048, 10632, -1152, 10664, -1128, 10664, -1048)
+polygon = PackedVector2Array(5316, -524, 5316, -576, 5332, -564, 5332, -524)
 
 [node name="screen_changer_8_9" parent="ScreenManager/screen_8" unique_id=846000048 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -2078,7 +2179,7 @@ checkpoint = NodePath("../../screen_9/9_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_8/screen_changer_8_9" unique_id=119160574]
 visible = false
-polygon = PackedVector2Array(12240, -984, 12240, -1064, 12208, -1064, 12208, -984)
+polygon = PackedVector2Array(6120, -492, 6120, -532, 6104, -532, 6104, -492)
 
 [node name="screen_9" type="Node2D" parent="ScreenManager" unique_id=1586406351 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -2089,8 +2190,9 @@ metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="9" type="Node2D" parent="ScreenManager/screen_9" unique_id=679026786 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
-position = Vector2(12512, -1024)
+position = Vector2(6256, -512)
 script = ExtResource("5_5q6nr")
+zoom = Vector2(2, 2)
 follow_mode = 4
 follow_target = NodePath("../../../objs/player")
 follow_path = NodePath("../camera_path")
@@ -2101,10 +2203,10 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="9_1" type="Marker2D" parent="ScreenManager/screen_9" unique_id=1146328716]
-position = Vector2(12232, -1000)
+position = Vector2(6116, -500)
 
 [node name="9_2" type="Marker2D" parent="ScreenManager/screen_9" unique_id=2036865570]
-position = Vector2(13336, -1000)
+position = Vector2(6668, -500)
 
 [node name="camera_path" type="Path2D" parent="ScreenManager/screen_9" unique_id=2121769344]
 curve = SubResource("Curve2D_1lmth")
@@ -2113,15 +2215,16 @@ curve = SubResource("Curve2D_1lmth")
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_9/no_gravity_area" unique_id=1684424296]
-position = Vector2(0, 8)
-polygon = PackedVector2Array(12320, -1208, 12320, -840, 12720, -880, 12744, -976, 12936, -1168)
+position = Vector2(0, 4)
+polygon = PackedVector2Array(6160, -604, 6160, -420, 6360, -440, 6372, -488, 6468, -584)
+one_way_collision_margin = 0.5
 
 [node name="enemies" type="Node2D" parent="ScreenManager/screen_9" unique_id=2055225028]
-position = Vector2(12744, -1112)
+position = Vector2(6372, -556)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_9/enemies" unique_id=650183604 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(32, 64)
+position = Vector2(16, 32)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemy" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area" unique_id=1027970551]
@@ -2129,9 +2232,10 @@ texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area" unique_id=786923571]
 shape = SubResource("CircleShape2D_on3h0")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area2" parent="ScreenManager/screen_9/enemies" unique_id=1585880145 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(120, -24.000008)
+position = Vector2(60, -12.000004)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemy" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area2" unique_id=1370978819]
@@ -2139,9 +2243,10 @@ texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area2" unique_id=1217122479]
 shape = SubResource("CircleShape2D_on3h0")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area5" parent="ScreenManager/screen_9/enemies" unique_id=1917386547 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(-16, -160)
+position = Vector2(-8, -80)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemy" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area5" unique_id=778694443]
@@ -2149,9 +2254,10 @@ texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area5" unique_id=1046013588]
 shape = SubResource("CircleShape2D_on3h0")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area3" parent="ScreenManager/screen_9/enemies" unique_id=1620356002 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(200, 23.999992)
+position = Vector2(100, 11.999996)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area3" unique_id=2046672272]
@@ -2159,9 +2265,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area3" unique_id=1948663869]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area4" parent="ScreenManager/screen_9/enemies" unique_id=161630521 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(168, 7.9999924)
+position = Vector2(84, 3.9999962)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area4" unique_id=50669759]
@@ -2169,9 +2276,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area4" unique_id=1242303619]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area6" parent="ScreenManager/screen_9/enemies" unique_id=379145167 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(119.99998, -424)
+position = Vector2(59.99999, -212)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area6" unique_id=1238645109]
@@ -2179,9 +2287,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area6" unique_id=2067292073]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area7" parent="ScreenManager/screen_9/enemies" unique_id=61260848 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(87.99998, -424)
+position = Vector2(43.99999, -212)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area7" unique_id=303389784]
@@ -2189,9 +2298,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area7" unique_id=1204313647]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area8" parent="ScreenManager/screen_9/enemies" unique_id=229196848 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(55.999977, -424)
+position = Vector2(27.9999885, -212)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area8" unique_id=1740378669]
@@ -2199,9 +2309,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area8" unique_id=411034083]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area9" parent="ScreenManager/screen_9/enemies" unique_id=256178596 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(23.999977, -424)
+position = Vector2(11.9999885, -212)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area9" unique_id=1180655485]
@@ -2209,9 +2320,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area9" unique_id=1754096072]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area10" parent="ScreenManager/screen_9/enemies" unique_id=380217189 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(-8.000023, -424)
+position = Vector2(-4.0000115, -212)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area10" unique_id=125492461]
@@ -2219,9 +2331,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area10" unique_id=161723873]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area11" parent="ScreenManager/screen_9/enemies" unique_id=1063789023 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(-40.000023, -424)
+position = Vector2(-20.0000115, -212)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area11" unique_id=1969476967]
@@ -2229,9 +2342,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area11" unique_id=155346891]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area12" parent="ScreenManager/screen_9/enemies" unique_id=1865904198 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(168, -168.00002)
+position = Vector2(84, -84.00001)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area12" unique_id=2125021073]
@@ -2239,9 +2353,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area12" unique_id=755718385]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area13" parent="ScreenManager/screen_9/enemies" unique_id=91502649 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(160, -200.00002)
+position = Vector2(80, -100.00001)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area13" unique_id=374960795]
@@ -2249,9 +2364,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area13" unique_id=558100538]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area14" parent="ScreenManager/screen_9/enemies" unique_id=92696861 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(136, -224.00002)
+position = Vector2(68, -112.00001)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area14" unique_id=427452730]
@@ -2259,9 +2375,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area14" unique_id=1887289609]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area15" parent="ScreenManager/screen_9/enemies" unique_id=1706629419 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(112, -248)
+position = Vector2(56, -124)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area15" unique_id=108850480]
@@ -2269,9 +2386,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area15" unique_id=1040025822]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area16" parent="ScreenManager/screen_9/enemies" unique_id=442870699 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(88, -272)
+position = Vector2(44, -136)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area16" unique_id=1419484257]
@@ -2279,9 +2397,10 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area16" unique_id=1064260535]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="kill_player_area17" parent="ScreenManager/screen_9/enemies" unique_id=1846043349 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
-position = Vector2(64, -296)
+position = Vector2(32, -148)
 screen_manager = NodePath("../../..")
 
 [node name="MovingEnemySmall" type="Sprite2D" parent="ScreenManager/screen_9/enemies/kill_player_area17" unique_id=1200793448]
@@ -2289,14 +2408,15 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/kill_player_area17" unique_id=712111834]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="move_1" type="Path2D" parent="ScreenManager/screen_9/enemies" unique_id=164348519]
-position = Vector2(-2.441944, -4.788125)
+position = Vector2(-1.220972, -2.3940625)
 scale = Vector2(1.0784229, 1.0748013)
 curve = SubResource("Curve2D_u43j4")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_9/enemies/move_1" unique_id=929249759]
-position = Vector2(-24, 64)
+position = Vector2(-12, 32)
 rotation = 1.5674293
 rotates = false
 
@@ -2307,16 +2427,18 @@ screen_manager = NodePath("../../../../..")
 texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/move_1/PathFollow2D/kill_player_area5" unique_id=1420416423]
-position = Vector2(0.000908593, 3.059222e-06)
+position = Vector2(0.0004542965, 0.000001529611)
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="move_2" type="Path2D" parent="ScreenManager/screen_9/enemies" unique_id=76776243]
 curve = SubResource("Curve2D_pwjrm")
 
 [node name="path_trace" parent="ScreenManager/screen_9/enemies/move_2" unique_id=1845160269 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_9/enemies/move_2" unique_id=1635375293]
-position = Vector2(80, -64)
+position = Vector2(40, -32)
 rotation = -2.0988708
 rotates = false
 
@@ -2330,6 +2452,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_9/enemies/move_2/PathFollow2D/kill_player_area6" unique_id=610631273]
 shape = SubResource("CircleShape2D_kpjlo")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_9/enemies" unique_id=896654774]
 libraries/ = SubResource("AnimationLibrary_u43j4")
@@ -2343,7 +2466,7 @@ checkpoint = NodePath("../../screen_8/8_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_9/screen_changer_9_8" unique_id=1043227576]
 visible = false
-polygon = PackedVector2Array(12144, -984, 12144, -1048, 12176, -1064, 12176, -984)
+polygon = PackedVector2Array(6072, -492, 6072, -524, 6088, -532, 6088, -492)
 
 [node name="screen_changer_9_10" parent="ScreenManager/screen_9" unique_id=1070919687 node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("8_ygbqc")]
 screen_manager = NodePath("../..")
@@ -2354,7 +2477,7 @@ checkpoint = NodePath("../../screen_10/10_1")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_9/screen_changer_9_10" unique_id=390099989]
 visible = false
-polygon = PackedVector2Array(13424, -984, 13424, -1064, 13392, -1064, 13392, -984)
+polygon = PackedVector2Array(6712, -492, 6712, -532, 6696, -532, 6696, -492)
 
 [node name="screen_10" type="Node2D" parent="ScreenManager" unique_id=1441416270 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -2364,9 +2487,9 @@ moving_objs_animation = [NodePath("enemy_1_anim"), NodePath("enemies_2_3_4_anim"
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="10" type="Node2D" parent="ScreenManager/screen_10" unique_id=1853985674]
-position = Vector2(13832, -920)
+position = Vector2(6916, -460)
 script = ExtResource("5_5q6nr")
-zoom = Vector2(0.7, 0.7)
+zoom = Vector2(1.4, 1.4)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -2374,21 +2497,23 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="10_1" type="Marker2D" parent="ScreenManager/screen_10" unique_id=1193582122]
-position = Vector2(13416, -1000)
+position = Vector2(6708, -500)
 
 [node name="no_gravity_area" parent="ScreenManager/screen_10" unique_id=1468709571 node_paths=PackedStringArray("collision_polygon") instance=ExtResource("7_f8rr5")]
 collision_polygon = NodePath("CollisionPolygon2D")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ScreenManager/screen_10/no_gravity_area" unique_id=661708133]
-polygon = PackedVector2Array(13656, -800, 14280, -800, 14280, -1000, 13728, -1000, 13728, -1048, 13656, -1048)
+polygon = PackedVector2Array(6828, -400, 7140, -400, 7140, -500, 6864, -500, 6864, -524, 6828, -524)
+one_way_collision_margin = 0.5
 
 [node name="1" type="Path2D" parent="ScreenManager/screen_10" unique_id=1696421313]
 curve = SubResource("Curve2D_io8ps")
 
 [node name="path_trace" parent="ScreenManager/screen_10/1" unique_id=101029588 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="1" type="PathFollow2D" parent="ScreenManager/screen_10/1" unique_id=857944771]
-position = Vector2(13520, -816)
+position = Vector2(6760, -408)
 rotation = -1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_10/1/1" unique_id=2067676464 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2399,14 +2524,16 @@ texture = ExtResource("10_sfp2s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/1/1/kill_player_area" unique_id=528198630]
 shape = SubResource("CircleShape2D_vbrah")
+one_way_collision_margin = 0.5
 
 [node name="2" type="Path2D" parent="ScreenManager/screen_10" unique_id=690353574]
 curve = SubResource("Curve2D_gnnvi")
 
 [node name="path_trace" parent="ScreenManager/screen_10/2" unique_id=1504951108 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="2" type="PathFollow2D" parent="ScreenManager/screen_10/2" unique_id=213406779]
-position = Vector2(13904, -704)
+position = Vector2(6952, -352)
 rotation = 3.1415927
 rotates = false
 
@@ -2418,15 +2545,17 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/2/2/kill_player_area" unique_id=129124065]
 shape = SubResource("CircleShape2D_dxfjl")
+one_way_collision_margin = 0.5
 
 [node name="3" type="Path2D" parent="ScreenManager/screen_10" unique_id=1285304536]
-position = Vector2(13408, -1000)
+position = Vector2(6704, -500)
 curve = SubResource("Curve2D_gjbpm")
 
 [node name="path_trace" parent="ScreenManager/screen_10/3" unique_id=125417989 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="3" type="PathFollow2D" parent="ScreenManager/screen_10/3" unique_id=262884834]
-position = Vector2(592, 296)
+position = Vector2(296, 148)
 
 [node name="kill_player_area" parent="ScreenManager/screen_10/3/3" unique_id=1006498803 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../../..")
@@ -2436,14 +2565,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/3/3/kill_player_area" unique_id=827060649]
 shape = SubResource("CircleShape2D_28dub")
+one_way_collision_margin = 0.5
 
 [node name="4" type="Path2D" parent="ScreenManager/screen_10" unique_id=648153230]
 curve = SubResource("Curve2D_ne54p")
 
 [node name="path_trace" parent="ScreenManager/screen_10/4" unique_id=339211304 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="4" type="PathFollow2D" parent="ScreenManager/screen_10/4" unique_id=765248366]
-position = Vector2(14256, -768)
+position = Vector2(7128, -384)
 rotation = 3.1415927
 
 [node name="kill_player_area" parent="ScreenManager/screen_10/4/4" unique_id=731299019 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2454,12 +2585,13 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/4/4/kill_player_area" unique_id=1568121922]
 shape = SubResource("CircleShape2D_6aucr")
+one_way_collision_margin = 0.5
 
 [node name="5" type="Path2D" parent="ScreenManager/screen_10" unique_id=1977110206]
 curve = SubResource("Curve2D_ov5c5")
 
 [node name="5" type="PathFollow2D" parent="ScreenManager/screen_10/5" unique_id=658259690]
-position = Vector2(14096, -848)
+position = Vector2(7048, -424)
 rotates = false
 
 [node name="kill_player_area" parent="ScreenManager/screen_10/5/5" unique_id=738337634 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2470,12 +2602,13 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/5/5/kill_player_area" unique_id=498225536]
 shape = SubResource("CircleShape2D_r6rwd")
+one_way_collision_margin = 0.5
 
 [node name="6" type="Path2D" parent="ScreenManager/screen_10" unique_id=2029248206]
 curve = SubResource("Curve2D_xiotr")
 
 [node name="6" type="PathFollow2D" parent="ScreenManager/screen_10/6" unique_id=470675888]
-position = Vector2(13840, -976)
+position = Vector2(6920, -488)
 rotates = false
 
 [node name="kill_player_area" parent="ScreenManager/screen_10/6/6" unique_id=1105354646 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2486,14 +2619,16 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/6/6/kill_player_area" unique_id=1634110522]
 shape = SubResource("CircleShape2D_guvay")
+one_way_collision_margin = 0.5
 
 [node name="7" type="Path2D" parent="ScreenManager/screen_10" unique_id=2083288188]
 curve = SubResource("Curve2D_kyukn")
 
 [node name="path_trace" parent="ScreenManager/screen_10/7" unique_id=1327851531 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="7" type="PathFollow2D" parent="ScreenManager/screen_10/7" unique_id=79686756]
-position = Vector2(13968, -976)
+position = Vector2(6984, -488)
 rotation = 1.5707964
 
 [node name="kill_player_area" parent="ScreenManager/screen_10/7/7" unique_id=1399989005 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
@@ -2504,6 +2639,7 @@ texture = ExtResource("9_l8vdu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_10/7/7/kill_player_area" unique_id=1266242733]
 shape = SubResource("CircleShape2D_6rg43")
+one_way_collision_margin = 0.5
 
 [node name="enemy_1_anim" type="AnimationPlayer" parent="ScreenManager/screen_10" unique_id=524250298]
 libraries/ = SubResource("AnimationLibrary_io8ps")
@@ -2523,7 +2659,7 @@ checkpoint = NodePath("../../screen_9/9_2")
 
 [node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_10/screen_changer_10_9" unique_id=568475309]
 visible = false
-polygon = PackedVector2Array(13328, -984, 13328, -1096, 13360, -1080, 13360, -984)
+polygon = PackedVector2Array(6664, -492, 6664, -548, 6680, -540, 6680, -492)
 
 [node name="screen_11" type="Node2D" parent="ScreenManager" unique_id=2006490279 node_paths=PackedStringArray("camera", "default_checkpoint", "moving_objs_animation")]
 script = ExtResource("4_shcc5")
@@ -2533,9 +2669,9 @@ moving_objs_animation = [NodePath("Path2D2/AnimationPlayer")]
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
 [node name="11" type="Node2D" parent="ScreenManager/screen_11" unique_id=345024917]
-position = Vector2(14688, -1104)
+position = Vector2(7344, -552)
 script = ExtResource("5_5q6nr")
-zoom = Vector2(0.8, 0.8)
+zoom = Vector2(1.6, 1.6)
 tween_resource = SubResource("Resource_l2u01")
 follow_damping = true
 follow_damping_value = Vector2(0.4, 0.4)
@@ -2543,42 +2679,44 @@ draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="Marker2D" type="Marker2D" parent="ScreenManager/screen_11" unique_id=1741450854]
-position = Vector2(14320, -1064)
+position = Vector2(7160, -532)
 
 [node name="on_touch" type="Path2D" parent="ScreenManager/screen_11" unique_id=188241023]
 curve = SubResource("Curve2D_dna5h")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_11/on_touch" unique_id=870572593]
-position = Vector2(14560, -952)
+position = Vector2(7280, -476)
 rotates = false
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="ScreenManager/screen_11/on_touch/PathFollow2D" unique_id=2847548]
 remote_path = NodePath("../../moving_plat")
 
 [node name="moving_plat" parent="ScreenManager/screen_11/on_touch" unique_id=1188621071 node_paths=PackedStringArray("animation") instance=ExtResource("13_jbrhb")]
-position = Vector2(14560, -952)
-throw_speed = Vector2(100, -100)
+position = Vector2(7280, -476)
+throw_speed = Vector2(50, -50)
 start_on_touch = true
 animation = NodePath("../AnimationPlayer")
 
 [node name="Icon" type="Sprite2D" parent="ScreenManager/screen_11/on_touch/moving_plat" unique_id=643596917]
-position = Vector2(-0.00036621094, 3.0517578e-05)
+position = Vector2(-0.00018310547, 0.000015258789)
 scale = Vector2(0.6250025, 0.2500006)
 texture = ExtResource("14_dsiu5")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_11/on_touch/moving_plat" unique_id=393998965]
 shape = SubResource("RectangleShape2D_lk3av")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_11/on_touch" unique_id=180898915]
 libraries/ = SubResource("AnimationLibrary_kyukn")
 
 [node name="path_trace" parent="ScreenManager/screen_11/on_touch" unique_id=170204672 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="Path2D2" type="Path2D" parent="ScreenManager/screen_11" unique_id=1430399380]
 curve = SubResource("Curve2D_k3m20")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="ScreenManager/screen_11/Path2D2" unique_id=205688518]
-position = Vector2(14520, -1200)
+position = Vector2(7260, -600)
 rotation = 1.5707964
 rotates = false
 
@@ -2586,7 +2724,7 @@ rotates = false
 remote_path = NodePath("../../moving_plat")
 
 [node name="moving_plat" parent="ScreenManager/screen_11/Path2D2" unique_id=76708263 node_paths=PackedStringArray("animation") instance=ExtResource("13_jbrhb")]
-position = Vector2(14520, -1200)
+position = Vector2(7260, -600)
 rotation = 1.5707964
 animation = NodePath("../AnimationPlayer")
 
@@ -2597,28 +2735,34 @@ texture = ExtResource("14_dsiu5")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScreenManager/screen_11/Path2D2/moving_plat" unique_id=820878897]
 shape = SubResource("RectangleShape2D_cmw4r")
+one_way_collision_margin = 0.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ScreenManager/screen_11/Path2D2" unique_id=86579834]
 libraries/ = SubResource("AnimationLibrary_ne2ub")
 
 [node name="path_trace" parent="ScreenManager/screen_11/Path2D2" unique_id=425958121 instance=ExtResource("11_h4kwi")]
+width = 5.0
 
 [node name="objs" type="Node2D" parent="." unique_id=2093089612]
 
 [node name="player" parent="objs" unique_id=493830883 node_paths=PackedStringArray("screen_manager") instance=ExtResource("4_66mp7")]
-position = Vector2(112, -48)
+position = Vector2(56, -24)
 screen_manager = NodePath("../../ScreenManager")
+safe_margin = 0.04
+floor_snap_length = 0.5
 
 [node name="kill_player_area" parent="objs" unique_id=1140896561 node_paths=PackedStringArray("screen_manager") instance=ExtResource("5_kneej")]
 screen_manager = NodePath("../../ScreenManager")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=9151426]
-position = Vector2(3871, -424)
+position = Vector2(1935.5, -212)
 shape = SubResource("RectangleShape2D_0sbul")
+one_way_collision_margin = 0.5
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="objs/kill_player_area" unique_id=1923327556]
-position = Vector2(7792, -1296)
+position = Vector2(3896, -648)
 shape = SubResource("RectangleShape2D_ygbqc")
+one_way_collision_margin = 0.5
 
 [node name="ground" type="TileMapLayer" parent="objs" unique_id=948369491]
 tile_map_data = PackedByteArray("AAABAP//AgAKAAAAAAACAP//AgAKAAAAAAADAP//AgAKAAAAAAAEAP//AgAKAAAAAAAFAP//AgAKAAAAAAAAAP//AgADAAAAAAAAAPz/AgADAAEAAAABAPz/AgAKAAIAAAACAPz/AgAKAAIAAAADAPz/AgAKAAIAAAAEAPz/AgAKAAIAAAAFAPz/AgAKAAIAAAAGAP//AgAKAAAAAAAHAP//AgAKAAAAAAAIAP//AgAKAAAAAAAJAP//AgAKAAAAAAAGAPz/AgALAAIAAAAGAPv/AgALAAEAAAAGAPr/AgALAAEAAAAGAPn/AgALAAEAAAAKAP//AgAJAAMAAAAKAP7/AgAJAAEAAAAKAP3/AgAJAAEAAAAKAPz/AgAJAAEAAAAKAPv/AgAJAAEAAAAKAPr/AgAJAAEAAAAKAPn/AgAJAAEAAAAGAPj/AgALAAEAAAAKAPj/AgAMAAEAAAALAPj/AgAJAAMAAAALAPf/AgAMAAEAAAAMAPf/AgAJAAMAAAAMAPb/AgAMAAEAAAANAPb/AgAJAAMAAAANAPX/AgAMAAEAAAANAPf/AgAKAAEAAAAMAPj/AgAKAAEAAAALAPn/AgAKAAEAAAALAPr/AgAKAAMAAAALAPv/AgALAAEAAAALAPz/AgALAAEAAAALAP3/AgALAAEAAAALAP7/AgALAAEAAAALAP//AgALAAEAAAALAAAAAgALAAIAAAAKAAAAAgAKAAIAAAAJAAAAAgAKAAIAAAAIAAAAAgAKAAIAAAAHAAAAAgAKAAIAAAAGAAAAAgAKAAIAAAAFAAAAAgAKAAIAAAAEAAAAAgAKAAIAAAADAAAAAgAKAAIAAAACAAAAAgAKAAIAAAABAAAAAgAKAAIAAAAAAAAAAgAJAAIAAAAOAPX/AgAJAAMAAAAOAPT/AgAMAAEAAAAOAPb/AgAKAAEAAAAPAPT/AgAMAAAAAAAPAPX/AgALAAEAAAAPAPb/AgALAAEAAAAPAPf/AgALAAEAAAAPAPj/AgALAAEAAAAPAPn/AgALAAEAAAAGAPf/AgALAAEAAAAGAPb/AgAKAAMAAAAHAPb/AgALAAIAAAAHAPX/AgAKAAMAAAAIAPX/AgALAAIAAAAIAPT/AgAKAAMAAAAJAPT/AgALAAIAAAAJAPP/AgAKAAMAAAAKAPP/AgALAAIAAAAKAPL/AgAKAAMAAAALAPL/AgALAAIAAAALAPH/AgAKAAMAAAAMAPH/AgALAAIAAAAMAPD/AgAKAAMAAAANAPD/AgAKAAIAAAAOAPD/AgAKAAIAAAAPAPD/AgAKAAIAAAAQAPD/AgAKAAIAAAARAPD/AgAKAAIAAAASAPD/AgALAAMAAAASAPH/AgAJAAEAAAASAPL/AgAJAAEAAAASAPP/AgAJAAEAAAASAPT/AgAJAAEAAAASAPX/AgAJAAEAAAAOAPf/AgAKAAEAAAAOAPj/AgAKAAEAAAAOAPn/AgAKAAEAAAAOAPr/AgAKAAEAAAAOAPv/AgALAAMAAAAOAPz/AgAJAAEAAAAOAP3/AgAJAAEAAAAPAPr/AgAIAAMAAAAPAPv/AgAKAAEAAAAPAPz/AgAKAAEAAAAPAP3/AgAKAAEAAAAPAP7/AgAKAAIAAAAOAP7/AgAJAAIAAAASAPb/AgAJAAIAAAATAPb/AgALAAMAAAATAPX/AgAIAAMAAAATAPT/AgALAAEAAAATAPP/AgALAAEAAAATAPL/AgALAAEAAAATAPH/AgALAAEAAAASAO//AgAKAAAAAAATAO//AgALAAAAAAATAPD/AgALAAEAAAARAO//AgAKAAAAAAAQAO//AgAKAAAAAAAPAO//AgAKAAAAAAAOAO//AgAKAAAAAAANAO//AgAKAAAAAAAMAO//AgAKAAAAAAALAO//AgAJAAAAAAALAPD/AgAJAAMAAAAKAPD/AgAJAAAAAAAKAPH/AgAJAAMAAAAJAPH/AgAJAAAAAAAJAPL/AgAJAAMAAAAIAPL/AgAJAAAAAAAIAPP/AgAJAAMAAAAHAPP/AgAJAAAAAAAHAPT/AgAJAAMAAAAGAPT/AgAJAAAAAAAGAPX/AgAJAAMAAAAFAPX/AgAJAAAAAAAFAPb/AgAJAAEAAAAFAPf/AgAJAAEAAAAFAPj/AgAJAAEAAAAFAPn/AgAJAAEAAAAFAPr/AgAJAAEAAAAFAPv/AgAJAAMAAAAEAPv/AgAKAAAAAAADAPv/AgAKAAAAAAACAPv/AgAKAAAAAAABAPv/AgAKAAAAAAAAAPv/AgAJAAAAAAAUAPb/AgAIAAMAAAAUAPf/AgALAAMAAAATAPf/AgAJAAIAAAAVAPf/AgAKAAEAAAAVAPj/AgALAAMAAAAUAPj/AgAJAAIAAAARAPr/AgAKAAAAAAAQAPr/AgAKAAAAAAASAPr/AgALAAAAAAASAPv/AgALAAEAAAARAPv/AgAKAAEAAAAQAPv/AgAKAAEAAAAVAPn/AgAJAAEAAAAVAPr/AgAJAAEAAAAVAPv/AgAJAAEAAAASAPz/AgALAAEAAAAVAPz/AgAJAAIAAAASAP3/AgALAAEAAAASAP7/AgAIAAMAAAASAP//AgALAAMAAAATAP//AgAIAAMAAAATAP7/AgAMAAAAAAATAAAAAgALAAMAAAAUAAAAAgAIAAMAAAAUAP//AgAMAAAAAAAVAAAAAgAMAAAAAAAVAAEAAgAIAAMAAAAWAAEAAgAKAAAAAAAUAAEAAgALAAMAAAAVAAIAAgAKAAIAAAAWAAIAAgAKAAIAAAAWAPz/AgALAAMAAAAWAP3/AgAJAAIAAAAXAP3/AgALAAMAAAAXAP7/AgAJAAIAAAAYAP7/AgAKAAIAAAAXAAEAAgAKAAAAAAAYAAEAAgAKAAAAAAAZAAEAAgAKAAAAAAAaAAEAAgAKAAAAAAAZAP7/AgAKAAIAAAAbAAEAAgAKAAAAAAAcAAEAAgAKAAAAAAAdAAEAAgAKAAAAAAAaAP7/AgAKAAIAAAAbAP7/AgALAAIAAAAbAP3/AgALAAEAAAAbAPz/AgALAAEAAAAbAPv/AgALAAEAAAAbAPr/AgALAAEAAAAeAAEAAgAJAAMAAAAeAAAAAgAJAAEAAAAeAP//AgAJAAEAAAAeAP7/AgAJAAEAAAAeAP3/AgAJAAEAAAAeAPz/AgAJAAEAAAAeAPv/AgAJAAEAAAAeAPr/AgAJAAEAAAAeAPn/AgAJAAEAAAAeAPj/AgAJAAEAAAAbAPn/AgALAAEAAAAbAPj/AgALAAEAAAAeAPf/AgAJAAAAAAAbAPf/AgALAAEAAAARAPz/AgAKAAEAAAARAP3/AgAKAAEAAAARAP7/AgALAAMAAAARAP//AgAJAAIAAAAQAPz/AgAKAAEAAAAQAP3/AgAKAAEAAAAQAP7/AgAKAAIAAAAWAPj/AgAKAAEAAAAWAPn/AgAKAAEAAAAWAPr/AgAKAAEAAAAWAPv/AgAKAAEAAAAXAPv/AgAKAAEAAAAXAPz/AgAKAAEAAAAYAPz/AgAKAAEAAAAYAP3/AgAKAAEAAAAZAP3/AgAKAAEAAAAaAP3/AgAKAAEAAAAaAPz/AgAKAAEAAAAaAPv/AgAKAAEAAAAaAPr/AgAKAAEAAAAaAPn/AgAKAAEAAAAaAPj/AgAKAAEAAAAaAPf/AgAJAAMAAAAfAPf/AgAKAAAAAAAfAPj/AgAKAAEAAAAfAPn/AgAKAAMAAAAfAPr/AgALAAEAAAAfAPv/AgALAAEAAAAfAPz/AgALAAEAAAAfAP3/AgALAAEAAAAfAP7/AgALAAEAAAAfAP//AgALAAEAAAAfAAAAAgALAAEAAAAfAAEAAgALAAEAAAAfAAIAAgALAAIAAAAeAAIAAgAKAAIAAAAdAAIAAgAKAAIAAAAcAAIAAgAKAAIAAAAbAAIAAgAKAAIAAAAaAAIAAgAKAAIAAAAXAAIAAgAKAAIAAAAYAAIAAgAKAAIAAAAZAAIAAgAKAAIAAAASAAAAAgAJAAIAAAATAAEAAgAJAAIAAAAUAAIAAgAJAAIAAAAWAPf/AgAIAAMAAAAWAPb/AgALAAAAAAAVAPb/AgAKAAAAAAAUAPX/AgALAAAAAAANAPj/AgAKAAEAAAAMAPn/AgAKAAEAAAAMAPr/AgAKAAIAAAANAPr/AgALAAMAAAANAPv/AgAJAAIAAAANAPn/AgAKAAEAAAAZAPz/AgAKAAEAAAAZAPv/AgAKAAEAAAAZAPr/AgAKAAEAAAAZAPn/AgAKAAEAAAAZAPj/AgAKAAEAAAAZAPf/AgAKAAAAAAAYAPf/AgAKAAAAAAAXAPf/AgAKAAAAAAAXAPj/AgAKAAEAAAAXAPn/AgAKAAEAAAAXAPr/AgAKAAEAAAAYAPr/AgAKAAEAAAAYAPn/AgAKAAEAAAAYAPj/AgAKAAEAAAAYAPv/AgAKAAEAAAAgAPf/AgAKAAAAAAAhAPf/AgAKAAAAAAAbAPb/AgALAAEAAAAbAPX/AgALAAEAAAAbAPT/AgAKAAMAAAAcAPT/AgALAAIAAAAcAPP/AgAKAAMAAAAdAPP/AgALAAIAAAAdAPL/AgAKAAMAAAAeAPL/AgALAAIAAAAeAPH/AgAKAAMAAAAfAPH/AgAKAAIAAAAgAPH/AgAKAAIAAAAhAPH/AgAKAAIAAAAiAPH/AgAKAAIAAAAjAPH/AgAKAAIAAAAkAPH/AgAKAAIAAAAlAPH/AgAKAAIAAAAiAPf/AgAJAAMAAAAiAPb/AgAMAAEAAAAjAPb/AgAJAAMAAAAjAPX/AgAMAAEAAAAkAPX/AgAKAAAAAAAlAPX/AgAKAAAAAAAmAPX/AgAKAAAAAAAnAPX/AgAKAAAAAAAgAPj/AgAKAAEAAAAhAPj/AgAKAAEAAAAiAPj/AgAKAAEAAAAjAPj/AgAKAAEAAAAjAPf/AgAKAAEAAAAkAPf/AgAKAAEAAAAkAPb/AgAKAAEAAAAlAPb/AgAKAAEAAAAmAPb/AgAKAAEAAAAnAPb/AgAKAAMAAAAnAPf/AgALAAEAAAAnAPj/AgALAAIAAAAmAPj/AgAKAAMAAAAlAPj/AgAKAAEAAAAmAPf/AgAKAAEAAAAlAPf/AgAKAAEAAAAkAPj/AgAKAAEAAAAkAPn/AgAKAAIAAAAjAPn/AgAKAAIAAAAiAPn/AgAKAAIAAAAhAPn/AgAKAAIAAAAgAPn/AgAKAAIAAAAlAPn/AgAKAAIAAAAmAPn/AgALAAIAAAAlAPD/AgAKAAAAAAAmAPD/AgAKAAAAAAAnAPD/AgAKAAAAAAAmAPH/AgAKAAIAAAAnAPH/AgAKAAIAAAAkAPD/AgAKAAAAAAAjAPD/AgAKAAAAAAAiAPD/AgAKAAAAAAAhAPD/AgAKAAAAAAAgAPD/AgAKAAAAAAAfAPD/AgAKAAAAAAAeAPD/AgAKAAAAAAAdAPD/AgAJAAAAAAAdAPH/AgAJAAMAAAAcAPH/AgAJAAAAAAAcAPL/AgAJAAMAAAAbAPL/AgAJAAAAAAAbAPP/AgAJAAMAAAAaAPP/AgAJAAAAAAAaAPT/AgAJAAEAAAAaAPX/AgAJAAEAAAAaAPb/AgAJAAEAAAAoAPH/AgAKAAIAAAApAPH/AgAKAAIAAAAoAPD/AgAKAAAAAAApAPD/AgAKAAAAAAAoAPX/AgAKAAAAAAApAPX/AgAKAAAAAAAoAPb/AgAKAAIAAAApAPb/AgAKAAIAAAAqAPb/AgAKAAIAAAAqAPX/AgAKAAAAAAArAPX/AgAKAAAAAAAsAPX/AgAKAAAAAAAtAPX/AgAKAAAAAAAuAPX/AgAKAAAAAAAvAPX/AgAKAAAAAAAvAPb/AgAKAAIAAAAuAPb/AgAKAAIAAAAtAPb/AgAKAAIAAAAsAPb/AgAKAAIAAAArAPb/AgAKAAIAAAAwAPb/AgAKAAIAAAAwAPX/AgAKAAAAAAAxAPX/AgAKAAAAAAAxAPb/AgAKAAIAAAAyAPb/AgAKAAIAAAAyAPX/AgAJAAMAAAAzAPX/AgALAAEAAAAzAPb/AgALAAIAAAAzAPT/AgALAAEAAAAzAPP/AgALAAEAAAAyAPP/AgAJAAEAAAAyAPT/AgAJAAEAAAArAPH/AgAKAAIAAAAqAPH/AgAKAAIAAAAqAPD/AgAKAAAAAAArAPD/AgAJAAMAAAAsAO7/AgAJAAAAAAAsAO//AgAJAAMAAAAtAO3/AgAJAAAAAAAtAO7/AgAJAAMAAAAtAO//AgAKAAMAAAAuAOz/AgAJAAAAAAAuAO3/AgAJAAMAAAAuAO7/AgAKAAMAAAAvAOv/AgAJAAAAAAAvAOz/AgAJAAMAAAAvAO3/AgAKAAMAAAAwAOr/AgAJAAAAAAAwAOv/AgAJAAMAAAAwAOz/AgAKAAMAAAAxAOn/AgAJAAAAAAAxAOr/AgAJAAMAAAAxAOv/AgAKAAMAAAAyAOj/AgAJAAAAAAAyAOn/AgAJAAMAAAAyAOr/AgAKAAMAAAAyAPD/AgAMAAEAAAAzAOf/AgAJAAAAAAAzAOj/AgAJAAMAAAAzAOn/AgAKAAMAAAAzAO//AgAMAAEAAAAzAPD/AgAJAAMAAAA0AOb/AgAJAAAAAAA0AOf/AgAJAAMAAAA0AOj/AgAKAAMAAAA0AO7/AgAMAAEAAAA0AO//AgAJAAMAAAA0APD/AgAKAAMAAAA1AOX/AgAJAAAAAAA1AOb/AgAJAAMAAAA1AOf/AgAKAAMAAAA1AO3/AgAMAAEAAAA1AO7/AgAJAAMAAAA1AO//AgAKAAMAAAA2AOT/AgAJAAAAAAA2AOX/AgAJAAMAAAA2AOb/AgAKAAMAAAA2AOz/AgAMAAEAAAA2AO3/AgAJAAMAAAA2AO7/AgAKAAMAAAA3AOP/AgAJAAAAAAA3AOT/AgAJAAMAAAA3AOX/AgAKAAMAAAA3AOz/AgAKAAAAAAA3AO3/AgAKAAEAAAA4AOP/AgAJAAMAAAA4AOT/AgAKAAMAAAA4AOz/AgAKAAAAAAA4AO3/AgAKAAMAAAA5AOP/AgAKAAMAAAA5AOz/AgAKAAAAAAA6AOz/AgAKAAAAAAA7AOz/AgAKAAAAAAA8AOz/AgAKAAAAAAA9AOz/AgAKAAAAAAAsAPD/AgAKAAMAAAAtAPD/AgALAAIAAAAuAO//AgALAAIAAAAvAO7/AgALAAIAAAAwAO3/AgALAAIAAAAxAOz/AgALAAIAAAAyAOv/AgALAAIAAAAyAPH/AgAJAAEAAAAzAOr/AgALAAIAAAAzAPH/AgAKAAMAAAA0AOn/AgALAAIAAAA0APH/AgALAAIAAAA1AOj/AgALAAIAAAA1APD/AgALAAIAAAA2AOf/AgALAAIAAAA2AO//AgALAAIAAAA3AOb/AgALAAIAAAA3AO7/AgAKAAIAAAA4AOX/AgALAAIAAAA4AO7/AgALAAIAAAA5AOT/AgALAAIAAAA5AO3/AgAKAAIAAAA6AO3/AgAKAAIAAAA7AO3/AgAKAAIAAAA8AO3/AgAKAAIAAAA9AO3/AgAKAAIAAAAzAPL/AgALAAEAAAAyAPL/AgAJAAEAAAAsAPH/AgALAAIAAAArAO//AgAJAAAAAAA8AOr/AgAJAAIAAAA9AOr/AgAKAAIAAAA+AOr/AgALAAIAAAA+AOn/AgALAAAAAAA9AOn/AgAKAAAAAAA8AOn/AgAJAAAAAAA+AOz/AgAKAAAAAAA/AOz/AgAKAAAAAABAAOz/AgAMAAAAAABAAO3/AgALAAEAAAA/AO3/AgALAAMAAAA+AO3/AgAKAAIAAABAAO7/AgALAAEAAABAAO//AgAIAAMAAABAAPD/AgAKAAEAAABAAPH/AgAKAAEAAABAAPL/AgAKAAEAAABAAPP/AgAKAAEAAAA6AOP/AgAKAAIAAAA7AOP/AgAKAAIAAAA8AOP/AgAKAAIAAAA9AOP/AgAKAAIAAAA+AOP/AgAKAAIAAAA/AOP/AgAKAAIAAABAAOP/AgAKAAIAAABBAOP/AgAKAAIAAABCAOP/AgAKAAIAAABDAOP/AgAKAAIAAABDAOL/AgAKAAAAAABCAOL/AgAKAAAAAABBAOL/AgAKAAAAAABAAOL/AgAKAAAAAAA/AOL/AgAKAAAAAAA+AOL/AgAKAAAAAAA9AOL/AgAKAAAAAAA8AOL/AgAKAAAAAAA7AOL/AgAKAAAAAAA6AOL/AgAKAAAAAAA5AOL/AgAKAAAAAAA4AOL/AgAJAAAAAABKAOz/AgAKAAIAAABJAOz/AgAJAAIAAABJAOv/AgALAAMAAABIAOv/AgAJAAIAAABIAOr/AgAJAAEAAABIAOn/AgAJAAEAAABIAOj/AgAJAAEAAABIAOf/AgALAAMAAABHAOf/AgAJAAIAAABHAOb/AgAJAAEAAABHAOX/AgAJAAEAAABHAOT/AgALAAMAAABGAOT/AgAJAAIAAABGAOP/AgALAAMAAABFAOP/AgAKAAIAAABEAOP/AgAKAAIAAABEAOL/AgAKAAAAAABFAOL/AgAKAAAAAABGAOL/AgAKAAAAAABHAOL/AgALAAAAAABHAOP/AgAIAAMAAABIAOP/AgALAAAAAABIAOT/AgALAAEAAABIAOX/AgALAAEAAABIAOb/AgAIAAMAAABJAOb/AgALAAAAAABJAOf/AgALAAEAAABJAOj/AgALAAEAAABJAOn/AgALAAEAAABJAOr/AgAIAAMAAABKAOr/AgALAAAAAABKAOv/AgAIAAMAAAA/AO7/AgAJAAEAAAA/AO//AgAJAAEAAAA/APD/AgAJAAEAAAA/APH/AgAJAAEAAAA/APL/AgAJAAEAAAA/APP/AgAJAAEAAABBAPP/AgAKAAEAAABCAPP/AgAKAAEAAABDAPP/AgAKAAEAAABEAPP/AgAKAAEAAABFAPP/AgAKAAEAAABGAPP/AgAKAAEAAAA/APT/AgAJAAIAAABAAPT/AgAKAAIAAABBAPT/AgAKAAIAAABCAPT/AgAKAAIAAABDAPT/AgAKAAIAAABEAPT/AgAKAAIAAABFAPT/AgAKAAIAAABGAPT/AgAKAAIAAABHAPT/AgAKAAIAAABIAPT/AgAKAAIAAABJAPT/AgAKAAIAAABKAPT/AgAKAAIAAABLAPT/AgAKAAIAAABLAPP/AgAKAAEAAABMAPP/AgAKAAEAAABNAPP/AgAKAAEAAABOAPP/AgAKAAEAAABKAPP/AgAKAAEAAABJAPP/AgAKAAEAAABHAPP/AgAKAAEAAABIAPP/AgAKAAEAAABMAPT/AgAKAAIAAABNAPT/AgAKAAIAAABOAPT/AgAKAAIAAABPAPT/AgAKAAIAAABQAPT/AgAKAAIAAABPAPP/AgAKAAEAAABLAOz/AgAKAAIAAABMAOz/AgALAAMAAABNAOz/AgAKAAEAAABOAOz/AgAIAAMAAABPAOz/AgALAAAAAABSAPT/AgAKAAIAAABRAPT/AgAKAAIAAABTAPT/AgAKAAIAAABUAPT/AgAKAAIAAABVAPT/AgAKAAIAAABUAPP/AgAKAAAAAABTAPP/AgAKAAAAAABSAPP/AgAKAAAAAABRAPP/AgAIAAMAAABQAPP/AgAKAAEAAABWAPT/AgAKAAIAAABXAPT/AgAKAAIAAABYAPT/AgAKAAIAAABWAPP/AgAKAAAAAABVAPP/AgAKAAAAAABLAOv/AgAKAAAAAABMAOv/AgAKAAAAAABNAOv/AgAKAAAAAABOAOv/AgALAAAAAABMAO3/AgAJAAIAAABNAO3/AgAKAAIAAABOAO3/AgAKAAIAAABPAO3/AgAIAAAAAABQAO3/AgAKAAAAAABRAO3/AgAKAAAAAABSAOz/AgAJAAAAAABTAOz/AgAKAAAAAABUAOz/AgALAAAAAABUAO3/AgAIAAMAAABVAO3/AgALAAAAAABSAO3/AgAJAAMAAABTAO3/AgAKAAEAAABPAO7/AgAJAAIAAABQAO7/AgAKAAIAAABRAO7/AgAKAAIAAABSAO7/AgALAAMAAABTAO7/AgAKAAEAAABUAO7/AgAKAAEAAABVAO7/AgAIAAMAAABWAO7/AgAKAAAAAABXAO7/AgAKAAAAAABSAO//AgAJAAIAAABTAO//AgAKAAIAAABUAO//AgAKAAIAAABVAO//AgAKAAIAAABWAO//AgALAAMAAABXAO//AgAKAAEAAABWAPD/AgAJAAIAAABXAPD/AgAKAAIAAABXAPP/AgAKAAAAAABYAPP/AgAKAAAAAABZAPP/AgAKAAAAAABaAPP/AgAKAAAAAABbAPP/AgAKAAAAAABcAPP/AgAKAAAAAABYAPD/AgAKAAIAAABZAPD/AgALAAIAAABZAO//AgAKAAMAAABaAO//AgALAAIAAABaAO7/AgAKAAMAAABbAO7/AgAKAAIAAABdAPP/AgAKAAAAAABdAPT/AgAKAAIAAABcAPT/AgAKAAIAAABbAPT/AgAKAAIAAABaAPT/AgAKAAIAAABZAPT/AgAKAAIAAABeAPT/AgAKAAIAAABeAPP/AgAKAAAAAABfAPT/AgAKAAIAAABfAPP/AgAJAAMAAABfAPL/AgAJAAEAAABfAPH/AgAJAAAAAABgAPH/AgAKAAAAAABhAPH/AgAKAAAAAABiAPH/AgAKAAAAAABjAPH/AgAKAAAAAABkAPH/AgAKAAAAAABkAPL/AgAKAAEAAABkAPP/AgAKAAMAAABkAPT/AgALAAIAAABjAPT/AgAKAAIAAABiAPT/AgAKAAIAAABhAPT/AgAKAAIAAABgAPT/AgAKAAIAAABgAPP/AgAKAAEAAABhAPP/AgAKAAEAAABhAPL/AgAKAAEAAABiAPL/AgAKAAEAAABjAPL/AgAKAAEAAABjAPP/AgAKAAEAAABiAPP/AgAKAAEAAABgAPL/AgAKAAEAAABcAO7/AgAKAAIAAABdAO7/AgALAAIAAABdAO3/AgAKAAMAAABeAO3/AgAKAAIAAABfAO3/AgAKAAIAAABgAO3/AgAKAAIAAABgAOz/AgAKAAEAAABhAOz/AgAKAAEAAABiAOz/AgAKAAEAAABjAOz/AgAKAAEAAABkAOz/AgAKAAEAAABYAO//AgAKAAEAAABYAO7/AgAKAAAAAABZAO7/AgAJAAMAAABZAO3/AgAJAAAAAABaAO3/AgAKAAAAAABbAO3/AgAKAAAAAABcAO3/AgAJAAMAAABcAOz/AgAJAAAAAABdAOz/AgAKAAAAAABeAOz/AgAKAAAAAABfAOz/AgAJAAMAAABfAOv/AgAJAAAAAABgAOv/AgAKAAAAAABhAOv/AgAJAAMAAABiAOv/AgAKAAEAAABkAOv/AgAKAAEAAABjAOv/AgAKAAEAAABkAOr/AgAKAAAAAABjAOr/AgAKAAAAAABiAOr/AgAKAAAAAABhAOr/AgAJAAAAAABlAPH/AgAKAAAAAABmAPH/AgAKAAAAAABnAPH/AgAKAAAAAABoAPH/AgAKAAAAAABpAPH/AgAKAAAAAABqAPH/AgAKAAAAAABlAOz/AgAKAAEAAABmAOz/AgAKAAEAAABnAOz/AgAKAAEAAABrAPH/AgAKAAAAAABsAPH/AgAJAAMAAABsAPD/AgAJAAEAAABsAO//AgAJAAEAAABsAO7/AgAJAAEAAABsAO3/AgAJAAEAAABsAOz/AgAJAAEAAABsAOv/AgAJAAEAAABoAOz/AgALAAEAAABoAOv/AgALAAEAAABoAOr/AgALAAEAAABoAOn/AgALAAEAAABnAOv/AgAKAAEAAABmAOv/AgAKAAEAAABlAOv/AgAKAAEAAABnAOr/AgAKAAEAAABnAOn/AgAJAAMAAABmAOn/AgAKAAAAAABlAOn/AgAJAAAAAABlAOr/AgAJAAMAAABmAOr/AgAKAAEAAABlAPL/AgAKAAEAAABmAPL/AgAKAAEAAABnAPL/AgAKAAEAAABoAPL/AgAKAAEAAABpAPL/AgAKAAEAAABqAPL/AgAKAAEAAABrAPL/AgAKAAEAAABsAPL/AgAKAAEAAABtAPL/AgAKAAEAAABtAPH/AgAKAAEAAABtAPD/AgAKAAEAAABtAO//AgAKAAEAAABtAO7/AgAKAAEAAABtAO3/AgAKAAEAAABtAOz/AgAKAAEAAABtAOv/AgAKAAEAAABtAOr/AgAKAAEAAABtAOn/AgAKAAAAAABsAOr/AgAJAAEAAABhAO3/AgAKAAIAAABiAO3/AgAKAAIAAABjAO3/AgAKAAIAAABkAO3/AgAKAAIAAABlAO3/AgAKAAIAAABmAO3/AgAKAAIAAABnAO3/AgAKAAIAAABoAO3/AgALAAIAAABuAOn/AgAKAAAAAABvAOn/AgAKAAAAAABsAOn/AgAMAAEAAABwAOn/AgAKAAAAAABuAOr/AgAKAAEAAABvAOr/AgAKAAEAAABxAOn/AgAKAAAAAAByAOn/AgAKAAAAAABzAOn/AgALAAAAAABzAOr/AgALAAEAAAByAOr/AgAKAAEAAAByAOv/AgAKAAMAAABzAOv/AgALAAIAAAB4AOr/AgAKAAAAAAB5AOr/AgAKAAAAAAB6AOr/AgALAAAAAAB6AOv/AgALAAIAAAB5AOv/AgAKAAIAAAB4AOv/AgAKAAIAAABxAOr/AgAKAAEAAABwAOr/AgAKAAEAAABuAOv/AgAKAAEAAABuAOz/AgAKAAEAAABoAOj/AgALAAEAAABoAOf/AgALAAEAAABoAOb/AgAKAAMAAABoAOX/AgAKAAEAAABpAOX/AgAKAAMAAABpAOT/AgAKAAAAAABqAOT/AgAKAAAAAABrAOT/AgAKAAAAAABsAOT/AgAKAAAAAABtAOT/AgAKAAAAAABuAOT/AgAKAAAAAABvAOX/AgAKAAIAAABwAOX/AgAKAAIAAABxAOX/AgAKAAIAAAByAOX/AgAKAAIAAABzAOX/AgAKAAIAAAB0AOX/AgALAAIAAABuAOX/AgAKAAIAAABsAOX/AgAKAAIAAABrAOX/AgAKAAIAAABqAOX/AgAKAAIAAABtAOX/AgAKAAIAAABpAOb/AgALAAIAAABnAOj/AgAJAAEAAABnAOf/AgAJAAEAAABnAOb/AgAJAAEAAABnAOX/AgAJAAEAAABnAOT/AgAJAAAAAABoAOT/AgAKAAAAAABvAOT/AgAKAAAAAABwAOT/AgAJAAMAAABxAOT/AgAKAAEAAAByAOT/AgAKAAEAAABzAOT/AgAKAAEAAAB0AOT/AgAKAAMAAAB1AOT/AgALAAIAAAB1AOP/AgAFAAAAAAB2AOP/AgABAAMAAAB3AOP/AgABAAMAAAB4AOP/AgABAAMAAAB5AOP/AgABAAMAAAB6AOP/AgABAAMAAAB7AOP/AgABAAMAAAB8AOP/AgAGAAAAAAB9AOP/AgAKAAAAAAB0AOP/AgAKAAAAAABzAOP/AgAKAAAAAAByAOP/AgAKAAAAAABxAOP/AgAKAAAAAABwAOP/AgAJAAAAAAByAOz/AgALAAEAAAByAO3/AgALAAEAAAByAO7/AgALAAEAAAByAO//AgALAAEAAAByAPD/AgALAAEAAAByAPH/AgALAAEAAAByAPL/AgALAAEAAABxAPL/AgAKAAEAAABwAPL/AgAKAAEAAABvAPL/AgAKAAEAAABuAPL/AgAKAAEAAABlAPP/AgAKAAIAAABmAPP/AgAKAAIAAABnAPP/AgAKAAIAAABoAPP/AgAKAAIAAABpAPP/AgAKAAIAAABqAPP/AgAKAAIAAABrAPP/AgAKAAIAAABsAPP/AgAKAAIAAABtAPP/AgAKAAIAAABuAPP/AgAKAAIAAABvAPP/AgAKAAIAAABwAPP/AgAKAAIAAABxAPP/AgAKAAIAAAByAPP/AgALAAIAAABxAPH/AgAKAAEAAABxAPD/AgAKAAEAAABxAO//AgAKAAEAAABxAO7/AgAKAAEAAABxAO3/AgAKAAEAAABxAOz/AgAKAAEAAABxAOv/AgAKAAEAAABwAOv/AgAKAAEAAABwAOz/AgAKAAEAAABwAO3/AgAKAAEAAABwAO7/AgAKAAEAAABwAO//AgAKAAEAAABwAPD/AgAKAAEAAABwAPH/AgAKAAEAAABvAPH/AgAKAAEAAABvAPD/AgAKAAEAAABvAO//AgAKAAEAAABvAO7/AgAKAAEAAABvAO3/AgAKAAEAAABvAOz/AgAKAAEAAABvAOv/AgAKAAEAAABuAO3/AgAKAAEAAABuAO7/AgAKAAEAAABuAPH/AgAKAAEAAABuAPD/AgAKAAEAAABuAO//AgAKAAEAAAB3AOr/AgAJAAAAAAB3AOv/AgAJAAIAAAB+AOn/AgAJAAAAAAB+AOr/AgAJAAEAAAB/AOr/AgAKAAEAAAB/AOv/AgALAAMAAAB+AOv/AgAJAAIAAAB/AOz/AgAJAAEAAAB/AO3/AgAJAAEAAAB/AO7/AgAJAAEAAAB/AO//AgAJAAEAAAB/APD/AgAJAAEAAAB/APH/AgAJAAEAAAB/APL/AgAJAAEAAACAAPL/AgAKAAEAAACAAPH/AgAKAAEAAACAAPD/AgAKAAEAAACAAO//AgAKAAEAAACAAO7/AgAKAAEAAACAAO3/AgAKAAEAAAB/AOn/AgAKAAAAAACAAOr/AgAKAAEAAACAAOv/AgAKAAEAAACAAOz/AgAKAAEAAACAAOn/AgAKAAAAAAB+AOX/AgAKAAIAAAB+AOT/AgAKAAEAAAB9AOT/AgALAAMAAAB/AOX/AgAKAAIAAAB9AOX/AgAJAAIAAAB8AOT/AgAJAAIAAAB/AOT/AgAKAAEAAACAAOX/AgAKAAIAAACBAOX/AgAKAAIAAAB+AOP/AgAKAAAAAAB/AOP/AgAKAAAAAACAAOP/AgAKAAAAAACBAOP/AgALAAAAAACAAOT/AgAKAAEAAACBAOT/AgAIAAMAAACCAOX/AgAKAAIAAACBAOn/AgAKAAAAAACCAOn/AgAKAAAAAACDAOn/AgAKAAAAAACEAOn/AgAKAAAAAACFAOn/AgAKAAAAAACDAOX/AgAKAAIAAACEAOX/AgAKAAIAAACFAOX/AgAKAAIAAACGAOX/AgAKAAIAAACHAOX/AgALAAMAAACHAOb/AgAJAAIAAACIAOb/AgALAAMAAACIAOf/AgAJAAIAAACGAOn/AgAMAAAAAACGAOr/AgALAAIAAACJAOf/AgALAAMAAACJAOj/AgAJAAEAAACJAOn/AgAJAAEAAACJAOr/AgAJAAEAAACFAOr/AgAKAAIAAACEAOr/AgAKAAIAAACDAOr/AgAKAAMAAACCAOr/AgAKAAEAAACBAOr/AgAKAAEAAACJAOv/AgAJAAEAAACKAOv/AgALAAEAAACKAOr/AgALAAEAAACKAOn/AgALAAEAAACKAOj/AgALAAEAAACKAOf/AgALAAEAAACJAOb/AgAKAAEAAACJAOX/AgAIAAMAAACIAOX/AgAKAAEAAACIAOT/AgAKAAAAAACHAOT/AgAKAAAAAACGAOT/AgAKAAAAAACFAOT/AgAKAAAAAACEAOT/AgAKAAAAAACDAOT/AgAKAAAAAACCAOT/AgAKAAAAAACJAOT/AgALAAAAAACKAOX/AgALAAAAAACKAOb/AgALAAEAAACCAOv/AgAKAAMAAACBAOv/AgAKAAEAAACCAOz/AgALAAEAAACCAO3/AgALAAEAAACCAO7/AgALAAEAAACBAO3/AgAKAAEAAACBAOz/AgAKAAEAAACBAO7/AgAKAAEAAACBAO//AgAKAAEAAACCAO//AgAIAAMAAACCAPD/AgAKAAEAAACBAPL/AgAKAAEAAACCAPL/AgAKAAEAAACDAPL/AgAKAAEAAACEAPL/AgAKAAEAAACFAPL/AgAKAAEAAACGAPL/AgAKAAEAAACHAPL/AgAKAAEAAACIAPL/AgAKAAEAAACHAPH/AgAKAAAAAACGAPH/AgAKAAAAAACFAPH/AgAKAAAAAACEAPH/AgAIAAMAAACDAPH/AgAKAAEAAACCAPH/AgAKAAEAAACBAPH/AgAKAAEAAACIAPH/AgAKAAAAAACJAPH/AgAKAAAAAACKAPH/AgAKAAAAAACLAPH/AgAKAAAAAACMAPH/AgAKAAAAAACJAPL/AgAKAAEAAACKAPL/AgAKAAEAAACLAPL/AgAKAAEAAACMAPL/AgAKAAEAAACNAPL/AgAKAAEAAACFAO7/AgAJAAIAAACGAO7/AgAKAAIAAACHAO7/AgAKAAIAAACIAO3/AgAJAAMAAACIAO7/AgAKAAIAAACJAOz/AgAJAAMAAACJAO3/AgAKAAEAAACJAO7/AgAKAAIAAACKAOz/AgAIAAMAAACKAO3/AgAKAAEAAACFAO3/AgAMAAEAAACGAO3/AgAKAAAAAACHAO3/AgAKAAAAAACIAOz/AgAMAAEAAACDAPD/AgAIAAMAAACBAPD/AgAKAAEAAACDAOv/AgALAAIAAACDAO//AgAMAAAAAACEAPD/AgAMAAAAAACNAPH/AgAKAAAAAACKAO7/AgAKAAIAAACLAO7/AgAKAAIAAACMAO7/AgALAAIAAACOAPL/AgAKAAEAAACOAPH/AgAJAAMAAACOAPD/AgAJAAAAAACPAPD/AgAKAAAAAACQAPD/AgAKAAAAAACQAPH/AgAKAAEAAACQAPL/AgAKAAEAAACPAPL/AgAKAAEAAACPAPH/AgAKAAEAAACMAO3/AgAKAAMAAACNAO3/AgAKAAIAAACOAO3/AgAKAAIAAACPAO3/AgAKAAIAAACQAO3/AgAKAAIAAACQAOz/AgAKAAAAAACPAOz/AgAKAAAAAACOAOz/AgAKAAAAAACNAOz/AgAKAAAAAACMAOz/AgAKAAAAAACLAOz/AgAKAAAAAACLAO3/AgAKAAEAAACRAPD/AgAKAAAAAACRAPH/AgAKAAEAAACRAPL/AgAKAAEAAACRAOz/AgAKAAAAAACRAO3/AgAKAAIAAACSAO3/AgAKAAIAAACTAO3/AgAKAAIAAACSAPD/AgAKAAAAAACTAPD/AgAKAAAAAACSAPH/AgAKAAEAAACTAPH/AgAKAAMAAACUAPD/AgALAAAAAACUAPH/AgALAAIAAACTAPL/AgALAAEAAACTAPP/AgALAAEAAACTAPT/AgALAAEAAACTAPX/AgALAAEAAACSAPP/AgAKAAEAAACSAPL/AgAKAAEAAACRAPP/AgALAAMAAACRAPT/AgAJAAEAAACRAPX/AgAJAAEAAACSAPX/AgAKAAEAAACSAPb/AgAKAAEAAACSAPT/AgAKAAEAAACSAPf/AgAKAAEAAACTAPf/AgALAAEAAACTAPb/AgALAAEAAACTAPj/AgALAAEAAACSAPj/AgAKAAEAAACRAPf/AgAJAAEAAACRAPj/AgAJAAEAAACRAPn/AgAJAAEAAACSAPn/AgAKAAEAAACRAPb/AgAJAAEAAACXAPD/AgAJAAEAAACXAPH/AgAJAAEAAACXAPL/AgAJAAEAAACXAPP/AgAJAAEAAACXAPT/AgAJAAEAAACXAPX/AgAJAAEAAACXAPb/AgAJAAIAAACXAO//AgAJAAEAAACXAO7/AgALAAMAAACXAO3/AgAKAAEAAACWAO3/AgALAAMAAACVAO3/AgAKAAIAAACUAO3/AgAKAAIAAACSAOz/AgAKAAAAAACTAOz/AgAKAAAAAACUAOz/AgAKAAAAAACVAOz/AgAKAAAAAACWAOz/AgAKAAAAAACXAOz/AgAKAAAAAACWAO7/AgAJAAIAAACYAPb/AgAKAAIAAACYAPX/AgAIAAMAAACYAPT/AgALAAEAAACYAPP/AgALAAEAAACYAPL/AgALAAEAAACYAPH/AgALAAEAAACYAPD/AgALAAEAAACYAO//AgALAAEAAACYAO7/AgALAAEAAACYAO3/AgALAAEAAACYAOz/AgALAAAAAACRAPr/AgAJAAIAAACSAPr/AgAKAAIAAACTAPr/AgAKAAIAAACUAPr/AgAKAAIAAACVAPr/AgAKAAIAAACVAPn/AgAKAAAAAACUAPn/AgAKAAAAAACTAPn/AgAIAAMAAACWAPn/AgAKAAAAAACXAPn/AgAKAAAAAACYAPn/AgAKAAAAAACYAPr/AgAKAAIAAACXAPr/AgAKAAIAAACWAPr/AgAKAAIAAACZAPr/AgAKAAIAAACaAPr/AgAKAAIAAACbAPr/AgAKAAIAAACcAPr/AgAKAAIAAACdAPr/AgAKAAIAAACeAPr/AgAKAAIAAACeAPn/AgAKAAAAAACdAPn/AgAKAAAAAACcAPn/AgAKAAAAAACbAPn/AgAKAAAAAACaAPn/AgAKAAAAAACZAPn/AgAKAAAAAACZAPb/AgAKAAIAAACaAPb/AgAKAAIAAACbAPb/AgAKAAIAAACbAPX/AgAKAAEAAACcAPX/AgAKAAEAAACdAPX/AgAKAAMAAACdAPT/AgAKAAEAAACeAPT/AgALAAEAAACeAPP/AgALAAEAAACfAPn/AgAKAAAAAACfAPr/AgAKAAIAAAChAPf/AgAJAAEAAAChAPb/AgAJAAEAAAChAPX/AgAJAAEAAAChAPT/AgAJAAEAAAChAPP/AgAJAAEAAACeAPL/AgALAAEAAACgAPr/AgAKAAIAAACgAPn/AgAJAAMAAAChAPj/AgAJAAMAAACiAPj/AgAKAAEAAACiAPf/AgAKAAEAAACiAPb/AgAKAAEAAACiAPX/AgAKAAEAAACiAPT/AgAKAAEAAACiAPP/AgAKAAEAAACdAPP/AgAJAAMAAACcAPP/AgAJAAAAAACcAPT/AgAJAAMAAACbAPT/AgAKAAAAAACaAPT/AgAJAAAAAACaAPX/AgAJAAMAAACZAPX/AgAKAAAAAACiAOz/AgAKAAAAAAChAOz/AgAKAAAAAACjAOz/AgAKAAAAAACkAOz/AgAKAAAAAACgAOz/AgAKAAAAAACfAOz/AgAKAAAAAACeAOz/AgAKAAAAAACeAO3/AgAKAAEAAACeAO7/AgAKAAMAAACeAO//AgALAAEAAACeAPD/AgALAAEAAACeAPH/AgALAAEAAACfAO3/AgAKAAMAAACjAPP/AgAKAAEAAACjAPT/AgAKAAEAAACjAPX/AgAKAAEAAACjAPb/AgAKAAEAAACjAPf/AgAKAAEAAACjAPj/AgAKAAEAAACjAPn/AgAKAAEAAACiAPn/AgAKAAEAAACiAPr/AgAKAAIAAAChAPr/AgAKAAIAAAChAPn/AgAKAAEAAACjAPr/AgAKAAIAAACkAPP/AgALAAEAAACkAPT/AgALAAEAAACkAPX/AgALAAEAAACkAPb/AgALAAEAAACkAPf/AgALAAEAAACkAPj/AgAIAAMAAACkAPn/AgAKAAEAAACkAPr/AgAKAAIAAAClAOz/AgAKAAAAAACmAOz/AgAKAAAAAACnAPP/AgAJAAEAAACnAPL/AgAJAAEAAACnAPH/AgAJAAEAAACnAPD/AgAJAAEAAACnAO//AgAJAAEAAACnAO7/AgALAAMAAACnAO3/AgAKAAEAAACnAOz/AgAKAAAAAACmAO3/AgALAAMAAACgAO3/AgAKAAIAAAChAO3/AgAKAAIAAACiAO3/AgAKAAIAAACjAO3/AgAKAAIAAACkAO3/AgAKAAIAAAClAO3/AgAKAAIAAACmAO7/AgAJAAIAAACfAO7/AgALAAIAAACdAOz/AgAJAAAAAACdAO3/AgAJAAEAAACdAO7/AgAJAAEAAACdAO//AgAJAAEAAACdAPD/AgAJAAEAAACdAPH/AgAJAAEAAACdAPL/AgAJAAEAAACoAPP/AgAKAAEAAACoAPL/AgAKAAEAAACoAPH/AgAIAAMAAACoAPD/AgALAAEAAACoAO//AgALAAEAAACoAO7/AgALAAEAAACoAO3/AgALAAEAAACoAOz/AgALAAAAAACkAPL/AgALAAEAAACjAPL/AgAKAAEAAACiAPL/AgAKAAEAAAChAPL/AgAJAAEAAAChAPH/AgAJAAEAAACiAPH/AgAKAAEAAACjAPH/AgAKAAEAAACkAPH/AgALAAEAAACkAPD/AgAMAAAAAACjAPD/AgAKAAAAAACiAPD/AgAKAAAAAAChAPD/AgAMAAEAAACcAPb/AgAKAAIAAACgAPj/AgAMAAEAAACdAPb/AgALAAIAAACeAPX/AgALAAIAAAClAPn/AgAKAAEAAACmAPn/AgAKAAEAAACnAPn/AgAKAAEAAACoAPn/AgAKAAEAAACpAPn/AgAKAAEAAACqAPn/AgAKAAEAAACrAPn/AgAKAAEAAACrAPr/AgAKAAIAAACqAPr/AgAKAAIAAACpAPr/AgAKAAIAAACoAPr/AgAKAAIAAACnAPr/AgAKAAIAAACmAPr/AgAKAAIAAAClAPr/AgAKAAIAAAClAPj/AgAKAAAAAACnAPT/AgAJAAEAAACoAPT/AgAKAAEAAACpAPT/AgAKAAEAAACqAPT/AgAKAAEAAACrAPT/AgAKAAMAAACrAPj/AgAKAAAAAACqAPj/AgAKAAAAAACpAPj/AgAKAAAAAACoAPj/AgAKAAAAAACnAPj/AgAKAAAAAACmAPj/AgAKAAAAAACnAPX/AgAJAAIAAACoAPX/AgAKAAIAAACpAPX/AgAKAAIAAACqAPX/AgAKAAIAAACrAPX/AgALAAIAAACsAPj/AgAJAAMAAACsAPf/AgAMAAEAAACtAPf/AgAJAAMAAACtAPb/AgAMAAEAAACuAPb/AgAKAAAAAACsAPT/AgALAAIAAACsAPP/AgAKAAMAAACtAPP/AgAKAAIAAACuAPP/AgAKAAIAAACvAPP/AgAKAAIAAACwAPP/AgALAAIAAACvAPb/AgAKAAAAAACwAPb/AgAKAAAAAACxAPb/AgAJAAMAAACyAPb/AgAKAAEAAACyAPX/AgAJAAMAAACyAPT/AgAJAAEAAACyAPP/AgAJAAEAAACyAPL/AgAJAAEAAACyAPH/AgAJAAAAAACwAPL/AgALAAEAAACwAPH/AgALAAEAAACvAPH/AgAKAAEAAACuAPH/AgAJAAEAAACuAPD/AgAJAAEAAACvAPD/AgAKAAEAAACuAO//AgAJAAEAAACvAOz/AgAKAAAAAACwAOz/AgAKAAAAAACxAOz/AgAKAAAAAACyAOz/AgAKAAAAAACzAOz/AgAKAAAAAAC0AOz/AgAKAAAAAAC1AOz/AgAKAAAAAAC2AOz/AgAKAAAAAAC2AO3/AgAKAAIAAAC1AO3/AgAKAAIAAAC0AO3/AgAKAAIAAACzAO3/AgAKAAIAAACyAO3/AgAKAAIAAACxAO3/AgAKAAMAAACwAO3/AgAKAAEAAACvAO3/AgAKAAEAAACvAPL/AgAKAAEAAACuAPL/AgAJAAMAAACtAPL/AgAKAAAAAACsAPL/AgAKAAAAAACrAPL/AgAJAAAAAACrAPP/AgAJAAMAAACqAPP/AgAKAAAAAACpAPP/AgAIAAMAAACpAPL/AgALAAEAAACpAPH/AgALAAAAAACsAPn/AgAKAAEAAACtAPj/AgAKAAEAAACuAPf/AgAKAAEAAACvAPf/AgAKAAEAAACwAPf/AgAKAAEAAACxAPf/AgAKAAEAAACyAPf/AgAKAAEAAACwAPj/AgAKAAEAAACvAPj/AgAKAAEAAACuAPj/AgAKAAEAAACuAPn/AgAKAAEAAACtAPn/AgAKAAEAAACsAPr/AgAKAAIAAACxAPX/AgAMAAEAAACzAPf/AgAKAAEAAACzAPb/AgAKAAEAAACzAPX/AgAKAAEAAACzAPT/AgAKAAEAAACzAPP/AgAKAAEAAACzAPL/AgAKAAEAAACzAPH/AgAKAAAAAACwAPD/AgALAAEAAACwAO//AgALAAEAAACvAO//AgAKAAEAAAC0APH/AgAKAAAAAAC1APH/AgAKAAAAAAC2APH/AgAKAAAAAAC3APH/AgAJAAMAAAC3APD/AgAJAAAAAACwAO7/AgAKAAMAAACvAO7/AgAKAAEAAACuAOz/AgAJAAAAAACuAO3/AgAJAAEAAACuAO7/AgAJAAEAAACxAO7/AgALAAIAAAC4APD/AgAKAAAAAAC5APD/AgAKAAAAAAC6APD/AgAKAAAAAAC7APD/AgAKAAAAAAC3AO3/AgAKAAIAAAC4AO3/AgAKAAIAAAC5AO3/AgAKAAIAAAC6AO3/AgAKAAIAAAC7AO3/AgAKAAIAAAC7AOz/AgAKAAEAAAC6AOz/AgAJAAMAAAC5AOz/AgAKAAAAAAC4AOz/AgAKAAAAAAC3AOz/AgAKAAAAAAC7APH/AgAKAAEAAAC4APH/AgAKAAEAAAC5APH/AgAKAAEAAAC6APH/AgAKAAEAAAC7APL/AgAKAAMAAAC6APL/AgAKAAEAAAC5APL/AgAKAAEAAAC4APL/AgAKAAEAAAC3APL/AgAKAAEAAAC3APP/AgAKAAEAAAC2APP/AgAKAAEAAAC1APP/AgAKAAEAAAC0APP/AgAKAAEAAAC0APL/AgAKAAEAAAC1APL/AgAKAAEAAAC2APL/AgAKAAEAAAC6APP/AgAKAAEAAAC6APT/AgAKAAEAAAC6APX/AgAKAAEAAAC6APb/AgAKAAEAAAC7APb/AgALAAEAAAC7APf/AgALAAEAAAC7APX/AgALAAEAAAC7APT/AgALAAEAAAC7APP/AgALAAEAAAC7APj/AgALAAEAAAC7APn/AgALAAEAAAC7APr/AgALAAIAAAC6APr/AgAKAAIAAAC5APr/AgAKAAIAAAC4APr/AgAKAAIAAAC3APr/AgAKAAIAAAC2APr/AgAKAAIAAAC1APr/AgAKAAIAAAC0APr/AgAKAAIAAACzAPr/AgAKAAIAAACyAPr/AgAKAAIAAACxAPr/AgAKAAIAAACwAPr/AgAKAAIAAACvAPr/AgAKAAIAAACuAPr/AgAKAAIAAACtAPr/AgAKAAIAAACvAPn/AgAKAAEAAACwAPn/AgAKAAEAAACxAPn/AgAKAAEAAACyAPn/AgAKAAEAAACzAPn/AgAKAAEAAAC0APn/AgAKAAEAAAC1APn/AgAKAAEAAAC2APn/AgAKAAEAAAC3APn/AgAKAAEAAAC4APn/AgAKAAEAAAC5APn/AgAKAAEAAAC6APn/AgAKAAEAAAC6APj/AgAKAAEAAAC5APj/AgAKAAEAAAC4APj/AgAKAAEAAAC3APj/AgAKAAEAAAC2APj/AgAKAAEAAAC1APj/AgAKAAEAAAC0APj/AgAKAAEAAACzAPj/AgAKAAEAAACyAPj/AgAKAAEAAACxAPj/AgAKAAEAAAC0APf/AgAKAAEAAAC1APf/AgAKAAEAAAC2APf/AgAKAAEAAAC3APf/AgAKAAEAAAC4APf/AgAKAAEAAAC5APf/AgAKAAEAAAC6APf/AgAKAAEAAAC5APb/AgAKAAEAAAC4APb/AgAKAAEAAAC4APX/AgAKAAEAAAC4APT/AgAKAAEAAAC5APT/AgAKAAEAAAC5APP/AgAKAAEAAAC5APX/AgAKAAEAAAC4APP/AgAKAAEAAAC3APb/AgAKAAEAAAC2APb/AgAKAAEAAAC1APb/AgAKAAEAAAC0APb/AgAKAAEAAAC1APX/AgAKAAEAAAC2APX/AgAKAAEAAAC3APX/AgAKAAEAAAC3APT/AgAKAAEAAAC2APT/AgAKAAEAAAC1APT/AgAKAAEAAAC0APT/AgAKAAEAAAC0APX/AgAKAAEAAAC8APD/AgAKAAAAAAC9APD/AgAKAAAAAAC+APD/AgAKAAAAAAC/APD/AgAKAAAAAADAAPD/AgAKAAAAAADBAPD/AgAKAAAAAADCAPD/AgAKAAAAAADDAPD/AgAKAAAAAADEAPD/AgAKAAAAAADFAPD/AgAKAAAAAADGAPD/AgAKAAAAAADHAPD/AgAKAAAAAADIAPD/AgAKAAAAAADJAPD/AgAKAAAAAADKAPD/AgAJAAMAAADLAPD/AgAKAAEAAADMAPD/AgAKAAEAAADNAPD/AgAKAAEAAADOAPD/AgAKAAEAAADPAPD/AgAKAAEAAADQAPD/AgAKAAEAAADRAPD/AgAKAAEAAADSAPD/AgAKAAEAAADTAPD/AgAKAAEAAADUAPD/AgALAAEAAADUAPH/AgALAAEAAADTAPH/AgAKAAEAAADSAPH/AgAKAAEAAADRAPH/AgAKAAEAAADQAPH/AgAKAAEAAADPAPH/AgAKAAEAAADOAPH/AgAKAAEAAADNAPH/AgAKAAEAAADMAPH/AgAKAAEAAADLAPH/AgAKAAEAAADKAPH/AgAKAAEAAADJAPH/AgAKAAEAAADIAPH/AgAKAAEAAADHAPH/AgAKAAEAAADGAPH/AgAKAAEAAADFAPH/AgAKAAEAAADEAPH/AgAKAAEAAADDAPH/AgAKAAEAAADCAPH/AgAKAAEAAADBAPH/AgAKAAEAAADAAPH/AgAKAAEAAAC/APH/AgAKAAEAAAC+APH/AgAKAAEAAAC9APH/AgAKAAEAAAC8APH/AgAKAAEAAADTAO//AgAKAAEAAADTAO7/AgAKAAEAAADTAO3/AgAKAAEAAADUAO3/AgALAAEAAADUAOz/AgALAAEAAADUAO7/AgALAAEAAADUAO//AgALAAEAAADSAO//AgAKAAEAAADTAOz/AgAKAAEAAADTAOv/AgAKAAEAAADTAOr/AgAKAAEAAADSAOz/AgAKAAEAAADSAOv/AgAKAAEAAADSAOr/AgAKAAEAAADSAO3/AgAKAAEAAADSAO7/AgAKAAEAAADTAOn/AgAKAAEAAADTAOj/AgAKAAEAAADUAOn/AgALAAEAAADUAOr/AgALAAEAAADUAOv/AgALAAEAAADUAOj/AgALAAEAAADUAOf/AgALAAEAAADUAOb/AgALAAEAAADUAOX/AgALAAEAAADUAOT/AgALAAEAAADUAOP/AgALAAEAAADUAOL/AgALAAEAAADUAOH/AgALAAEAAADUAOD/AgALAAEAAADTAOH/AgAKAAEAAADTAOL/AgAKAAEAAADTAOP/AgAKAAEAAADTAOT/AgAKAAEAAADTAOX/AgAKAAEAAADTAOb/AgAKAAEAAADTAOf/AgAKAAEAAADSAOf/AgAJAAEAAADSAOj/AgAJAAMAAADSAOb/AgAJAAEAAADSAOT/AgALAAMAAADSAOP/AgAKAAEAAADSAOL/AgAKAAEAAADSAOH/AgAKAAEAAADSAOX/AgAJAAEAAADSAOn/AgAKAAEAAAC8AO3/AgAKAAIAAAC9AO3/AgALAAIAAAC8AOz/AgAKAAEAAAC9AOz/AgAKAAMAAAC+AOz/AgAKAAIAAAC/AOz/AgAKAAIAAADAAOz/AgAKAAIAAADAAOv/AgAKAAEAAAC/AOv/AgAKAAEAAAC+AOv/AgAKAAEAAAC9AOv/AgAKAAEAAAC8AOv/AgAKAAEAAADBAOz/AgAKAAIAAADCAOz/AgAKAAIAAADDAOz/AgAKAAIAAADEAOz/AgALAAIAAADEAOv/AgALAAEAAADDAOv/AgAKAAEAAADCAOv/AgAKAAEAAADBAOv/AgAKAAEAAADEAOn/AgALAAEAAADEAOr/AgALAAEAAADEAOj/AgALAAEAAADJAOf/AgALAAIAAADIAOf/AgAKAAIAAADFAOf/AgAKAAIAAADGAOf/AgAKAAIAAADHAOf/AgAKAAIAAADEAOf/AgAKAAMAAADRAOj/AgAKAAAAAADQAOj/AgAKAAAAAADPAOj/AgAKAAAAAADOAOj/AgAKAAAAAADRAOP/AgALAAMAAADRAOT/AgAJAAIAAADQAOP/AgAKAAIAAADPAOP/AgAKAAIAAADOAOP/AgAKAAIAAADOAOL/AgAKAAEAAADPAOL/AgAKAAEAAADQAOL/AgAKAAEAAADRAOL/AgAKAAEAAADNAOL/AgALAAMAAADNAOP/AgAJAAIAAADMAOL/AgAJAAIAAADMAOH/AgALAAMAAADNAOH/AgAKAAEAAADOAOH/AgAKAAEAAADPAOH/AgAKAAEAAADLAOH/AgAKAAIAAADKAOH/AgAKAAIAAADJAOH/AgAKAAIAAADIAOH/AgAKAAIAAADHAOH/AgAKAAIAAADDAOf/AgAKAAEAAADDAOb/AgAKAAAAAADCAOb/AgAIAAMAAADCAOf/AgAKAAEAAADCAOj/AgAKAAEAAADDAOj/AgAKAAEAAADDAOn/AgAKAAEAAADDAOr/AgAKAAEAAADCAOX/AgAMAAAAAADBAOX/AgAKAAAAAADAAOX/AgAKAAAAAADGAOH/AgAKAAIAAADBAOb/AgAKAAEAAADAAOb/AgAKAAEAAAC/AOb/AgAKAAEAAADBAOf/AgAKAAEAAADRAO//AgAKAAEAAADFAOH/AgAKAAIAAADEAOH/AgAKAAIAAADEAOD/AgAKAAEAAADDAOD/AgAKAAEAAADDAN//AgAKAAEAAADCAN//AgAKAAEAAADEAN//AgAKAAEAAADFAOD/AgAKAAEAAADGAOD/AgAKAAEAAADEAN7/AgAKAAEAAADDAN7/AgAKAAEAAADCAN7/AgAKAAEAAAC/AOX/AgAKAAAAAAC+AOX/AgAKAAAAAAC9AOX/AgAKAAAAAAC8AOX/AgAIAAMAAAC8AOT/AgALAAEAAAC8AOP/AgALAAEAAAC8AOL/AgALAAEAAAC8AOH/AgALAAEAAAC7AOH/AgAKAAEAAAC7AOD/AgAKAAEAAAC7AN//AgAKAAEAAAC7AOL/AgAKAAEAAAC7AOP/AgAKAAEAAAC7AOT/AgAKAAEAAAC7AOX/AgAKAAEAAAC6AOL/AgAJAAEAAAC6AOH/AgAJAAEAAAC6AOD/AgAJAAEAAAC6AOP/AgAJAAEAAAC6AOT/AgAJAAEAAAC6AOX/AgAJAAEAAAC7AN7/AgAKAAEAAAC8AOD/AgALAAEAAAC8AN//AgALAAEAAAC8AN7/AgALAAEAAAC+AOb/AgAKAAEAAAC9AOb/AgAKAAEAAAC8AOb/AgAKAAEAAAC7AOb/AgAKAAEAAAC6AOb/AgAJAAEAAAC6AOf/AgAJAAEAAAC6AOj/AgAJAAEAAAC6AOn/AgAJAAEAAAC6AOr/AgAJAAEAAAC6AOv/AgAJAAEAAAC7AOv/AgAKAAEAAAC7AOr/AgAKAAEAAAC7AOn/AgAKAAEAAAC7AOj/AgAKAAEAAAC7AOf/AgAKAAEAAAC8AOf/AgAKAAEAAAC9AOf/AgAKAAEAAAC+AOf/AgAKAAEAAAC/AOf/AgAKAAEAAADAAOf/AgAKAAEAAADAAOj/AgAKAAEAAADBAOj/AgAKAAEAAADCAOn/AgAKAAEAAADCAOr/AgAKAAEAAADBAOr/AgAKAAEAAADAAOr/AgAKAAEAAAC/AOr/AgAKAAEAAAC+AOr/AgAKAAEAAAC9AOr/AgAKAAEAAAC8AOr/AgAKAAEAAAC8AOn/AgAKAAEAAAC8AOj/AgAKAAEAAAC9AOj/AgAKAAEAAAC+AOj/AgAKAAEAAAC/AOn/AgAKAAEAAADAAOn/AgAKAAEAAADBAOn/AgAKAAEAAAC9AOn/AgAKAAEAAAC/AOj/AgAKAAEAAAC+AOn/AgAKAAEAAADFAN//AgAKAAEAAADHAOD/AgAKAAEAAADIAOD/AgAKAAEAAADJAOD/AgAKAAEAAADKAOD/AgAKAAEAAADLAOD/AgAKAAEAAADMAOD/AgAKAAEAAADBAN7/AgAJAAEAAAC6AN//AgAJAAEAAAC6AN7/AgAJAAEAAADBAN//AgAJAAEAAADCAOD/AgALAAMAAADDAOH/AgAKAAIAAADCAOH/AgAJAAIAAADBAOD/AgAJAAIAAAC6AM//AgAJAAAAAAC6AND/AgAJAAEAAAC6ANH/AgAJAAEAAAC6ANL/AgAJAAEAAAC6ANP/AgAJAAEAAAC6ANT/AgAJAAEAAAC6ANX/AgAJAAEAAAC6ANb/AgAJAAEAAAC6ANf/AgAJAAEAAAC6ANj/AgAJAAEAAAC6ANn/AgAJAAEAAAC6ANr/AgAJAAEAAAC6ANv/AgAJAAEAAAC6ANz/AgAJAAEAAAC6AN3/AgAJAAEAAAC7AM//AgAKAAAAAAC7AND/AgAKAAEAAAC7ANH/AgAKAAEAAAC7ANL/AgAKAAEAAAC7ANP/AgAKAAEAAAC7ANT/AgAKAAEAAAC7ANX/AgAKAAEAAAC7ANb/AgAKAAEAAAC7ANf/AgAKAAEAAAC7ANj/AgAKAAEAAAC7ANn/AgAKAAEAAAC7ANr/AgAKAAEAAAC7ANv/AgAKAAEAAAC7ANz/AgAKAAEAAAC7AN3/AgAKAAEAAAC8AM//AgAKAAAAAAC8AND/AgAKAAMAAAC8ANH/AgALAAEAAAC8ANL/AgALAAEAAAC8ANP/AgALAAEAAAC8ANT/AgALAAEAAAC8ANX/AgALAAEAAAC8AN3/AgALAAEAAADBANX/AgAJAAAAAADBAN3/AgAJAAEAAADCANX/AgAKAAAAAADCANb/AgAKAAEAAADCANf/AgAKAAEAAADCANj/AgAKAAEAAADCANn/AgAKAAEAAADCANr/AgAKAAEAAADCANv/AgAKAAEAAADCANz/AgAKAAEAAADCAN3/AgAKAAEAAADDANX/AgAKAAAAAADDANb/AgAKAAEAAADDANf/AgAKAAEAAADDANj/AgAKAAEAAADDANn/AgAKAAEAAADDANr/AgAKAAEAAADDANv/AgAKAAEAAADDAN3/AgAKAAEAAADEANX/AgAKAAAAAADFANX/AgAKAAAAAADGANX/AgAKAAAAAADHANX/AgAKAAAAAADIANX/AgAKAAAAAADJANX/AgAKAAAAAADKAM//AgAKAAAAAADKANT/AgAMAAEAAADKANX/AgAJAAMAAADLAM//AgAKAAAAAADLANT/AgAKAAAAAADLANX/AgAKAAEAAADMAM//AgAKAAAAAADMANT/AgAKAAAAAADMANX/AgAKAAEAAADNAM//AgAKAAAAAADNANT/AgAKAAAAAADNANX/AgAKAAEAAADOAM//AgAKAAAAAADOANT/AgAKAAAAAADOANX/AgAKAAEAAADPAM//AgAKAAAAAADPANT/AgAMAAAAAADPANX/AgAIAAMAAADQANX/AgAKAAAAAADRANX/AgAKAAAAAADSANX/AgAKAAAAAADTANX/AgAKAAAAAADUANX/AgAKAAAAAAC8ANb/AgALAAEAAAC8ANf/AgAIAAMAAAC9AM//AgAKAAAAAAC9AND/AgAKAAIAAAC+AM//AgAKAAAAAAC+AND/AgAKAAIAAAC/AM//AgAKAAAAAAC/AND/AgAKAAIAAADAAM//AgAKAAAAAADAAND/AgAKAAIAAADBAM//AgAKAAAAAADBAND/AgAKAAIAAADBANb/AgAJAAEAAADBANf/AgAJAAMAAADCAM//AgAKAAAAAADCAND/AgAKAAIAAADDAM//AgAKAAAAAADDAND/AgAKAAIAAADDANz/AgAKAAEAAADEAM//AgAKAAAAAADEAND/AgAKAAIAAADEANb/AgAKAAEAAADEANf/AgAKAAEAAADFAM//AgAKAAAAAADFAND/AgAKAAIAAADFANb/AgAKAAEAAADFANf/AgAKAAEAAADGAM//AgAKAAAAAADGAND/AgAKAAIAAADGANb/AgAKAAEAAADGANf/AgAKAAEAAADHAM//AgAKAAAAAADHAND/AgAKAAIAAADHANb/AgAKAAEAAADHANf/AgAKAAEAAADIAM//AgAKAAAAAADIAND/AgAKAAIAAADIANb/AgAKAAEAAADIANf/AgAKAAEAAADJAM//AgAKAAAAAADJAND/AgAKAAIAAADJANb/AgAKAAEAAADJANf/AgAKAAEAAADKAND/AgALAAMAAADKANH/AgAJAAIAAADKANb/AgAKAAEAAADKANf/AgAKAAEAAADLAND/AgAKAAEAAADLANH/AgAKAAIAAADLANb/AgAKAAEAAADLANf/AgAKAAEAAADMAND/AgAKAAEAAADMANH/AgAKAAIAAADMANb/AgAKAAEAAADMANf/AgAKAAEAAADNAND/AgAKAAEAAADNANH/AgAKAAIAAADNANb/AgAKAAEAAADNANf/AgAKAAEAAADOAND/AgAKAAEAAADOANH/AgAKAAIAAADOANb/AgAKAAEAAADOANf/AgAKAAEAAADPAND/AgAKAAMAAADPANH/AgALAAIAAADPANb/AgAKAAEAAADPANf/AgAKAAEAAADQAM//AgAKAAAAAADQAND/AgAKAAIAAADQANb/AgAKAAEAAADQANf/AgAKAAEAAADRAM//AgAKAAAAAADRAND/AgAKAAIAAADRANb/AgAKAAEAAADRANf/AgAKAAEAAADSAM//AgAJAAMAAADSAND/AgAKAAIAAADSANb/AgAKAAEAAADSANf/AgAKAAEAAADTAM//AgAKAAEAAADTAND/AgAKAAIAAADTANb/AgAKAAEAAADTANf/AgAKAAEAAADUAM//AgAKAAEAAADUAND/AgAKAAIAAADUANb/AgAKAAEAAADUANf/AgAKAAMAAADOAOn/AgAKAAEAAADPAOn/AgAKAAEAAADQAOn/AgAKAAEAAADRAOn/AgAKAAEAAADNAOn/AgAKAAEAAADNAOr/AgAKAAEAAADMAOr/AgAKAAEAAADLAOv/AgAKAAEAAADKAOv/AgAJAAMAAADMAOv/AgAKAAEAAADKAOz/AgAKAAEAAADLAOz/AgAKAAEAAADNAOv/AgAKAAEAAADMAOz/AgAKAAEAAADOAOv/AgAKAAEAAADOAOr/AgAKAAEAAADPAOr/AgAKAAEAAADQAOr/AgAKAAEAAADLAO3/AgAKAAEAAADLAO7/AgAKAAEAAADLAO//AgAKAAEAAADMAO//AgAKAAEAAADMAO7/AgAKAAEAAADNAO7/AgAKAAEAAADNAO3/AgAKAAEAAADNAOz/AgAKAAEAAADOAOz/AgAKAAEAAADMAO3/AgAKAAEAAADOAO//AgAKAAEAAADPAO//AgAKAAEAAADQAO//AgAKAAEAAADNAO//AgAKAAEAAADOAO7/AgAKAAEAAADPAO7/AgAKAAEAAADRAO7/AgAKAAEAAADRAO3/AgAKAAEAAADRAOz/AgAKAAEAAADRAOv/AgAKAAEAAADRAOr/AgAKAAEAAADQAOv/AgAKAAEAAADPAOz/AgAKAAEAAADPAOv/AgAKAAEAAADOAO3/AgAKAAEAAADPAO3/AgAKAAEAAADQAO3/AgAKAAEAAADQAOz/AgAKAAEAAADQAO7/AgAKAAEAAADLAOr/AgAJAAMAAADMAOn/AgAJAAMAAADNAOj/AgAKAAAAAADEAOb/AgAKAAAAAADFAOb/AgAKAAAAAADGAOb/AgAKAAAAAADHAOb/AgAKAAAAAADIAOb/AgAKAAAAAADJAOb/AgALAAAAAADKAO3/AgALAAMAAADKAO7/AgAJAAEAAADKAO//AgAJAAEAAADJAOz/AgAJAAEAAADJAO3/AgAJAAIAAADJAOv/AgAMAAEAAADKAOr/AgAMAAEAAADLAOn/AgAMAAEAAADMAOj/AgAMAAEAAABBAPD/AgAIAAMAAABCAPD/AgAKAAAAAABDAPD/AgAKAAAAAABEAPD/AgAKAAAAAABFAPD/AgAKAAAAAABGAPD/AgAKAAAAAABHAPD/AgAKAAAAAABIAPD/AgAMAAAAAABIAPH/AgAIAAMAAABJAPH/AgAKAAAAAABKAPH/AgAKAAAAAABLAPH/AgAKAAAAAABMAPH/AgAKAAAAAABNAPH/AgAMAAAAAABNAPL/AgAIAAMAAABOAPL/AgAKAAAAAABPAPL/AgAKAAAAAABQAPL/AgAKAAAAAABRAPL/AgAMAAAAAABMAPL/AgAKAAEAAABLAPL/AgAKAAEAAABKAPL/AgAKAAEAAABJAPL/AgAKAAEAAABIAPL/AgAKAAEAAABHAPL/AgAKAAEAAABGAPL/AgAKAAEAAABFAPL/AgAKAAEAAABEAPL/AgAKAAEAAABDAPL/AgAKAAEAAABCAPL/AgAKAAEAAABBAPL/AgAKAAEAAABBAPH/AgAKAAEAAABCAPH/AgAKAAEAAABDAPH/AgAKAAEAAABEAPH/AgAKAAEAAABFAPH/AgAKAAEAAABGAPH/AgAKAAEAAABHAPH/AgAKAAEAAABBAO//AgAMAAAAAADUAN//AgALAAEAAADUAN7/AgALAAEAAADUAN3/AgALAAEAAADUANz/AgALAAEAAADUANv/AgALAAEAAADUANr/AgALAAEAAADUANn/AgALAAEAAADUANj/AgALAAEAAADTAOD/AgAKAAEAAADTAN//AgAKAAEAAADTAN7/AgAKAAEAAADTAN3/AgAKAAEAAADTANz/AgAKAAEAAADTANv/AgAKAAEAAADTANr/AgAKAAEAAADTANn/AgAKAAEAAADTANj/AgAKAAEAAADSAOD/AgAKAAEAAADSAN//AgAKAAEAAADSAN7/AgAKAAEAAADSAN3/AgAKAAEAAADSANz/AgAKAAEAAADSANv/AgAKAAEAAADSANr/AgAKAAEAAADSANn/AgAKAAEAAADSANj/AgAKAAEAAADRAOH/AgAKAAEAAADRAOD/AgAKAAEAAADRAN//AgAKAAEAAADRAN7/AgAKAAEAAADRAN3/AgAKAAEAAADRANz/AgAKAAEAAADRANv/AgAKAAEAAADRANr/AgAKAAEAAADRANn/AgAKAAEAAADRANj/AgAKAAEAAADQAOH/AgAKAAEAAADQAOD/AgAKAAEAAADQAN//AgAKAAEAAADQAN7/AgAKAAEAAADQAN3/AgAKAAEAAADQANz/AgAKAAEAAADQANv/AgAKAAEAAADQANr/AgAKAAEAAADQANn/AgAKAAEAAADQANj/AgAKAAEAAADPAOD/AgAKAAEAAADPAN//AgAKAAEAAADPAN7/AgAKAAEAAADPAN3/AgAKAAEAAADPANz/AgAKAAEAAADPANv/AgAKAAEAAADPANr/AgAKAAEAAADPANn/AgAKAAEAAADPANj/AgAKAAEAAADOAOD/AgAKAAEAAADOAN//AgAKAAEAAADOAN7/AgAKAAEAAADOAN3/AgAKAAEAAADOANz/AgAKAAEAAADOANv/AgAKAAEAAADOANr/AgAKAAEAAADOANn/AgAKAAEAAADOANj/AgAKAAEAAADNAOD/AgAKAAEAAADNAN//AgAKAAEAAADNAN7/AgAKAAEAAADNAN3/AgAKAAEAAADNANz/AgAKAAEAAADNANv/AgAKAAEAAADNANr/AgAKAAEAAADNANn/AgAKAAEAAADNANj/AgAKAAEAAADMAN//AgAKAAEAAADMAN7/AgAKAAEAAADMAN3/AgAKAAEAAADMANz/AgAKAAEAAADMANv/AgAKAAEAAADMANr/AgAKAAEAAADMANn/AgAKAAEAAADMANj/AgAKAAEAAADLAN//AgAKAAEAAADLAN7/AgAKAAEAAADLAN3/AgAKAAEAAADLANz/AgAKAAEAAADLANv/AgAKAAEAAADLANr/AgAKAAEAAADLANn/AgAKAAEAAADLANj/AgAKAAEAAADKAN//AgAKAAEAAADKAN7/AgAKAAEAAADKAN3/AgAKAAEAAADKANz/AgAKAAEAAADKANv/AgAKAAEAAADKANr/AgAKAAEAAADKANn/AgAKAAEAAADKANj/AgAKAAEAAADJAN//AgAKAAEAAADJAN7/AgAKAAEAAADJAN3/AgAKAAEAAADJANz/AgAKAAEAAADJANv/AgAKAAEAAADJANr/AgAKAAEAAADJANn/AgAKAAEAAADJANj/AgAKAAEAAADIAN//AgAKAAEAAADIAN7/AgAKAAEAAADIAN3/AgAKAAEAAADIANz/AgAKAAEAAADIANv/AgAKAAEAAADIANr/AgAKAAEAAADIANn/AgAKAAEAAADIANj/AgAKAAEAAADHAN//AgAKAAEAAADHAN7/AgAKAAEAAADHAN3/AgAKAAEAAADHANz/AgAKAAEAAADHANv/AgAKAAEAAADHANr/AgAKAAEAAADHANn/AgAKAAEAAADHANj/AgAKAAEAAADGAN//AgAKAAEAAADGAN7/AgAKAAEAAADGAN3/AgAKAAEAAADGANz/AgAKAAEAAADGANv/AgAKAAEAAADGANr/AgAKAAEAAADGANn/AgAKAAEAAADGANj/AgAKAAEAAADFAN7/AgAKAAEAAADFAN3/AgAKAAEAAADFANz/AgAKAAEAAADFANv/AgAKAAEAAADFANr/AgAKAAEAAADFANn/AgAKAAEAAADFANj/AgAKAAEAAADEAN3/AgAKAAEAAADEANz/AgAKAAEAAADEANv/AgAKAAEAAADEANr/AgAKAAEAAADEANn/AgAKAAEAAADEANj/AgAKAAEAAAC8APL/AgAKAAIAAAC9APL/AgAKAAIAAAC+APL/AgAKAAIAAAC/APL/AgAKAAIAAADAAPL/AgAKAAIAAADBAPL/AgAKAAIAAADCAPL/AgAKAAIAAADDAPL/AgAKAAIAAADEAPL/AgAKAAIAAADFAPL/AgAKAAIAAADGAPL/AgAKAAIAAADHAPL/AgAKAAIAAADIAPL/AgAKAAIAAADJAPL/AgAKAAIAAADKAPL/AgAKAAIAAADLAPL/AgAKAAIAAADMAPL/AgAKAAIAAADNAPL/AgAKAAIAAADOAPL/AgAKAAIAAADPAPL/AgAKAAIAAADQAPL/AgAKAAIAAADTAPL/AgAKAAIAAADSAPL/AgAKAAIAAADRAPL/AgAKAAIAAADUAPL/AgALAAIAAADBANj/AgAKAAEAAADBANn/AgAKAAEAAADBANr/AgAKAAEAAADBANv/AgAKAAEAAADBANz/AgALAAMAAAC8ANj/AgAKAAEAAAC8ANn/AgAKAAEAAAC8ANr/AgAKAAEAAAC8ANv/AgAKAAEAAAC8ANz/AgAKAAMAAAC9ANz/AgALAAIAAAC9ANv/AgALAAEAAAC9ANr/AgALAAEAAAC9ANn/AgALAAEAAAC9ANj/AgALAAEAAAC9ANf/AgAMAAAAAADAANf/AgAMAAEAAADAANj/AgAJAAEAAADAANn/AgAJAAEAAADAANr/AgAJAAEAAADAANv/AgAJAAEAAADAANz/AgAJAAIAAADVANX/AgAKAAAAAADWANX/AgAKAAAAAADXANX/AgAKAAAAAADYANX/AgAKAAAAAADYANb/AgAKAAEAAADXANb/AgAKAAEAAADWANb/AgAKAAEAAADVANb/AgAKAAEAAADVANf/AgAKAAIAAADWANf/AgAKAAIAAADXANf/AgAKAAIAAADYANf/AgAKAAIAAADVAND/AgALAAIAAADWAM//AgAKAAIAAADVAM//AgAKAAMAAADXAM//AgAKAAIAAADYAM//AgAKAAIAAADYAMj/AgAKAAEAAADXAMj/AgAKAAEAAADWAMj/AgAKAAEAAADVAMj/AgAKAAEAAADUAMj/AgAKAAEAAADTAMj/AgAKAAEAAADUAMf/AgAKAAEAAADVAMf/AgAKAAEAAADWAMf/AgAKAAEAAADXAMf/AgAKAAEAAADYAMf/AgAKAAEAAADSAMj/AgAJAAEAAADSAMf/AgAJAAEAAADTAMf/AgAKAAEAAADSAMn/AgAJAAEAAADSAMr/AgAJAAEAAADSAMv/AgAJAAEAAADSAMz/AgAJAAEAAADSAM3/AgAJAAEAAADSAM7/AgAJAAEAAADYAM7/AgAKAAEAAADYAM3/AgAKAAEAAADYAMz/AgAKAAEAAADYAMv/AgAKAAEAAADYAMr/AgAKAAEAAADYAMn/AgAKAAEAAADXAM7/AgAKAAEAAADXAM3/AgAKAAEAAADXAMz/AgAKAAEAAADXAMv/AgAKAAEAAADXAMr/AgAKAAEAAADXAMn/AgAKAAEAAADWAM7/AgAKAAEAAADWAM3/AgAKAAEAAADWAMz/AgAKAAEAAADWAMv/AgAKAAEAAADWAMr/AgAKAAEAAADWAMn/AgAKAAEAAADVAM7/AgAKAAEAAADVAM3/AgAKAAEAAADVAMz/AgAKAAEAAADVAMv/AgAKAAEAAADVAMr/AgAKAAEAAADVAMn/AgAKAAEAAADUAM7/AgAKAAEAAADUAM3/AgAKAAEAAADUAMz/AgAKAAEAAADUAMv/AgAKAAEAAADUAMr/AgAKAAEAAADUAMn/AgAKAAEAAADTAM7/AgAKAAEAAADTAM3/AgAKAAEAAADTAMz/AgAKAAEAAADTAMv/AgAKAAEAAADTAMr/AgAKAAEAAADTAMn/AgAKAAEAAADZAMf/AgAKAAEAAADZAMj/AgAKAAEAAADZAMn/AgAKAAEAAADZAMr/AgAKAAEAAADZAMv/AgAKAAEAAADZAMz/AgAKAAEAAADZAM3/AgAKAAEAAADZAM7/AgAKAAEAAADZAM//AgAKAAIAAADZANX/AgAKAAAAAADZANb/AgAKAAEAAADZANf/AgAKAAIAAADaAMf/AgAKAAEAAADaAMj/AgAKAAEAAADaAMn/AgAKAAEAAADaAMr/AgAKAAEAAADaAMv/AgAKAAEAAADaAMz/AgAKAAEAAADaAM3/AgAKAAEAAADaAM7/AgAKAAEAAADaAM//AgAKAAIAAADaANX/AgALAAAAAADaANb/AgAIAAMAAADaANf/AgAKAAIAAADbAMf/AgAKAAEAAADbAMj/AgAKAAEAAADbAMn/AgAKAAEAAADbAMr/AgAKAAEAAADbAMv/AgAKAAEAAADbAMz/AgAKAAEAAADbAM3/AgAKAAEAAADbAM7/AgAKAAEAAADbAM//AgAKAAIAAADbANb/AgAKAAAAAADbANf/AgAKAAIAAADcAMf/AgAKAAEAAADcAMj/AgAKAAEAAADcAMn/AgAKAAEAAADcAMr/AgAKAAEAAADcAMv/AgAKAAEAAADcAMz/AgAKAAEAAADcAM3/AgAKAAEAAADcAM7/AgAKAAEAAADcAM//AgAKAAIAAADcANb/AgAKAAAAAADcANf/AgAKAAIAAADdAMf/AgAKAAEAAADdAMj/AgAKAAEAAADdAMn/AgAKAAEAAADdAMr/AgAKAAEAAADdAMv/AgAKAAEAAADdAMz/AgAKAAEAAADdAM3/AgAKAAEAAADdAM7/AgAKAAEAAADdAM//AgAKAAIAAADdANb/AgAKAAAAAADdANf/AgAKAAIAAADeAMf/AgAKAAEAAADeAMj/AgAKAAEAAADeAMn/AgAKAAEAAADeAMr/AgAKAAEAAADeAMv/AgAKAAEAAADeAMz/AgAKAAEAAADeAM3/AgAKAAEAAADeAM7/AgAKAAEAAADeAM//AgAKAAIAAADeANb/AgAJAAMAAADeANf/AgAKAAIAAADfAMf/AgAKAAEAAADfAMj/AgAKAAEAAADfAMn/AgAKAAEAAADfAMr/AgAKAAEAAADfAMv/AgAKAAEAAADfAMz/AgAKAAEAAADfAM3/AgAKAAEAAADfAM7/AgAKAAEAAADfAM//AgAKAAIAAADfANX/AgAKAAAAAADfANb/AgAKAAEAAADfANf/AgAKAAIAAADgAMf/AgAKAAEAAADgAMj/AgAKAAEAAADgAMn/AgAKAAEAAADgAMr/AgAKAAEAAADgAMv/AgAKAAEAAADgAMz/AgAKAAEAAADgAM3/AgAKAAEAAADgAM7/AgAKAAMAAADgANP/AgAMAAEAAADgANT/AgAJAAEAAADgANX/AgAJAAMAAADgANb/AgAKAAEAAADgANf/AgAKAAIAAADhAMf/AgAKAAEAAADhAMj/AgAKAAEAAADhAMn/AgAKAAEAAADhAMr/AgAKAAEAAADhAMv/AgAKAAEAAADhAMz/AgAKAAEAAADhAM3/AgAKAAMAAADhANL/AgAMAAEAAADhANP/AgAJAAMAAADhANT/AgAKAAEAAADhANX/AgAKAAEAAADhANb/AgAKAAEAAADhANf/AgAKAAIAAADiAMf/AgAKAAEAAADiAMj/AgAKAAEAAADiAMn/AgAKAAEAAADiAMr/AgAKAAEAAADiAMv/AgAKAAEAAADiAMz/AgAKAAMAAADiANH/AgAMAAEAAADiANL/AgAJAAMAAADiANP/AgAKAAEAAADiANT/AgAKAAEAAADiANX/AgAKAAEAAADiANb/AgAKAAEAAADiANf/AgAKAAIAAADeANX/AgAJAAAAAADhAM7/AgALAAIAAADjAMf/AgAKAAEAAADjAMj/AgAKAAEAAADjAMn/AgAKAAMAAADjAMr/AgALAAEAAADjAMv/AgALAAEAAADjAMz/AgALAAIAAADjANH/AgAMAAAAAADjANL/AgALAAEAAADjANP/AgALAAEAAADjANT/AgALAAEAAADjANX/AgALAAEAAADjANb/AgALAAEAAADjANf/AgALAAIAAADiAM3/AgALAAIAAADgAM//AgALAAIAAADrAM//AgAKAAAAAADrAND/AgAKAAIAAADsAM//AgAKAAAAAADsAND/AgAKAAIAAADtAM//AgALAAAAAADtAND/AgALAAIAAADqAM//AgAJAAAAAADqAND/AgAJAAIAAAD4AM//AgAJAAAAAAD5AM//AgAKAAAAAAD6AM//AgAKAAAAAAD7AM//AgALAAAAAAD6AND/AgAKAAIAAAD5AND/AgAKAAIAAAD7AND/AgALAAIAAAD4AND/AgAJAAIAAAACAc7/AgAMAAEAAAACAc//AgAJAAEAAAADAc7/AgAKAAAAAAAEAc7/AgAKAAAAAAAFAc7/AgAKAAAAAAAGAc7/AgAKAAAAAAAHAc7/AgAKAAAAAAAIAc7/AgAKAAAAAAAJAc7/AgAKAAAAAAADAc//AgAKAAEAAAADAdD/AgAKAAEAAAADAdH/AgALAAMAAAADAdL/AgAJAAEAAAADAdP/AgAJAAEAAAADAdT/AgAJAAEAAAADAdX/AgAJAAEAAAADAdb/AgAJAAEAAAADAdf/AgAJAAIAAAAEAdf/AgAKAAIAAAAEAdb/AgAKAAEAAAAEAdX/AgAKAAEAAAAEAdT/AgAKAAEAAAAEAdP/AgAKAAEAAAAEAdL/AgAKAAEAAAAEAdH/AgAKAAEAAAAEAc//AgAKAAEAAAAEAdD/AgAKAAEAAAACAdD/AgAJAAEAAAACAdH/AgAJAAIAAAAFAc//AgAKAAEAAAAGAc//AgAKAAEAAAAHAc//AgAKAAEAAAAIAc//AgAKAAEAAAAJAc//AgAKAAEAAAAKAc//AgAKAAEAAAAKAc7/AgAKAAAAAAAKAdD/AgAKAAEAAAAKAdH/AgAKAAEAAAAKAdL/AgAKAAEAAAAKAdP/AgAKAAEAAAAKAdT/AgAKAAEAAAAKAdX/AgAKAAEAAAAKAdb/AgAKAAEAAAAKAdf/AgAKAAEAAAAJAdf/AgALAAMAAAAIAdf/AgAKAAIAAAAHAdf/AgAKAAIAAAAGAdf/AgAKAAIAAAAFAdf/AgAKAAIAAAAFAdb/AgAKAAEAAAAGAdb/AgAKAAEAAAAHAdb/AgAKAAEAAAAIAdb/AgAKAAEAAAAJAdb/AgAKAAEAAAAJAdX/AgAKAAEAAAAIAdX/AgAKAAEAAAAHAdX/AgAKAAEAAAAGAdX/AgAKAAEAAAAFAdX/AgAKAAEAAAAFAdT/AgAKAAEAAAAGAdT/AgAKAAEAAAAHAdT/AgAKAAEAAAAIAdT/AgAKAAEAAAAJAdT/AgAKAAEAAAAJAdP/AgAKAAEAAAAIAdP/AgAKAAEAAAAHAdP/AgAKAAEAAAAGAdP/AgAKAAEAAAAFAdP/AgAKAAEAAAAHAdL/AgAKAAEAAAAIAdL/AgAKAAEAAAAJAdL/AgAKAAEAAAAJAdH/AgAKAAEAAAAIAdH/AgAKAAEAAAAHAdH/AgAKAAEAAAAGAdH/AgAKAAEAAAAFAdH/AgAKAAEAAAAFAdL/AgAKAAEAAAAGAdL/AgAKAAEAAAAFAdD/AgAKAAEAAAAGAdD/AgAKAAEAAAAHAdD/AgAKAAEAAAAIAdD/AgAKAAEAAAAJAdD/AgAKAAEAAADyAMr/AgAJAAIAAADzAMr/AgALAAIAAADzAMn/AgAKAAMAAADyAMn/AgALAAMAAADxAMn/AgAJAAIAAADxAMj/AgALAAMAAADyAMj/AgAKAAEAAADzAMj/AgAKAAEAAAD0AMn/AgALAAIAAAD0AMj/AgAKAAMAAAD1AMj/AgALAAIAAAD1AMf/AgAKAAMAAAD0AMf/AgAKAAEAAADzAMf/AgAKAAEAAADyAMf/AgAKAAEAAADxAMf/AgAKAAEAAADvAMf/AgAJAAIAAADwAMf/AgALAAMAAADwAMj/AgAJAAIAAADvAMb/AgAGAAAAAADwAMb/AgAKAAAAAADxAMb/AgAKAAAAAADyAMb/AgAKAAAAAADzAMb/AgAKAAAAAAD2AMf/AgALAAIAAAD2AMb/AgAFAAAAAAD1AMb/AgAKAAAAAAD0AMb/AgAKAAAAAADkAMb/AgAFAAAAAADlAMb/AgABAAMAAADmAMb/AgABAAMAAADnAMb/AgABAAMAAADoAMb/AgABAAMAAADpAMb/AgABAAMAAADqAMb/AgABAAMAAADrAMb/AgABAAMAAADsAMb/AgABAAMAAADtAMb/AgABAAMAAADuAMb/AgABAAMAAADkAMn/AgALAAIAAADkAMj/AgALAAEAAADkAMf/AgALAAEAAAAKAcr/AgAKAAIAAAAJAcr/AgAKAAIAAAAIAcr/AgAKAAIAAAAHAcr/AgAKAAIAAAAGAcr/AgAKAAIAAAAFAcr/AgAKAAIAAAAEAcr/AgAKAAIAAAADAcr/AgAKAAIAAAACAcr/AgAJAAIAAAACAcn/AgAJAAEAAAACAcj/AgALAAMAAAABAcj/AgAJAAIAAAADAcj/AgAKAAEAAAADAcn/AgAKAAEAAAAEAcn/AgAKAAEAAAAFAcn/AgAKAAEAAAAGAcn/AgAKAAEAAAAHAcn/AgAKAAEAAAAIAcn/AgAKAAEAAAAJAcn/AgAKAAEAAAAKAcn/AgAKAAEAAAABAcf/AgAJAAEAAAD3AMb/AgABAAMAAAD4AMb/AgABAAMAAAD5AMb/AgABAAMAAAD6AMb/AgABAAMAAAD7AMb/AgABAAMAAAD8AMb/AgABAAMAAAD9AMb/AgABAAMAAAD+AMb/AgABAAMAAAD/AMb/AgABAAMAAAAAAcb/AgABAAMAAAABAcb/AgAGAAAAAADjAMb/AgAKAAAAAADiAMb/AgAKAAAAAADhAMb/AgAKAAAAAADgAMb/AgAKAAAAAADfAMb/AgAKAAAAAADeAMb/AgAKAAAAAADdAMb/AgAKAAAAAADcAMb/AgAKAAAAAADbAMb/AgAKAAAAAADaAMb/AgAKAAAAAADZAMb/AgAKAAAAAADYAMb/AgAKAAAAAADXAMb/AgAKAAAAAADWAMb/AgAKAAAAAADVAMb/AgAKAAAAAADUAMb/AgAKAAAAAADTAMb/AgAKAAAAAADSAMb/AgAJAAAAAAACAcb/AgAKAAAAAAADAcb/AgAKAAAAAAAEAcb/AgAKAAAAAAAFAcb/AgAKAAAAAAAGAcb/AgAKAAAAAAAHAcb/AgAKAAAAAAAIAcb/AgAKAAAAAAAJAcb/AgAKAAAAAAAKAcb/AgALAAAAAAAKAcf/AgAIAAMAAAAKAcj/AgAKAAEAAAAJAcj/AgAKAAEAAAAIAcj/AgAKAAEAAAAHAcj/AgAKAAEAAAAGAcj/AgAKAAEAAAAFAcj/AgAKAAEAAAAEAcj/AgAKAAEAAAADAcf/AgAKAAEAAAACAcf/AgAKAAEAAAAEAcf/AgAKAAEAAAAFAcf/AgAKAAEAAAAGAcf/AgAKAAEAAAAHAcf/AgAKAAEAAAAIAcf/AgAKAAEAAAAJAcf/AgAKAAEAAAALAc7/AgAKAAAAAAAMAc7/AgAKAAAAAAANAc7/AgAKAAAAAAAOAc7/AgALAAAAAAAOAc//AgALAAEAAAAOAdD/AgAIAAMAAAANAdD/AgAKAAEAAAAMAdD/AgAKAAEAAAALAdD/AgAKAAEAAAALAc//AgAKAAEAAAAMAc//AgAKAAEAAAANAc//AgAKAAEAAAAOAdH/AgAKAAEAAAAPAdH/AgAIAAMAAAANAdH/AgAKAAEAAAAMAdH/AgAKAAEAAAALAdH/AgAKAAEAAAAPAdD/AgAMAAAAAAAQAdH/AgAKAAAAAAARAdH/AgAKAAAAAAASAdH/AgAKAAAAAAASAdL/AgAKAAEAAAARAdL/AgAKAAEAAAAQAdL/AgAKAAEAAAAPAdL/AgAKAAEAAAAOAdL/AgAKAAEAAAANAdL/AgAKAAEAAAAMAdL/AgAKAAEAAAALAdL/AgAKAAEAAAATAdL/AgAKAAEAAAATAdH/AgAKAAAAAAAUAdH/AgAKAAAAAAAUAdL/AgAKAAEAAAAVAdH/AgAKAAAAAAAWAdH/AgAKAAAAAAAXAdH/AgAJAAMAAAAaAc7/AgAKAAIAAAAZAc7/AgAKAAIAAAAYAc7/AgAKAAIAAAAXAc7/AgAJAAIAAAAXAc3/AgALAAMAAAAWAc3/AgAJAAIAAAAVAcz/AgAJAAIAAAAWAcz/AgALAAMAAAAVAcv/AgALAAMAAAAUAcv/AgAKAAIAAAATAcv/AgAKAAIAAAASAcv/AgAKAAIAAAARAcv/AgAJAAIAAAARAcr/AgALAAMAAAAQAcr/AgAKAAIAAAAPAcr/AgAKAAIAAAAOAcr/AgAKAAIAAAANAcr/AgAKAAIAAAAMAcr/AgAKAAIAAAALAcr/AgAKAAIAAAALAcn/AgAKAAEAAAAMAcn/AgAKAAEAAAANAcn/AgAKAAEAAAAOAcn/AgAKAAEAAAAPAcn/AgAKAAEAAAAQAcn/AgAKAAEAAAARAcn/AgAKAAEAAAASAcn/AgAKAAEAAAASAcr/AgAKAAEAAAATAcr/AgAKAAEAAAAUAcr/AgAKAAEAAAAVAcr/AgAKAAEAAAAWAcr/AgAKAAEAAAAWAcv/AgAKAAEAAAAXAcv/AgAKAAEAAAAXAcz/AgAKAAEAAAAYAcz/AgAKAAEAAAAYAc3/AgAKAAEAAAAZAc3/AgAKAAEAAAAaAc3/AgAKAAEAAAAaAdH/AgALAAEAAAAZAdH/AgAKAAEAAAAYAdH/AgAKAAEAAAAYAdL/AgAKAAEAAAAXAdL/AgAKAAEAAAAWAdL/AgAKAAEAAAAVAdL/AgAKAAEAAAAaAdL/AgALAAEAAAAbAc7/AgALAAMAAAAcAc7/AgAKAAEAAAAcAc//AgALAAMAAAAcAdD/AgAJAAEAAAAcAdH/AgAJAAEAAAAcAdL/AgAJAAEAAAAdAdL/AgAKAAEAAAAdAdH/AgAKAAEAAAAdAdD/AgAKAAEAAAAdAc//AgAKAAEAAAAcAc3/AgAKAAEAAAAbAc3/AgAKAAEAAAAdAc7/AgAKAAEAAAAbAc//AgAJAAIAAAAZAdL/AgAKAAEAAAAeAdL/AgAKAAEAAAAeAdH/AgAKAAEAAAAeAdD/AgAIAAMAAAAeAc//AgALAAEAAAAeAc7/AgALAAEAAAAeAc3/AgALAAEAAAAdAc3/AgAKAAEAAAAdAcz/AgAKAAEAAAAeAcz/AgALAAEAAAAcAcz/AgAKAAEAAAAbAcz/AgAKAAEAAAAaAcz/AgAKAAEAAAAZAcz/AgAKAAEAAAAYAcv/AgAKAAEAAAAZAcv/AgAKAAEAAAAaAcv/AgAKAAEAAAAbAcv/AgAKAAEAAAAcAcv/AgAKAAEAAAAdAcv/AgAKAAEAAAAeAcv/AgALAAEAAAAeAcr/AgALAAEAAAAdAcr/AgAKAAEAAAAcAcr/AgAKAAEAAAAbAcr/AgAKAAEAAAAaAcr/AgAKAAEAAAAZAcr/AgAKAAEAAAAYAcr/AgAKAAEAAAAXAcr/AgAKAAEAAAATAcn/AgAKAAEAAAAUAcn/AgAKAAEAAAAVAcn/AgAKAAEAAAAWAcn/AgAKAAEAAAAXAcn/AgAKAAEAAAAYAcn/AgAKAAEAAAAZAcn/AgAKAAEAAAAaAcn/AgAKAAEAAAAbAcn/AgAKAAEAAAAcAcn/AgAKAAEAAAAdAcn/AgAKAAEAAAAeAcn/AgALAAEAAAALAdP/AgAKAAEAAAAMAdP/AgAKAAEAAAANAdP/AgAKAAEAAAAOAdP/AgAKAAEAAAAPAdP/AgAKAAEAAAAQAdP/AgAKAAEAAAARAdP/AgAKAAEAAAASAdP/AgAKAAEAAAATAdP/AgAKAAEAAAAUAdP/AgAKAAEAAAAVAdP/AgAKAAEAAAAWAdP/AgAKAAEAAAAXAdP/AgAKAAEAAAAYAdP/AgAKAAEAAAAZAdP/AgAKAAMAAAAaAdP/AgALAAIAAAAcAdP/AgAJAAIAAAAdAdP/AgALAAMAAAAeAdP/AgAKAAEAAAAXAdD/AgAMAAEAAAAYAdD/AgAKAAAAAAAZAdD/AgAKAAAAAAAaAdD/AgAMAAAAAAAdAdT/AgAJAAIAAAAeAdT/AgALAAMAAAAZAdT/AgALAAIAAAAYAdT/AgAKAAMAAAAXAdT/AgAKAAEAAAAWAdT/AgAKAAEAAAAfAdT/AgALAAEAAAAfAdP/AgALAAEAAAAfAdL/AgALAAEAAAAfAdH/AgALAAEAAAAfAdD/AgALAAAAAAAYAdX/AgALAAEAAAAYAdb/AgALAAEAAAAYAdf/AgALAAEAAAAeAdX/AgAJAAEAAAAeAdb/AgAJAAEAAAAeAdf/AgAJAAEAAAAeAdj/AgAJAAEAAAAfAdj/AgALAAEAAAAfAdf/AgALAAEAAAAfAdb/AgALAAEAAAAfAdX/AgALAAEAAAAXAdX/AgAKAAEAAAAXAdb/AgAKAAEAAAAYAdj/AgALAAEAAAAXAdn/AgAKAAEAAAAYAdn/AgALAAEAAAAXAdf/AgAKAAEAAAAXAdj/AgAKAAEAAAAeAdn/AgAJAAEAAAAfAdn/AgALAAEAAAAeAdr/AgAJAAEAAAAfAdr/AgALAAEAAAAfAdv/AgALAAEAAAAfAdz/AgALAAEAAAAeAdv/AgAJAAEAAAAeAdz/AgAJAAEAAAAeAd3/AgAJAAMAAAAYAdr/AgALAAEAAAAYAdv/AgALAAEAAAAYAdz/AgALAAEAAAAXAdv/AgAKAAEAAAAXAdr/AgAKAAEAAAAXAdz/AgAKAAEAAAAYAd3/AgAIAAMAAAAXAd3/AgAKAAEAAAAfAd3/AgALAAEAAAAYAd7/AgAKAAEAAAAXAd7/AgAKAAEAAAAeAd7/AgAKAAEAAAAfAd7/AgAIAAMAAAAWAdf/AgAKAAEAAAAVAdf/AgAKAAEAAAAUAdf/AgAKAAEAAAATAdf/AgAKAAEAAAASAdf/AgAKAAEAAAARAdf/AgAKAAEAAAAQAdf/AgAKAAEAAAAPAdf/AgAKAAEAAAAOAdf/AgAKAAEAAAANAdf/AgAKAAEAAAAMAdf/AgAKAAEAAAALAdf/AgAKAAEAAAALAdb/AgAKAAEAAAAMAdb/AgAKAAEAAAANAdb/AgAKAAEAAAAOAdb/AgAKAAEAAAAPAdb/AgAKAAEAAAAQAdb/AgAKAAEAAAARAdb/AgAKAAEAAAASAdb/AgAKAAEAAAATAdb/AgAKAAEAAAAUAdb/AgAKAAEAAAAVAdb/AgAKAAEAAAAWAdb/AgAKAAEAAAAWAdX/AgAKAAEAAAAVAdX/AgAKAAEAAAAUAdX/AgAKAAEAAAATAdX/AgAKAAEAAAASAdX/AgAKAAEAAAARAdX/AgAKAAEAAAAQAdX/AgAKAAEAAAAPAdX/AgAKAAEAAAAOAdX/AgAKAAEAAAANAdX/AgAKAAEAAAAMAdX/AgAKAAEAAAALAdX/AgAKAAEAAAALAdT/AgAKAAEAAAAMAdT/AgAKAAEAAAANAdT/AgAKAAEAAAAOAdT/AgAKAAEAAAAPAdT/AgAKAAEAAAAQAdT/AgAKAAEAAAARAdT/AgAKAAEAAAASAdT/AgAKAAEAAAATAdT/AgAKAAEAAAAUAdT/AgAKAAEAAAAVAdT/AgAKAAEAAAALAcj/AgAKAAEAAAAMAcj/AgAKAAEAAAANAcj/AgAKAAEAAAAOAcj/AgAKAAEAAAAPAcj/AgAKAAEAAAAQAcj/AgAKAAEAAAARAcj/AgAKAAEAAAASAcj/AgAKAAEAAAATAcj/AgAKAAEAAAAUAcj/AgAKAAEAAAAVAcj/AgAKAAEAAAAWAcj/AgAKAAEAAAAXAcj/AgAKAAEAAAAYAcj/AgAKAAEAAAAZAcj/AgAKAAEAAAAaAcj/AgAKAAEAAAAbAcj/AgAKAAEAAAAcAcj/AgAKAAEAAAAdAcj/AgAKAAEAAAAeAcj/AgAKAAMAAAAfAcj/AgAKAAIAAAALAcf/AgAKAAAAAAAMAcf/AgAKAAAAAAANAcf/AgAKAAAAAAAOAcf/AgAKAAAAAAAPAcf/AgAKAAAAAAAQAcf/AgAKAAAAAAARAcf/AgAKAAAAAAASAcf/AgAKAAAAAAATAcf/AgAKAAAAAAAUAcf/AgAKAAAAAAAVAcf/AgAKAAAAAAAWAcf/AgAKAAAAAAAXAcf/AgAKAAAAAAAYAcf/AgAKAAAAAAAZAcf/AgAKAAAAAAAaAcf/AgAKAAAAAAAbAcf/AgAKAAAAAAAcAcf/AgAKAAAAAAAdAcf/AgAKAAAAAAAeAcf/AgAKAAAAAAAfAcf/AgAKAAAAAAAgAcf/AgAKAAAAAAAhAcf/AgAKAAAAAAAhAcj/AgAKAAIAAAAiAcj/AgALAAIAAAAiAcf/AgALAAAAAAAgAcj/AgAKAAIAAAAZAd3/AgAMAAAAAAAZAd7/AgAIAAMAAAAZAd//AgAKAAEAAAAYAd//AgAKAAEAAAAaAd7/AgAMAAAAAAAaAd//AgALAAEAAAAdAd3/AgAMAAEAAAAdAd7/AgAJAAMAAAAcAd7/AgAMAAEAAAAcAd//AgAJAAIAAAAdAd//AgAKAAIAAAAeAd//AgAKAAIAAAAZAeD/AgAKAAEAAAAZAeH/AgAKAAEAAAAZAeL/AgAKAAEAAAAaAeD/AgALAAEAAAAaAeH/AgALAAEAAAAaAeL/AgAIAAMAAAAbAeL/AgAKAAAAAAAcAeL/AgAKAAAAAAAdAeL/AgAKAAAAAAAeAeL/AgAKAAAAAAAfAd//AgAKAAIAAAAfAeL/AgAKAAAAAAAgAd//AgAKAAIAAAAgAeL/AgAKAAAAAAAhAd//AgAKAAIAAAAhAeL/AgAKAAAAAAAiAd//AgAKAAIAAAAiAeL/AgAKAAAAAAAjAd//AgAKAAIAAAAjAeL/AgAKAAAAAAAkAd//AgAKAAIAAAAkAeL/AgAKAAAAAAAlAd//AgAKAAIAAAAlAeL/AgAKAAAAAAAgAd7/AgAKAAAAAAAhAd7/AgAKAAAAAAAiAd7/AgAKAAAAAAAjAd7/AgAKAAAAAAAkAd7/AgAKAAAAAAAlAd7/AgAKAAAAAAAlAeP/AgAKAAIAAAAkAeP/AgAKAAIAAAAjAeP/AgAKAAIAAAAiAeP/AgAKAAIAAAAhAeP/AgAKAAIAAAAgAeP/AgAKAAIAAAAfAeP/AgAKAAIAAAAeAeP/AgAKAAIAAAAdAeP/AgAKAAIAAAAcAeP/AgAKAAIAAAAbAeP/AgAKAAIAAAAaAeP/AgAKAAIAAAAZAeP/AgAKAAIAAAAYAeP/AgAKAAIAAAAYAeL/AgAKAAEAAAAYAeH/AgAKAAEAAAAYAeD/AgAKAAEAAAAJAdj/AgAJAAEAAAAJAdn/AgAJAAEAAAAJAdr/AgAJAAEAAAAJAdv/AgAJAAEAAAAJAdz/AgAJAAEAAAAJAd3/AgAJAAEAAAAJAd7/AgAJAAEAAAAJAd//AgAJAAEAAAAJAeD/AgAJAAEAAAAJAeH/AgAJAAEAAAAJAeL/AgAJAAEAAAAJAeP/AgAJAAIAAAAKAeP/AgAKAAIAAAALAeP/AgAKAAIAAAAMAeP/AgAKAAIAAAANAeP/AgAKAAIAAAAOAeP/AgAKAAIAAAAPAeP/AgAKAAIAAAAQAeP/AgAKAAIAAAARAeP/AgAKAAIAAAASAeP/AgAKAAIAAAATAeP/AgAKAAIAAAAUAeP/AgAKAAIAAAAVAeP/AgAKAAIAAAAWAeP/AgAKAAIAAAAXAeP/AgAKAAIAAAAXAeL/AgAKAAEAAAAXAeH/AgAKAAEAAAAXAeD/AgAKAAEAAAAXAd//AgAKAAEAAAAWAeL/AgAKAAEAAAAWAeH/AgAKAAEAAAAWAeD/AgAKAAEAAAAWAd//AgAKAAEAAAAWAd7/AgAKAAEAAAAWAd3/AgAKAAEAAAAWAdz/AgAKAAEAAAAWAdv/AgAKAAEAAAAWAdr/AgAKAAEAAAAWAdn/AgAKAAEAAAAWAdj/AgAKAAEAAAAVAeL/AgAKAAEAAAAVAeH/AgAKAAEAAAAVAeD/AgAKAAEAAAAVAd//AgAKAAEAAAAVAd7/AgAKAAEAAAAVAd3/AgAKAAEAAAAVAdz/AgAKAAEAAAAVAdv/AgAKAAEAAAAVAdr/AgAKAAEAAAAVAdn/AgAKAAEAAAAVAdj/AgAKAAEAAAAUAeL/AgAKAAEAAAAUAeH/AgAKAAEAAAAUAeD/AgAKAAEAAAAUAd//AgAKAAEAAAAUAd7/AgAKAAEAAAAUAd3/AgAKAAEAAAAUAdz/AgAKAAEAAAAUAdv/AgAKAAEAAAAUAdr/AgAKAAEAAAAUAdn/AgAKAAEAAAAUAdj/AgAKAAEAAAATAeL/AgAKAAEAAAATAeH/AgAKAAEAAAATAeD/AgAKAAEAAAATAd//AgAKAAEAAAATAd7/AgAKAAEAAAATAd3/AgAKAAEAAAATAdz/AgAKAAEAAAATAdv/AgAKAAEAAAATAdr/AgAKAAEAAAATAdn/AgAKAAEAAAATAdj/AgAKAAEAAAASAeL/AgAKAAEAAAASAeH/AgAKAAEAAAASAeD/AgAKAAEAAAASAd//AgAKAAEAAAASAd7/AgAKAAEAAAASAd3/AgAKAAEAAAASAdz/AgAKAAEAAAASAdv/AgAKAAEAAAASAdr/AgAKAAEAAAASAdn/AgAKAAEAAAASAdj/AgAKAAEAAAARAeL/AgAKAAEAAAARAeH/AgAKAAEAAAARAeD/AgAKAAEAAAARAd//AgAKAAEAAAARAd7/AgAKAAEAAAARAd3/AgAKAAEAAAARAdz/AgAKAAEAAAARAdv/AgAKAAEAAAARAdr/AgAKAAEAAAARAdn/AgAKAAEAAAARAdj/AgAKAAEAAAAQAeL/AgAKAAEAAAAQAeH/AgAKAAEAAAAQAeD/AgAKAAEAAAAQAd//AgAKAAEAAAAQAd7/AgAKAAEAAAAQAd3/AgAKAAEAAAAQAdz/AgAKAAEAAAAQAdv/AgAKAAEAAAAQAdr/AgAKAAEAAAAQAdn/AgAKAAEAAAAQAdj/AgAKAAEAAAAPAeL/AgAKAAEAAAAPAeH/AgAKAAEAAAAPAeD/AgAKAAEAAAAPAd//AgAKAAEAAAAPAd7/AgAKAAEAAAAPAd3/AgAKAAEAAAAPAdz/AgAKAAEAAAAPAdv/AgAKAAEAAAAPAdr/AgAKAAEAAAAPAdn/AgAKAAEAAAAPAdj/AgAKAAEAAAAOAeL/AgAKAAEAAAAOAeH/AgAKAAEAAAAOAeD/AgAKAAEAAAAOAd//AgAKAAEAAAAOAd7/AgAKAAEAAAAOAd3/AgAKAAEAAAAOAdz/AgAKAAEAAAAOAdv/AgAKAAEAAAAOAdr/AgAKAAEAAAAOAdn/AgAKAAEAAAAOAdj/AgAKAAEAAAANAeL/AgAKAAEAAAANAeH/AgAKAAEAAAANAeD/AgAKAAEAAAANAd//AgAKAAEAAAANAd7/AgAKAAEAAAANAd3/AgAKAAEAAAANAdz/AgAKAAEAAAANAdv/AgAKAAEAAAANAdr/AgAKAAEAAAANAdn/AgAKAAEAAAANAdj/AgAKAAEAAAAMAeL/AgAKAAEAAAAMAeH/AgAKAAEAAAAMAeD/AgAKAAEAAAAMAd//AgAKAAEAAAAMAd7/AgAKAAEAAAAMAd3/AgAKAAEAAAAMAdz/AgAKAAEAAAAMAdv/AgAKAAEAAAAMAdr/AgAKAAEAAAAMAdn/AgAKAAEAAAAMAdj/AgAKAAEAAAALAeL/AgAKAAEAAAALAeH/AgAKAAEAAAALAeD/AgAKAAEAAAALAd//AgAKAAEAAAALAd7/AgAKAAEAAAALAd3/AgAKAAEAAAALAdz/AgAKAAEAAAALAdv/AgAKAAEAAAALAdr/AgAKAAEAAAALAdn/AgAKAAEAAAALAdj/AgAKAAEAAAAKAeL/AgAKAAEAAAAKAeH/AgAKAAEAAAAKAeD/AgAKAAEAAAAKAd//AgAKAAEAAAAKAd7/AgAKAAEAAAAKAd3/AgAKAAEAAAAKAdz/AgAKAAEAAAAKAdv/AgAKAAEAAAAKAdr/AgAKAAEAAAAKAdn/AgAKAAEAAAAKAdj/AgAKAAEAAAAmAd//AgAKAAIAAAAmAeL/AgAKAAAAAAAnAeL/AgAKAAAAAAAmAd7/AgAKAAAAAAAnAd7/AgAKAAAAAAAnAd//AgAKAAIAAAAoAd//AgAKAAIAAAApAd//AgAKAAIAAAAoAeL/AgAKAAAAAAApAeL/AgAKAAAAAAAqAeL/AgAMAAAAAAAoAd7/AgAKAAAAAAApAd7/AgAJAAMAAAAqAd//AgALAAIAAAAqAd7/AgALAAEAAAAmAeP/AgAKAAIAAAAnAeP/AgAKAAIAAAAoAeP/AgAKAAIAAAApAeP/AgALAAMAAAAqAeP/AgALAAEAAAAqAd3/AgALAAEAAAAqAdz/AgAKAAMAAAArAdz/AgAKAAIAAAAsAdz/AgAKAAIAAAAtAdz/AgALAAMAAAAtAd3/AgAJAAEAAAAtAd7/AgAJAAEAAAAtAd//AgAJAAIAAAAuAd//AgALAAIAAAAuAd7/AgAKAAMAAAAsAdv/AgAKAAEAAAArAdv/AgAKAAEAAAAqAdv/AgAJAAMAAAApAdv/AgAJAAAAAAApAdz/AgAJAAEAAAApAd3/AgAJAAEAAAAvAd7/AgALAAIAAAAqAeT/AgALAAEAAAAqAeX/AgAIAAMAAAArAeX/AgAKAAAAAAAsAeX/AgAKAAAAAAAtAeL/AgAMAAEAAAAtAeP/AgAJAAEAAAAtAeT/AgAJAAEAAAAtAeX/AgAJAAMAAAApAeT/AgAJAAEAAAApAeX/AgAJAAEAAAApAeb/AgAJAAIAAAAqAeb/AgAKAAIAAAArAeb/AgAKAAIAAAAsAeb/AgAKAAIAAAAtAeb/AgAKAAIAAAAuAeb/AgALAAIAAAAuAeX/AgALAAEAAAAuAeT/AgALAAEAAAAuAeP/AgAKAAMAAAAuAeL/AgAJAAMAAAAvAeL/AgAKAAMAAAAvAeH/AgAJAAMAAAAwAeD/AgAJAAMAAAAuAeH/AgAMAAEAAAAvAeP/AgALAAIAAAAwAeL/AgAKAAIAAAAwAeH/AgAKAAEAAAAvAeD/AgAMAAEAAAAwAd//AgAMAAEAAAAtAdj/AgAKAAEAAAAsAdn/AgAKAAEAAAAsAdr/AgAKAAEAAAAsAdj/AgAKAAEAAAArAdj/AgAJAAMAAAArAdn/AgAKAAEAAAArAdr/AgAKAAEAAAAyAdn/AgALAAMAAAAyAdr/AgAJAAIAAAAyAeD/AgAKAAEAAAAyAeH/AgAKAAIAAAAzAdj/AgAKAAEAAAAzAdn/AgAKAAMAAAAzAdr/AgALAAIAAAAzAeH/AgAKAAIAAAA0Adj/AgAKAAMAAAA0Adn/AgALAAIAAAA0Adz/AgAJAAIAAAA0AeH/AgAKAAIAAAA1Adj/AgAKAAIAAAA1Adz/AgALAAMAAAA1Ad3/AgAJAAIAAAA1AeD/AgAKAAAAAAA1AeH/AgAKAAIAAAA2Adj/AgAKAAIAAAA2Adz/AgAKAAEAAAA2Ad3/AgALAAMAAAA2Ad7/AgAJAAEAAAA2Ad//AgAJAAEAAAA2AeD/AgAJAAMAAAA2AeH/AgAKAAIAAAA3Adj/AgAKAAIAAAA3Adz/AgAKAAEAAAA3Ad3/AgAKAAEAAAA4Adj/AgAKAAIAAAA4Adz/AgAKAAEAAAAyAdf/AgAKAAAAAAAyAdj/AgAKAAEAAAAyAd7/AgAMAAAAAAAyAd//AgAIAAMAAAAzAd//AgAMAAAAAAAzAeD/AgAIAAMAAAA0Adf/AgAKAAAAAAA0Adv/AgAMAAEAAAA0AeD/AgAKAAAAAAA1Adf/AgAKAAAAAAA1Adv/AgAKAAAAAAA2Adf/AgAKAAAAAAA2Adv/AgAKAAAAAAA3Adf/AgAKAAAAAAA3Adv/AgAKAAAAAAA3Ad7/AgAKAAMAAAA3Ad//AgALAAEAAAA3AeD/AgALAAEAAAA3AeH/AgALAAIAAAA4Adf/AgAKAAAAAAA4Adv/AgAKAAAAAAAvAdj/AgAKAAIAAAAwAdj/AgAKAAIAAAAvAdf/AgAKAAAAAAAvAdv/AgAMAAAAAAAvAdz/AgAIAAMAAAAwAdf/AgAKAAAAAAAwAdz/AgAMAAAAAAAxAdf/AgAKAAAAAAAxAdj/AgALAAMAAAAxAdn/AgAJAAIAAAAuAdj/AgAKAAMAAAAuAdn/AgALAAEAAAAuAdr/AgALAAEAAAAxAeL/AgALAAIAAAAxAeH/AgAKAAMAAAAxAeD/AgAKAAEAAAAxAd//AgAJAAMAAAAxAd7/AgAMAAEAAAAvAd3/AgAKAAMAAAAwAd3/AgALAAIAAAAuAd3/AgAKAAEAAAAuAdz/AgAKAAEAAAAuAdv/AgAIAAMAAAAtAdv/AgAKAAEAAAAtAdr/AgAKAAEAAAAtAdn/AgAKAAEAAAAuAdf/AgAKAAAAAAAtAdf/AgAKAAAAAAAsAdf/AgAKAAAAAAAzAdf/AgAKAAAAAAArAdf/AgAJAAAAAAAqAdn/AgAJAAEAAAAqAdr/AgAJAAEAAAAqAdj/AgAJAAAAAAA4Ad3/AgAKAAEAAAA4Ad7/AgAKAAIAAAA8Adf/AgAKAAAAAAA8Adj/AgAKAAIAAAA8Ad3/AgAKAAEAAAA8Ad7/AgAKAAIAAAA9Adf/AgAKAAAAAAA9Adj/AgAKAAIAAAA9Ad3/AgAIAAMAAAA9Ad7/AgAKAAIAAAA+Adf/AgAKAAAAAAA+Adj/AgAKAAIAAAA+Ad3/AgAKAAAAAAA+Ad7/AgAKAAIAAAA/Adf/AgAKAAAAAAA/Adj/AgAKAAIAAAA/Ad3/AgAKAAAAAAA/Ad7/AgAKAAIAAABAAdf/AgAKAAAAAABAAdj/AgAKAAIAAABAAd3/AgAJAAMAAABAAd7/AgAKAAIAAABBAdf/AgAKAAAAAABBAdj/AgAKAAIAAABBAdv/AgAKAAAAAABBAdz/AgAKAAEAAABBAd3/AgAKAAEAAABBAd7/AgAKAAIAAABCAdf/AgAKAAAAAABCAdj/AgAKAAIAAABCAdv/AgAKAAAAAABCAdz/AgAKAAEAAABCAd3/AgAKAAEAAABCAd7/AgAKAAIAAABDAdf/AgAKAAAAAABDAdj/AgAKAAIAAABDAdv/AgAKAAAAAABDAdz/AgAKAAEAAABDAd3/AgAKAAEAAABDAd7/AgAKAAIAAAA8Adv/AgAKAAAAAAA8Adz/AgAKAAEAAAA9Adv/AgAMAAAAAAA9Adz/AgALAAEAAABHAdf/AgAKAAAAAABHAdj/AgAKAAIAAABIAdf/AgAKAAAAAABIAdj/AgAKAAIAAABJAdf/AgAKAAAAAABJAdj/AgAKAAIAAABJAdv/AgAMAAAAAABJAdz/AgALAAEAAABJAd3/AgALAAEAAABJAd7/AgALAAEAAABJAd//AgAIAAMAAABJAeD/AgAKAAEAAABKAdf/AgAKAAAAAABKAdj/AgAKAAIAAABHAdv/AgAKAAAAAABHAdz/AgAKAAEAAABHAd3/AgAKAAEAAABHAd7/AgAKAAEAAABIAdv/AgAKAAAAAABIAdz/AgAKAAEAAABIAd3/AgAKAAEAAABIAd7/AgAKAAEAAABIAd//AgAKAAEAAABIAeD/AgAKAAEAAABLAdf/AgAKAAAAAABLAdj/AgALAAMAAABLAdn/AgAJAAIAAABMAdf/AgAKAAAAAABMAdj/AgAKAAEAAABMAdn/AgALAAMAAABMAdr/AgAJAAEAAABMAdv/AgAJAAEAAABMAdz/AgAJAAIAAABMAd//AgAKAAAAAABNAdf/AgAKAAAAAABNAdj/AgAKAAEAAABNAdn/AgAKAAEAAABNAdr/AgAKAAEAAABNAdv/AgAKAAEAAABNAdz/AgAKAAIAAABNAd//AgAKAAAAAAA5Adv/AgAKAAAAAAA6Adv/AgAKAAAAAAA7Adv/AgAKAAAAAAA7Adz/AgAKAAEAAAA7Ad3/AgAKAAEAAAA7Ad7/AgAKAAIAAAA6Ad7/AgAKAAIAAAA5Ad7/AgAKAAIAAAA5Ad3/AgAKAAEAAAA5Adz/AgAKAAEAAAA6Adz/AgAKAAEAAAA6Ad3/AgAKAAEAAABEAd7/AgAKAAIAAABFAd7/AgALAAMAAABGAd7/AgAKAAEAAABGAd3/AgAKAAEAAABFAd3/AgAKAAEAAABEAd3/AgAKAAEAAABFAdz/AgAKAAEAAABGAdz/AgAKAAEAAABEAdv/AgAKAAAAAABFAdv/AgAKAAAAAABGAdv/AgAKAAAAAABEAdz/AgAKAAEAAAA7Adj/AgAKAAIAAAA6Adj/AgAKAAIAAAA5Adj/AgAKAAIAAAA5Adf/AgAKAAAAAAA6Adf/AgAKAAAAAAA7Adf/AgAKAAAAAABEAdf/AgAKAAAAAABFAdf/AgAKAAAAAABGAdf/AgAKAAAAAABGAdj/AgAKAAIAAABFAdj/AgAKAAIAAABEAdj/AgAKAAIAAABAAdz/AgAJAAEAAABAAdv/AgAMAAEAAABKAd//AgAKAAAAAABLAd//AgAKAAAAAABOAdz/AgAKAAIAAABOAd//AgAKAAAAAABPAd//AgAKAAAAAABPAdz/AgAKAAIAAABKAeD/AgAKAAEAAABLAeD/AgAKAAEAAABOAdv/AgAKAAEAAABPAdv/AgAKAAEAAABQAd//AgAKAAAAAABQAdz/AgAKAAIAAABQAdv/AgAIAAMAAABPAdr/AgAKAAEAAABOAdr/AgAKAAEAAABOAdn/AgAKAAEAAABOAdj/AgAKAAEAAABOAdf/AgAKAAAAAABPAdf/AgAKAAAAAABQAdf/AgALAAAAAABQAdj/AgALAAEAAABQAdn/AgALAAEAAABQAdr/AgALAAEAAABPAdn/AgAKAAEAAABPAdj/AgAKAAEAAABLAeH/AgAKAAEAAABKAeH/AgAKAAEAAABJAeH/AgAKAAEAAABIAeH/AgAKAAEAAABKAeL/AgAKAAIAAABLAeL/AgAKAAIAAABJAeL/AgAKAAIAAABIAeL/AgAKAAIAAABHAd//AgAKAAEAAABGAd//AgAKAAEAAABFAd//AgAJAAEAAABGAeD/AgALAAMAAABHAeD/AgAKAAEAAABGAeH/AgAJAAEAAABHAeH/AgAKAAEAAABHAeL/AgAKAAIAAABFAeD/AgAJAAIAAABGAeL/AgAJAAIAAABUAd7/AgAJAAIAAABSAdz/AgAKAAIAAABRAdz/AgAKAAIAAABTAdz/AgALAAMAAABUAd3/AgALAAMAAABUAdz/AgAKAAEAAABUAdv/AgAKAAAAAABTAdv/AgAKAAAAAABSAdv/AgAKAAAAAABRAdv/AgAKAAAAAABRAd//AgALAAAAAABTAd3/AgAJAAIAAABVAd//AgAJAAEAAABVAd7/AgALAAMAAABVAd3/AgAKAAEAAABVAdz/AgAKAAEAAABVAdv/AgAKAAAAAABMAeD/AgAKAAEAAABNAeD/AgAKAAEAAABOAeD/AgAKAAMAAABPAeD/AgAKAAIAAABQAeD/AgAKAAIAAABRAeD/AgAMAAIAAEBWAeD/AgAKAAIAAABXAeD/AgAKAAIAAABYAeD/AgAKAAIAAABZAeD/AgAKAAIAAABaAeD/AgAKAAIAAABbAeD/AgAKAAIAAABcAeD/AgAKAAIAAABdAeD/AgAKAAIAAABeAeD/AgAKAAIAAABfAeD/AgAKAAIAAABgAeD/AgAKAAIAAABhAeD/AgAKAAIAAABNAeH/AgAKAAEAAABNAeL/AgALAAMAAABNAeP/AgAJAAEAAABNAeT/AgAJAAEAAABNAeX/AgAJAAEAAABNAeb/AgAJAAIAAABOAeH/AgALAAEAAABOAeL/AgALAAEAAABOAeP/AgALAAEAAABOAeT/AgALAAEAAABOAeX/AgAIAAMAAABOAeb/AgAKAAIAAABWAd//AgAKAAEAAABXAd//AgAKAAEAAABYAd//AgAKAAEAAABZAd//AgAKAAEAAABaAd//AgAKAAEAAABbAd//AgAKAAEAAABcAd//AgAKAAEAAABdAd//AgAKAAEAAABeAd//AgAKAAEAAABfAd//AgAKAAEAAABgAd//AgAKAAEAAABhAd//AgAKAAEAAABPAeb/AgAKAAIAAABQAeb/AgAKAAIAAABRAeb/AgAKAAIAAABSAeb/AgAKAAIAAABTAeb/AgAKAAIAAABUAeb/AgAKAAIAAABVAeb/AgAKAAIAAABWAeb/AgAKAAIAAABXAeb/AgAKAAIAAABYAeb/AgAKAAIAAABZAeb/AgAKAAIAAABaAeb/AgAKAAIAAABbAeb/AgAKAAIAAABcAeb/AgAKAAIAAABdAeb/AgAKAAIAAABeAeb/AgAKAAIAAABfAeb/AgAKAAIAAABgAeb/AgAKAAIAAABhAeb/AgAKAAIAAABhAeX/AgAKAAAAAABgAeX/AgAKAAAAAABRAeX/AgAKAAAAAABSAeX/AgAKAAAAAABTAeX/AgAKAAAAAABUAeX/AgAKAAAAAABVAeX/AgAKAAAAAABWAeX/AgAJAAMAAABXAeX/AgAKAAEAAABYAeX/AgAIAAMAAABZAeX/AgAKAAAAAABaAeX/AgAKAAAAAABbAeX/AgAKAAAAAABcAeX/AgAKAAAAAABdAeX/AgAKAAAAAABeAeX/AgAKAAAAAABfAeX/AgAKAAAAAABQAeX/AgAKAAAAAABPAeX/AgAKAAAAAABWAd7/AgAKAAEAAABWAd3/AgAKAAEAAABWAdz/AgAKAAEAAABXAd3/AgAKAAEAAABXAd7/AgAKAAEAAABYAd7/AgAKAAEAAABYAd3/AgAKAAEAAABYAdz/AgAKAAEAAABXAdz/AgAKAAEAAABXAdv/AgAKAAAAAABWAdv/AgAKAAAAAABZAd3/AgAKAAEAAABZAd7/AgAKAAEAAABaAd7/AgAKAAEAAABbAd7/AgAKAAEAAABVAeD/AgAJAAIAAABWAeT/AgAJAAAAAABXAeT/AgAKAAAAAABdAeP/AgAAAAMAAABeAeP/AgABAAMAAABfAeP/AgACAAMAAABkAeL/AgAJAAAAAABiAeD/AgAKAAIAAABjAeD/AgAKAAIAAABkAeD/AgAKAAIAAABlAeD/AgAKAAIAAABmAeD/AgAKAAIAAABkAeP/AgAJAAEAAABkAeT/AgAJAAEAAABkAeX/AgAJAAMAAABjAeX/AgAKAAAAAABiAeX/AgAKAAAAAABiAeb/AgAKAAIAAABjAeb/AgAKAAIAAABkAeb/AgAKAAIAAABmAd//AgAKAAEAAABlAd//AgAKAAEAAABkAd//AgAKAAEAAABjAd//AgAKAAEAAABiAd//AgAKAAEAAABlAeL/AgALAAAAAABlAeP/AgALAAEAAABlAeT/AgALAAEAAABlAeX/AgAIAAMAAABlAeb/AgAKAAIAAABYAeT/AgALAAAAAABcAd7/AgAKAAEAAABdAd7/AgAKAAEAAABeAd7/AgAKAAEAAABbAd3/AgAKAAEAAABaAd3/AgAKAAEAAABcAd3/AgAKAAEAAABdAd3/AgAKAAEAAABfAd7/AgAKAAEAAABeAd3/AgAKAAEAAABmAeX/AgAKAAAAAABmAeb/AgAKAAIAAABnAd//AgAKAAEAAABnAeD/AgAKAAIAAABnAeX/AgAKAAAAAABnAeb/AgAKAAIAAABoAd//AgAKAAEAAABoAeD/AgAKAAIAAABoAeX/AgAKAAAAAABoAeb/AgAKAAIAAABpAd//AgAKAAEAAABpAeD/AgALAAMAAABpAeX/AgAKAAAAAABpAeb/AgAKAAIAAABqAeH/AgAKAAEAAABqAeL/AgAKAAIAAABqAeX/AgAKAAAAAABqAeb/AgAKAAIAAABrAeL/AgAKAAIAAABrAeX/AgAKAAAAAABrAeb/AgAKAAIAAABsAeL/AgAKAAIAAABsAeX/AgAKAAAAAABsAeb/AgAKAAIAAABtAeX/AgAJAAMAAABtAeb/AgAKAAIAAABpAeH/AgAJAAEAAABpAeL/AgAJAAIAAABqAeD/AgAKAAEAAABqAd//AgAKAAEAAABrAeH/AgAKAAEAAABsAeH/AgAKAAEAAABtAeL/AgALAAIAAABuAeb/AgAKAAIAAABvAeb/AgAKAAIAAABvAeX/AgAKAAEAAABuAeX/AgAKAAEAAABvAeT/AgAKAAEAAABvAeP/AgAJAAMAAABvAeL/AgAMAAEAAABuAeT/AgAJAAMAAABtAeH/AgAKAAMAAABwAeb/AgAKAAIAAABwAeX/AgAKAAEAAABwAeT/AgAKAAEAAABwAeP/AgAKAAEAAABwAeL/AgAJAAMAAABwAeH/AgAMAAEAAABtAeD/AgAKAAEAAABuAeD/AgAKAAMAAABuAeH/AgALAAIAAABxAeH/AgAKAAAAAABxAeL/AgAKAAEAAABxAeP/AgAKAAEAAABxAeT/AgAKAAEAAABxAeX/AgAKAAEAAABxAeb/AgAKAAIAAABvAeD/AgALAAIAAABvAd//AgAKAAMAAAByAeH/AgAKAAAAAABzAeH/AgAKAAAAAABwAd//AgAKAAIAAABxAd//AgAKAAIAAAByAd//AgAKAAIAAABuAd//AgAKAAEAAABuAd7/AgAKAAEAAABvAd7/AgAKAAEAAABwAd7/AgAKAAEAAABxAd7/AgAKAAEAAAByAd7/AgAKAAEAAABzAd7/AgAKAAEAAABtAd7/AgAKAAEAAABtAd//AgAKAAEAAABsAd//AgAKAAEAAABsAeD/AgAKAAEAAABrAeD/AgAKAAEAAABrAd//AgAKAAEAAAByAeL/AgAKAAEAAABzAeL/AgAKAAEAAAB5AeH/AgAKAAAAAAB5AeL/AgAKAAEAAAB0AeL/AgAKAAEAAAB0AeH/AgAKAAAAAAB0AeP/AgAKAAEAAAB1AeP/AgAKAAEAAAB2AeP/AgAKAAEAAAB3AeP/AgAKAAEAAAB4AeP/AgAKAAEAAAB5AeP/AgAKAAEAAABzAeP/AgAKAAEAAAB0AeT/AgAKAAEAAAB1AeT/AgAKAAEAAAB2AeT/AgAKAAEAAAB3AeT/AgAKAAEAAABzAeT/AgAKAAEAAAByAeT/AgAKAAEAAAByAeP/AgAKAAEAAAB4AeT/AgAKAAEAAAB5AeT/AgAKAAEAAAB6AeT/AgAKAAEAAAB6AeP/AgAKAAEAAAB6AeL/AgAKAAEAAAB6AeH/AgAKAAAAAAB7AeH/AgAKAAAAAAB7AeL/AgAKAAEAAAB8AeH/AgAKAAAAAAB8AeL/AgAKAAEAAABzAd3/AgAKAAEAAABzAdz/AgAKAAEAAAB0Adz/AgAKAAMAAAB1Adz/AgAKAAIAAAB2Adz/AgAKAAIAAAB3Adz/AgAKAAIAAAB4Adz/AgAKAAIAAAB5Adz/AgAKAAIAAAB6Adz/AgALAAMAAAB7Adz/AgAKAAEAAAB7Ad3/AgAKAAEAAAB7Ad7/AgAKAAMAAAB8Ad7/AgAKAAIAAAB9Ad7/AgAKAAIAAAB9AeH/AgAKAAAAAAB9AeL/AgAKAAEAAAByAeb/AgAKAAIAAABzAeb/AgAKAAIAAAB0Aeb/AgAKAAIAAAB1Aeb/AgAKAAIAAAB2Aeb/AgAKAAIAAAB3Aeb/AgAKAAIAAAB4Aeb/AgAKAAIAAAB5Aeb/AgAKAAIAAAB6Aeb/AgAKAAIAAAB7Aeb/AgAKAAIAAAB8Aeb/AgAKAAIAAAB9Aeb/AgAKAAIAAAB9AeP/AgAKAAEAAAB8AeP/AgAKAAEAAAB7AeP/AgAKAAEAAAB9AeT/AgAKAAEAAAB8AeT/AgAKAAEAAAB7AeT/AgAKAAEAAAB9AeX/AgAKAAEAAAB8AeX/AgAKAAEAAAB7AeX/AgAKAAEAAAB6AeX/AgAKAAEAAAB5AeX/AgAKAAEAAAB4AeX/AgAKAAEAAAB3AeX/AgAKAAEAAAB2AeX/AgAKAAEAAAB1AeX/AgAKAAEAAAB0AeX/AgAKAAEAAABzAeX/AgAKAAEAAAByAeX/AgAKAAEAAAB9Ad3/AgAKAAEAAAB8Ad3/AgAKAAEAAAB8Adz/AgAKAAEAAAB9Adz/AgAKAAEAAAByAdz/AgAKAAEAAABxAdz/AgAKAAEAAABwAdz/AgAKAAEAAABvAdz/AgAKAAEAAABuAdz/AgAKAAEAAABtAdz/AgAKAAEAAABsAdz/AgAKAAEAAABrAdz/AgAKAAEAAABqAdz/AgAKAAEAAABpAdz/AgAKAAEAAABoAdz/AgAKAAEAAABnAdz/AgAKAAEAAABmAdz/AgAKAAEAAABlAdz/AgAKAAEAAABkAdz/AgAKAAEAAABjAdz/AgAKAAEAAABiAdz/AgAKAAEAAABhAdz/AgAKAAEAAABgAdz/AgAKAAEAAABfAdz/AgAKAAEAAABeAdz/AgAKAAEAAABfAd3/AgAKAAEAAABgAd3/AgAKAAEAAABhAd3/AgAKAAEAAABiAd3/AgAKAAEAAABjAd3/AgAKAAEAAABkAd3/AgAKAAEAAABlAd3/AgAKAAEAAABmAd3/AgAKAAEAAABnAd3/AgAKAAEAAABwAd3/AgAKAAEAAABvAd3/AgAKAAEAAABuAd3/AgAKAAEAAABtAd3/AgAKAAEAAABsAd3/AgAKAAEAAABrAd3/AgAKAAEAAABqAd3/AgAKAAEAAABpAd3/AgAKAAEAAABoAd3/AgAKAAEAAABgAd7/AgAKAAEAAABhAd7/AgAKAAEAAABiAd7/AgAKAAEAAABjAd7/AgAKAAEAAABkAd7/AgAKAAEAAABlAd7/AgAKAAEAAABmAd7/AgAKAAEAAABnAd7/AgAKAAEAAABoAd7/AgAKAAEAAABsAd7/AgAKAAEAAABrAd7/AgAKAAEAAABqAd7/AgAKAAEAAABpAd7/AgAKAAEAAABxAd3/AgAKAAEAAAByAd3/AgAKAAEAAABdAdz/AgAKAAEAAABcAdz/AgAKAAEAAABbAdz/AgAKAAEAAABaAdz/AgAKAAEAAABZAdz/AgAKAAEAAABYAdv/AgAKAAAAAABZAdv/AgAKAAAAAABaAdv/AgAKAAAAAABbAdv/AgAKAAAAAABcAdv/AgAKAAAAAABdAdv/AgAKAAAAAABeAdv/AgAKAAAAAABfAdv/AgAKAAAAAABgAdv/AgAKAAAAAABhAdv/AgAKAAAAAABiAdv/AgAKAAAAAABjAdv/AgAKAAAAAABkAdv/AgAKAAAAAABlAdv/AgAKAAAAAABmAdv/AgAKAAAAAABnAdv/AgAKAAAAAABoAdv/AgAKAAAAAABpAdv/AgAKAAAAAABqAdv/AgAKAAAAAAB2Adv/AgAKAAAAAAB1Adv/AgAKAAAAAAB0Adv/AgAKAAAAAABzAdv/AgAKAAAAAAByAdv/AgAKAAAAAABxAdv/AgAKAAAAAABwAdv/AgAKAAAAAABvAdv/AgAKAAAAAABuAdv/AgAKAAAAAABtAdv/AgAKAAAAAABsAdv/AgAKAAAAAABrAdv/AgAKAAAAAAB3Adv/AgAKAAAAAAB4Adv/AgAKAAAAAAB5Adv/AgAKAAAAAAB6Adv/AgAKAAAAAAB7Adv/AgAJAAMAAAB8Adv/AgAKAAEAAAB9Adv/AgAKAAEAAABuAeP/AgAMAAEAAABtAeT/AgAMAAEAAAB1AeL/AgAKAAEAAAB2AeL/AgAKAAEAAAB3AeL/AgAKAAEAAAB4AeL/AgAKAAEAAAB4AeH/AgAKAAAAAAB3AeH/AgAKAAAAAAB2AeH/AgAKAAAAAAB1AeH/AgAKAAAAAAB0Ad3/AgALAAEAAAB0Ad7/AgALAAEAAAB0Ad//AgAMAAIAAAB6Ad3/AgAJAAEAAAB6Ad7/AgAJAAEAAAB6Ad//AgAMAAIAAFBzAd//AgAKAAIAAAB7Ad//AgALAAIAAABMAeH/AgAKAAEAAABMAeL/AgAKAAIAAAB+AeX/AgAKAAEAAAB/AeX/AgAKAAEAAACAAeX/AgAKAAEAAACBAeX/AgAKAAEAAACCAeX/AgAKAAEAAACDAeX/AgAKAAEAAACEAeX/AgAKAAEAAACFAeX/AgAKAAEAAACGAeX/AgAKAAEAAACHAeX/AgAKAAEAAACLAeX/AgAKAAEAAACKAeX/AgAKAAEAAACJAeX/AgAKAAEAAACIAeX/AgAKAAEAAACMAeX/AgAKAAEAAACNAeX/AgAKAAEAAACOAeX/AgAKAAEAAACPAeX/AgAKAAEAAACQAeX/AgAKAAEAAACRAeX/AgAKAAEAAAB9Adr/AgAKAAEAAAB8Adr/AgAKAAEAAAB+Adr/AgAKAAEAAAB/Adr/AgAKAAEAAACAAdr/AgAKAAEAAACBAdr/AgAKAAEAAACCAdr/AgAKAAEAAACDAdr/AgAKAAEAAACEAdr/AgAKAAEAAACFAdr/AgAKAAEAAACGAdr/AgAKAAEAAACHAdr/AgAKAAEAAACIAdr/AgAKAAEAAACJAdr/AgAKAAEAAACKAdr/AgAKAAEAAACLAdr/AgAKAAEAAACMAdr/AgAKAAEAAACNAdr/AgAKAAEAAACOAdr/AgAKAAEAAACPAdr/AgAKAAEAAACQAdr/AgAKAAEAAACRAdr/AgAKAAEAAAB+AeH/AgAKAAAAAAB+Ad7/AgAKAAIAAAB/Ad7/AgAKAAIAAAB/AeH/AgAKAAAAAACAAd7/AgAKAAIAAACBAd7/AgALAAIAAACBAd3/AgAKAAMAAACCAd3/AgAKAAIAAACDAd3/AgAKAAIAAACAAeH/AgAKAAAAAACBAeH/AgAMAAAAAACBAeL/AgAIAAMAAACCAeL/AgAKAAAAAACDAeL/AgAKAAAAAAB+AeL/AgAKAAEAAAB/AeL/AgAKAAEAAACAAeL/AgAKAAEAAACAAeP/AgAKAAEAAACBAeP/AgAKAAEAAACCAeP/AgAKAAEAAACDAeP/AgAKAAEAAACDAdz/AgAKAAEAAACCAdz/AgAKAAEAAACBAdz/AgAKAAEAAACAAdz/AgAKAAEAAACAAd3/AgAKAAEAAAB/Ad3/AgAKAAEAAAB+Ad3/AgAKAAEAAACDAd//AgAJAAAAAACDAeD/AgAMAAIAABCEAeD/AgAMAAIAAACEAd//AgALAAAAAACEAeL/AgAKAAAAAACEAeP/AgAKAAEAAACFAeP/AgAKAAEAAACFAeL/AgAKAAAAAACEAd3/AgAKAAIAAACFAd3/AgAKAAIAAACFAdz/AgAKAAEAAACEAdz/AgAKAAEAAACGAd3/AgAKAAIAAACHAd3/AgALAAMAAACHAd7/AgAJAAIAAACGAeL/AgAKAAAAAACHAeL/AgAJAAMAAACHAeH/AgAMAAEAAACIAeH/AgAKAAAAAACIAd7/AgAKAAIAAACGAeP/AgAKAAEAAACHAeP/AgAKAAEAAACIAeP/AgAKAAEAAACIAeL/AgAKAAEAAACIAd3/AgAKAAEAAACIAdz/AgAKAAEAAACHAdz/AgAKAAEAAACGAdz/AgAKAAEAAACJAd7/AgALAAIAAACJAd3/AgALAAEAAACJAdz/AgALAAEAAACJAeH/AgAMAAAAAACJAeP/AgALAAEAAACJAeL/AgALAAEAAACJAdv/AgAKAAMAAACKAdv/AgAKAAIAAACLAdv/AgAKAAIAAACMAdv/AgAKAAIAAACNAdv/AgAKAAIAAACOAdv/AgAKAAIAAACPAdv/AgAKAAIAAACQAdv/AgAKAAIAAACRAdv/AgAKAAIAAACIAdv/AgAKAAEAAACHAdv/AgAKAAEAAACGAdv/AgAKAAEAAACFAdv/AgAKAAEAAACEAdv/AgAKAAEAAACDAdv/AgAKAAEAAACCAdv/AgAKAAEAAACBAdv/AgAKAAEAAACAAdv/AgAKAAEAAAB/Adv/AgAKAAEAAAB+Adv/AgAKAAEAAAB+Adz/AgAKAAEAAAB/Adz/AgAKAAEAAACRAeT/AgAKAAAAAACQAeT/AgAKAAAAAACPAeT/AgAKAAAAAACOAeT/AgAKAAAAAACNAeT/AgAKAAAAAACMAeT/AgAKAAAAAACLAeT/AgAKAAAAAACKAeT/AgAKAAAAAACJAeT/AgAIAAMAAACIAeT/AgAKAAEAAACHAeT/AgAKAAEAAACGAeT/AgAKAAEAAACFAeT/AgAKAAEAAACEAeT/AgAKAAEAAACDAeT/AgAKAAEAAACCAeT/AgAKAAEAAACBAeT/AgAKAAEAAACAAeT/AgAKAAEAAAB/AeT/AgAKAAEAAAB+AeT/AgAKAAEAAAB+AeP/AgAKAAEAAAB/AeP/AgAKAAEAAAB+Aeb/AgAKAAIAAAB/Aeb/AgAKAAIAAACAAeb/AgAKAAIAAACBAeb/AgAKAAIAAACCAeb/AgAKAAIAAACDAeb/AgAKAAIAAACEAeb/AgAKAAIAAACFAeb/AgAKAAIAAACGAeb/AgAKAAIAAACHAeb/AgAKAAIAAACIAeb/AgAKAAIAAACJAeb/AgAKAAIAAACKAeb/AgAKAAIAAACLAeb/AgAKAAIAAACMAeb/AgAKAAIAAACNAeb/AgAKAAIAAACOAeb/AgAKAAIAAACPAeb/AgAKAAIAAACQAeb/AgAKAAIAAACRAeb/AgAKAAIAAAB7Adr/AgAJAAEAAAB7Adn/AgAJAAAAAAB8Adn/AgAKAAAAAAB9Adn/AgAKAAAAAAB+Adn/AgAKAAAAAAB/Adn/AgAKAAAAAACAAdn/AgAKAAAAAACBAdn/AgAKAAAAAACCAdn/AgAKAAAAAACDAdn/AgAKAAAAAACEAdn/AgAKAAAAAACFAdn/AgAKAAAAAACGAdn/AgAKAAAAAACHAdn/AgAKAAAAAACIAdn/AgAKAAAAAACJAdn/AgAKAAAAAACKAdn/AgAKAAAAAACLAdn/AgAKAAAAAACMAdn/AgAKAAAAAACNAdn/AgAKAAAAAACOAdn/AgAKAAAAAACPAdn/AgAKAAAAAACQAdn/AgAKAAAAAACRAdn/AgAKAAAAAACSAeT/AgAKAAAAAACTAeT/AgAKAAAAAACUAeT/AgAKAAAAAACVAeT/AgAKAAAAAACWAeT/AgAKAAAAAACXAeT/AgAKAAAAAACYAeT/AgAKAAAAAACZAeT/AgAKAAAAAACaAeT/AgAKAAAAAACbAeT/AgAEAAAAAACcAeT/AgAKAAAAAACbAeX/AgAKAAEAAACaAeX/AgAKAAEAAACZAeX/AgAKAAEAAACYAeX/AgAKAAEAAACXAeX/AgAKAAEAAACWAeX/AgAKAAEAAACVAeX/AgAKAAEAAACUAeX/AgAKAAEAAACTAeX/AgAKAAEAAACSAeX/AgAKAAEAAACSAeb/AgAKAAIAAACTAeb/AgAKAAIAAACUAeb/AgAKAAIAAACVAeb/AgAKAAIAAACWAeb/AgAKAAIAAACXAeb/AgAKAAIAAACcAeX/AgAKAAEAAACbAeb/AgAKAAIAAACaAeb/AgAKAAIAAACZAeb/AgAKAAIAAACYAeb/AgAKAAIAAACcAeb/AgAKAAIAAACSAdv/AgAKAAIAAACTAdv/AgAKAAIAAACUAdv/AgAKAAIAAACVAdv/AgAKAAIAAACWAdv/AgAKAAIAAACXAdv/AgAKAAIAAACYAdv/AgAKAAIAAACZAdv/AgAKAAIAAACaAdv/AgAKAAIAAACbAdv/AgAKAAIAAACbAdr/AgAKAAEAAACcAdr/AgAKAAEAAACcAdv/AgAKAAIAAACaAdr/AgAKAAEAAACZAdr/AgAKAAEAAACYAdr/AgAKAAEAAACXAdr/AgAKAAEAAACWAdr/AgAKAAEAAACSAdr/AgAKAAEAAACTAdr/AgAKAAEAAACUAdr/AgAKAAEAAACVAdr/AgAKAAEAAACSAdn/AgAKAAAAAACTAdn/AgAKAAAAAACUAdn/AgAKAAAAAACVAdn/AgAKAAAAAACWAdn/AgAKAAAAAACXAdn/AgAKAAAAAACYAdn/AgAKAAAAAACZAdn/AgAKAAAAAACaAdn/AgAKAAAAAACbAdn/AgAKAAAAAACcAdn/AgAKAAAAAACdAeT/AgAKAAAAAACeAeT/AgAJAAMAAACeAeP/AgAJAAEAAACeAeL/AgAJAAEAAACeAeH/AgAJAAAAAACfAeH/AgAKAAAAAACgAeH/AgAKAAAAAAChAeH/AgAKAAAAAACiAeH/AgAKAAAAAACjAeH/AgAKAAAAAACjAeb/AgAKAAEAAACiAeb/AgAKAAEAAAChAeb/AgAKAAEAAACgAeb/AgALAAMAAACfAeb/AgAKAAIAAACeAeb/AgAKAAIAAACdAeb/AgAKAAIAAACdAeX/AgAKAAEAAACeAeX/AgAKAAEAAACfAeX/AgAKAAEAAACgAeX/AgAKAAEAAAChAeX/AgAKAAEAAACiAeX/AgAKAAEAAACjAeX/AgAKAAEAAACjAeP/AgAKAAEAAACjAeL/AgAKAAEAAACiAeL/AgAKAAEAAAChAeL/AgAKAAEAAACgAeL/AgAKAAEAAACfAeL/AgAKAAEAAACfAeP/AgAKAAEAAACfAeT/AgAKAAEAAACgAeT/AgAKAAEAAAChAeT/AgAKAAEAAACiAeT/AgAKAAEAAACjAeT/AgAKAAEAAACiAeP/AgAKAAEAAAChAeP/AgAKAAEAAACgAeP/AgAKAAEAAACdAdv/AgALAAMAAACeAdv/AgAKAAEAAACfAdv/AgAKAAEAAACgAdv/AgAKAAEAAAChAdv/AgAKAAEAAACiAdv/AgAKAAEAAACjAdv/AgAKAAEAAACjAdr/AgAKAAEAAACiAdr/AgAKAAEAAAChAdr/AgAKAAEAAACgAdr/AgAKAAEAAACfAdr/AgAKAAEAAACeAdr/AgAKAAEAAACdAdr/AgAKAAEAAACdAdn/AgAKAAAAAACeAdn/AgAKAAAAAACfAdn/AgAKAAAAAACgAdn/AgAKAAAAAAChAdn/AgAJAAMAAACiAdn/AgAKAAEAAACjAdn/AgAKAAEAAACdAdz/AgAJAAIAAACeAdz/AgALAAMAAACfAdz/AgAKAAEAAACgAdz/AgAKAAEAAAChAdz/AgAKAAEAAACiAdz/AgAKAAEAAACjAdz/AgAKAAEAAACeAd3/AgAJAAIAAACfAd3/AgAKAAIAAACgAd3/AgAKAAIAAAChAd3/AgALAAMAAACiAd3/AgAKAAEAAACjAd3/AgAKAAEAAAChAef/AgALAAMAAACiAef/AgAKAAEAAACgAef/AgAJAAIAAACjAdj/AgAKAAAAAACiAdj/AgAKAAAAAAChAdj/AgAJAAAAAAChAd7/AgAJAAIAAACiAd7/AgAKAAIAAACjAd7/AgAKAAIAAACjAev/AgAKAAIAAACiAev/AgAKAAIAAAChAev/AgAJAAIAAAChAer/AgAJAAEAAAChAen/AgAJAAEAAAChAej/AgAJAAEAAACiAej/AgAKAAEAAACiAen/AgAKAAEAAACiAer/AgAKAAEAAACjAer/AgAKAAEAAACjAen/AgAKAAEAAACjAej/AgAKAAEAAACjAef/AgAKAAEAAACkAdj/AgAKAAAAAACkAdn/AgAKAAEAAACkAdr/AgAKAAEAAACkAdv/AgAKAAMAAACkAdz/AgALAAEAAACkAd3/AgALAAEAAACkAd7/AgALAAIAAACkAeH/AgALAAAAAACkAeL/AgALAAEAAACkAeP/AgALAAEAAACkAeT/AgALAAEAAACkAeX/AgALAAEAAACkAeb/AgALAAEAAACkAef/AgAIAAMAAACkAej/AgAKAAEAAACkAen/AgAKAAEAAACkAer/AgAKAAEAAACkAev/AgAKAAIAAAClAdj/AgAKAAAAAAClAdn/AgAKAAEAAAClAdr/AgAKAAEAAAClAdv/AgAKAAIAAAClAef/AgAMAAAAAAClAej/AgALAAEAAAClAen/AgALAAEAAAClAer/AgAIAAMAAAClAev/AgAKAAIAAACmAdj/AgAKAAAAAACmAdn/AgAKAAEAAACmAdr/AgAKAAEAAACmAdv/AgAKAAIAAACmAer/AgAKAAAAAACmAev/AgAKAAIAAACnAdj/AgAKAAAAAACnAdn/AgAKAAEAAACnAdr/AgAKAAEAAACnAdv/AgAKAAIAAACnAer/AgAKAAAAAACnAev/AgAKAAIAAACoAdj/AgAKAAAAAACoAdn/AgAKAAEAAACoAdr/AgAKAAEAAACoAdv/AgALAAMAAACoAef/AgAJAAMAAACoAej/AgAKAAIAAACoAer/AgAKAAAAAACoAev/AgAKAAIAAACpAdj/AgAKAAAAAACpAdn/AgAKAAEAAACpAdr/AgAKAAEAAACpAdv/AgAKAAEAAACpAdz/AgAKAAEAAACpAd3/AgAKAAEAAACpAd7/AgAKAAEAAACpAd//AgAKAAEAAACpAeD/AgAKAAEAAACpAeH/AgAKAAEAAACpAeL/AgAKAAEAAACpAeP/AgAKAAEAAACpAeT/AgAKAAEAAACpAeX/AgAKAAEAAACpAeb/AgAKAAEAAACpAef/AgAKAAMAAACpAer/AgAKAAAAAACpAev/AgAKAAIAAACqAdj/AgALAAAAAACqAdn/AgALAAEAAACqAdr/AgAIAAMAAACqAdv/AgAKAAMAAACqAdz/AgALAAEAAACqAd3/AgALAAEAAACqAd7/AgALAAEAAACqAd//AgALAAEAAACqAeD/AgALAAEAAACqAeH/AgALAAEAAACqAeL/AgALAAEAAACqAeP/AgALAAEAAACqAeT/AgALAAEAAACqAeX/AgALAAEAAACqAeb/AgAIAAMAAACqAef/AgAKAAIAAACqAer/AgAKAAAAAACqAev/AgAKAAIAAACnAef/AgAMAAEAAACnAej/AgAJAAIAAACoAdz/AgAJAAEAAACoAd3/AgAJAAEAAACoAd7/AgAJAAEAAACoAd//AgAJAAEAAACoAeD/AgAJAAEAAACoAeH/AgAJAAEAAACoAeL/AgAJAAEAAACoAeP/AgAJAAEAAACoAeT/AgAJAAEAAACoAeX/AgAJAAEAAACoAeb/AgAJAAEAAACrAev/AgAKAAIAAACsAev/AgAKAAIAAACtAev/AgAKAAIAAACuAev/AgAKAAIAAACvAev/AgAKAAIAAACwAev/AgAKAAIAAACxAev/AgAKAAIAAACyAev/AgAKAAIAAACzAev/AgAKAAIAAAC0Aev/AgAKAAIAAAC1Aev/AgAKAAIAAAC2Aev/AgAKAAIAAAC3Aev/AgAKAAIAAAC4Aev/AgAKAAIAAAC5Aev/AgAKAAIAAAC6Aev/AgAKAAIAAAC7Aev/AgAKAAIAAAC8Aev/AgAKAAIAAAC9Aev/AgAKAAIAAAC+Aev/AgAKAAIAAAC+Aer/AgAJAAMAAAC9Aer/AgAKAAAAAAC8Aer/AgAKAAAAAAC7Aer/AgAKAAAAAAC6Aer/AgAKAAAAAAC5Aer/AgAKAAAAAAC4Aer/AgAKAAAAAAC3Aer/AgAKAAAAAAC2Aer/AgAKAAAAAAC1Aer/AgAKAAAAAAC0Aer/AgAIAAMAAACzAer/AgAJAAMAAACyAer/AgAKAAAAAACxAer/AgAKAAAAAACrAer/AgAKAAAAAACsAer/AgAKAAAAAACtAer/AgAKAAAAAACuAer/AgAKAAAAAACvAer/AgAKAAAAAACwAer/AgAKAAAAAACrAdv/AgAKAAIAAACsAdv/AgAKAAIAAACtAdv/AgAKAAIAAACuAdv/AgAKAAIAAACvAdv/AgAKAAIAAACwAdv/AgAKAAIAAACxAdv/AgAKAAIAAACyAdv/AgAKAAIAAACzAdv/AgAKAAIAAAC0Adv/AgAKAAIAAAC1Adv/AgAKAAIAAAC2Adv/AgAKAAIAAAC3Adv/AgAKAAIAAAC4Adv/AgAKAAIAAAC5Adv/AgAKAAIAAAC5Adr/AgAKAAAAAAC6Adr/AgAKAAAAAAC7Adr/AgAKAAAAAAC8Adr/AgAKAAAAAAC9Adr/AgAKAAAAAAC+Adr/AgAJAAMAAAC+Adv/AgAEAAEAAAC9Adv/AgAKAAIAAAC8Adv/AgAKAAIAAAC7Adv/AgAKAAIAAAC6Adv/AgAKAAIAAAC4Adr/AgAKAAAAAAC3Adr/AgAKAAAAAAC2Adr/AgAKAAAAAAC1Adr/AgAKAAAAAAC0Adr/AgAKAAAAAACzAdr/AgAKAAAAAACyAdr/AgAKAAAAAACxAdr/AgAKAAAAAACwAdr/AgAKAAAAAACvAdr/AgAKAAAAAACuAdr/AgAKAAAAAACtAdr/AgAKAAAAAACsAdr/AgAKAAAAAACrAdr/AgAKAAAAAAC/Adr/AgALAAEAAAC/Adv/AgALAAIAAAC+Ad//AgAEAAAAAAC+AeD/AgALAAMAAAC+AeH/AgAJAAEAAAC+AeL/AgAJAAEAAAC+AeP/AgAJAAEAAAC+AeT/AgAJAAEAAAC+AeX/AgAJAAEAAAC+Aeb/AgAJAAEAAAC+Aef/AgAJAAEAAAC+Aej/AgAJAAEAAAC+Aen/AgAJAAEAAAC/Aev/AgALAAIAAAC/Aer/AgALAAEAAAC/Ad//AgALAAAAAAC/AeD/AgALAAEAAAC/AeH/AgALAAEAAAC/AeL/AgALAAEAAAC/AeP/AgAIAAMAAAC/AeT/AgAKAAMAAAC/AeX/AgALAAEAAAC/Aeb/AgALAAEAAAC/Aef/AgALAAEAAAC/Aej/AgALAAEAAAC/Aen/AgALAAEAAACpAej/AgALAAIAAACrAef/AgAKAAIAAACsAef/AgAKAAIAAACtAef/AgAKAAIAAACuAef/AgAKAAIAAACvAef/AgAKAAIAAACwAef/AgAKAAIAAACxAef/AgAKAAIAAACyAef/AgAKAAIAAACzAef/AgAKAAIAAAC0Aef/AgAKAAIAAAC1Aef/AgAKAAIAAAC2Aef/AgAKAAIAAAC3Aef/AgAKAAIAAAC4Aef/AgAKAAIAAAC5Aef/AgAKAAIAAAC6Aef/AgAKAAIAAAC7Aef/AgAKAAIAAAC8Aef/AgALAAIAAACzAen/AgAJAAAAAAC0Aen/AgALAAAAAAC9Ad//AgAKAAAAAAC8Ad//AgAKAAAAAAC7Ad//AgAKAAAAAAC6Ad//AgAKAAAAAAC5Ad//AgAKAAAAAAC4Ad//AgAKAAAAAAC3Ad//AgAKAAAAAAC2Ad//AgAKAAAAAAC1Ad//AgAIAAMAAAC0Ad//AgAKAAEAAACzAd//AgAKAAEAAACyAd//AgAKAAEAAACxAd//AgAKAAEAAACwAd//AgAKAAEAAACvAd//AgAKAAEAAACuAd//AgAKAAEAAAC8Aeb/AgALAAAAAAC7Aeb/AgAKAAAAAAC6Aeb/AgAKAAAAAAC5Aeb/AgAKAAAAAAC4Aeb/AgAKAAAAAAC3Aeb/AgAKAAAAAAC2Aeb/AgAKAAAAAAC1Aeb/AgAKAAAAAAC0Aeb/AgAKAAAAAACzAeb/AgAKAAAAAACyAeb/AgAKAAAAAACxAeb/AgAKAAAAAACwAeb/AgAKAAAAAACvAeb/AgAKAAAAAACuAeb/AgAKAAAAAACtAeb/AgAKAAAAAACsAeb/AgAKAAAAAACrAeb/AgAKAAAAAACuAeD/AgAKAAIAAACvAeD/AgAKAAIAAACwAeD/AgAKAAIAAACxAeD/AgAKAAIAAACyAeD/AgAKAAIAAACzAeD/AgAKAAIAAAC0AeD/AgAKAAIAAAC1AeD/AgAKAAIAAAC2AeD/AgAKAAIAAAC3AeD/AgAKAAIAAAC4AeD/AgAKAAIAAAC5AeD/AgAKAAIAAAC6AeD/AgAKAAIAAAC7AeD/AgAKAAIAAAC8AeD/AgAKAAIAAAC9AeD/AgAKAAIAAACtAeD/AgAKAAIAAACsAeD/AgAJAAIAAACsAd//AgAJAAEAAACtAd//AgAKAAEAAACsAd7/AgAMAAEAAACtAd7/AgAKAAAAAACuAd7/AgAKAAAAAACvAd7/AgAKAAAAAACwAd7/AgAKAAAAAACxAd7/AgAKAAAAAACyAd7/AgAKAAAAAACzAd7/AgAKAAAAAAC0Ad7/AgAKAAAAAAC1Ad7/AgAMAAAAAAC+Ad7/AgAAAAEAAAC+Ad3/AgAAAAEAAAC+Adz/AgAAAAEAAACSAeL/AgAHAAMAAACYAd7/AgACAAMAAACbAeP/AgAAAAAAAACXAd7/AgAAAAMAAAB/APP/AgAJAAIAAACAAPP/AgAKAAIAAACBAPP/AgAKAAIAAACCAPP/AgAKAAIAAACDAPP/AgAKAAIAAACEAPP/AgAKAAIAAACFAPP/AgAKAAIAAACGAPP/AgAKAAIAAACHAPP/AgAKAAIAAACIAPP/AgAKAAIAAACJAPP/AgAKAAIAAACKAPP/AgAKAAIAAACLAPP/AgAKAAIAAACMAPP/AgAKAAIAAACNAPP/AgAKAAIAAACOAPP/AgAKAAIAAACPAPP/AgAKAAIAAACQAPP/AgAKAAIAAAAAAP7/AgAAAAEAAAAAAP3/AgAAAAEAAAC/Adn/AgALAAEAAADWAdn/AgAJAAEAAADWAdr/AgAJAAEAAADWAeD/AgAJAAEAAADWAeH/AgAJAAEAAADXAdn/AgALAAEAAADXAdr/AgALAAEAAADXAeD/AgALAAEAAADXAeH/AgALAAEAAADWAdv/AgAJAAEAAADWAdz/AgAJAAEAAADWAd3/AgAJAAEAAADWAd7/AgAJAAEAAADWAd//AgAJAAEAAADXAdv/AgALAAEAAADXAdz/AgALAAEAAADXAd3/AgALAAEAAADXAd7/AgALAAEAAADXAd//AgALAAEAAADAAeP/AgAKAAAAAADAAeT/AgAKAAIAAADBAeT/AgAKAAIAAADCAeT/AgAKAAIAAADDAeT/AgAKAAIAAADEAeT/AgAKAAIAAADFAeT/AgAKAAIAAADGAeT/AgAKAAIAAADHAeT/AgAKAAIAAADIAeT/AgAKAAIAAADJAeT/AgAKAAIAAADKAeT/AgAKAAIAAADLAeT/AgAKAAIAAADMAeT/AgAKAAIAAADNAeT/AgAKAAIAAADOAeT/AgAKAAIAAADPAeT/AgAKAAIAAADQAeT/AgAKAAIAAADRAeT/AgAKAAIAAADSAeT/AgAKAAIAAADTAeT/AgAKAAIAAADUAeT/AgAKAAIAAADVAeT/AgAKAAIAAADWAeT/AgAKAAIAAADXAeT/AgALAAIAAADXAeP/AgALAAEAAADWAeP/AgAJAAMAAADVAeP/AgAKAAAAAADUAeP/AgAKAAAAAADTAeP/AgAKAAAAAADSAeP/AgAKAAAAAADRAeP/AgAKAAAAAADQAeP/AgAKAAAAAADPAeP/AgAKAAAAAADOAeP/AgAKAAAAAADNAeP/AgAKAAAAAADMAeP/AgAKAAAAAADLAeP/AgAKAAAAAADBAeP/AgAKAAAAAADCAeP/AgAKAAAAAADDAeP/AgAKAAAAAADEAeP/AgAKAAAAAADFAeP/AgAKAAAAAADGAeP/AgAKAAAAAADHAeP/AgAKAAAAAADIAeP/AgAKAAAAAADJAeP/AgAKAAAAAADKAeP/AgAKAAAAAADXAeL/AgALAAEAAADXAdj/AgALAAEAAADXAdf/AgALAAEAAADXAdb/AgALAAAAAADWAdb/AgAKAAAAAADVAdb/AgAKAAAAAADUAdb/AgAKAAAAAADTAdb/AgAKAAAAAADSAdb/AgAKAAAAAADRAdb/AgAKAAAAAADQAdb/AgAKAAAAAADPAdb/AgAKAAAAAADOAdb/AgAKAAAAAADNAdb/AgAKAAAAAADMAdb/AgAKAAAAAADLAdb/AgAKAAAAAADKAdb/AgAKAAAAAADJAdb/AgAKAAAAAADIAdb/AgAKAAAAAADHAdb/AgAKAAAAAADGAdb/AgAKAAAAAADFAdb/AgAKAAAAAADEAdb/AgAKAAAAAADDAdb/AgAKAAAAAADCAdb/AgAKAAAAAADBAdb/AgAKAAAAAADAAdb/AgAKAAAAAAC/Adb/AgAKAAAAAAC+Adb/AgAJAAAAAAC+Adf/AgAJAAEAAAC+Adj/AgAJAAEAAAC+Adn/AgAJAAEAAADWAeL/AgAJAAEAAADWAdj/AgAJAAEAAADVAdf/AgAKAAIAAADWAdf/AgALAAMAAADUAdf/AgAKAAIAAADTAdf/AgAKAAIAAADSAdf/AgAKAAIAAADRAdf/AgAKAAIAAADQAdf/AgAKAAIAAADPAdf/AgAKAAIAAADOAdf/AgAKAAIAAADNAdf/AgAKAAIAAADMAdf/AgAKAAIAAADLAdf/AgAKAAIAAADKAdf/AgAKAAIAAADJAdf/AgAKAAIAAADEAdf/AgAKAAIAAADDAdf/AgAKAAIAAADFAdf/AgAKAAIAAADGAdf/AgAKAAIAAADHAdf/AgAKAAIAAADIAdf/AgAKAAIAAADCAdf/AgAKAAIAAADBAdf/AgAKAAIAAADAAdf/AgAKAAIAAAC/Adf/AgAKAAMAAAC/Adj/AgALAAEAAAA=")

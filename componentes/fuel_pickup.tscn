@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://0k4iaeeb2hhh"]
 
-[ext_resource type="Texture2D" uid="uid://2c3dlvukt1yw" path="res://assets/componentes/fuel_pickup.png" id="1_nifv7"]
+[ext_resource type="Texture2D" path="res://assets/16x16/componentes/fuel_pickup.png" id="1_nifv7"]
+
 [ext_resource type="Script" uid="uid://dn0src3pl31gn" path="res://componentes/fuel_pickup.gd" id="1_rb3n8"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nifv7"]
+radius = 5.0
 
 [sub_resource type="Animation" id="Animation_rb3n8"]
 length = 0.001
@@ -68,6 +70,7 @@ script = ExtResource("1_rb3n8")
 [node name="collision" type="CollisionShape2D" parent="." unique_id=227653732]
 visible = false
 shape = SubResource("CircleShape2D_nifv7")
+one_way_collision_margin = 0.5
 
 [node name="FuelPickup" type="Sprite2D" parent="." unique_id=1225988630]
 texture = ExtResource("1_nifv7")
@@ -76,5 +79,7 @@ texture = ExtResource("1_nifv7")
 libraries/ = SubResource("AnimationLibrary_rb3n8")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]
+
 [connection signal="animation_finished" from="animation" to="." method="_on_animation_animation_finished"]

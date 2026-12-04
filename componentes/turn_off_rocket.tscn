@@ -8,7 +8,8 @@ script = ExtResource("1_nlcur")
 
 [node name="polygon" type="Polygon2D" parent="."]
 color = Color(1, 0.26999998, 0.26999998, 0.2901961)
-polygon = PackedVector2Array(-16, -16, -16, 16, 16, 16, 16, -16)
+polygon = PackedVector2Array(-8, -8, -8, 8, 8, 8, 8, -8)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

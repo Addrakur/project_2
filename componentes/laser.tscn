@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://componentes/laser_beam.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/16x16/componentes/lab/laser_shooter.png" id="2"]
+
+[sub_resource type="RectangleShape2D" id="ShapeA"]
+size = Vector2(64, 2)
+[sub_resource type="RectangleShape2D" id="ShapeB"]
+size = Vector2(64, 2)
+
+[node name="Laser" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Start" type="Marker2D" parent="."]
+
+[node name="End" type="Marker2D" parent="."]
+position = Vector2(64, 0)
+
+[node name="BeamA" type="Line2D" parent="."]
+width = 2.0
+texture_mode = 2
+texture_repeat = 2
+
+[node name="BeamB" type="Line2D" parent="."]
+width = 2.0
+texture_mode = 2
+texture_repeat = 2
+
+[node name="HitArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="ShapeA" type="CollisionShape2D" parent="HitArea"]
+shape = SubResource("ShapeA")
+
+[node name="ShapeB" type="CollisionShape2D" parent="HitArea"]
+shape = SubResource("ShapeB")
+
+[node name="EmitterA" type="Sprite2D" parent="."]
+texture = ExtResource("2")
+
+[node name="EmitterB" type="Sprite2D" parent="."]
+texture = ExtResource("2")

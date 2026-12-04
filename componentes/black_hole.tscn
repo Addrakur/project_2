@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://tq2ablryb0dq"]
 
-[ext_resource type="Texture2D" uid="uid://bcwfmwbnma408" path="res://assets/componentes/black_hole.png" id="1_c3m4i"]
+[ext_resource type="Texture2D" path="res://assets/16x16/componentes/black_hole.png" id="1_c3m4i"]
+
 [ext_resource type="Script" uid="uid://dkesgp7wojaxo" path="res://componentes/black_hole.gd" id="1_hhi1k"]
 
 [node name="black_hole" type="Area2D" unique_id=1131471367]
@@ -14,4 +15,5 @@ script = ExtResource("1_hhi1k")
 texture = ExtResource("1_c3m4i")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

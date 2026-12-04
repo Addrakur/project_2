@@ -7,7 +7,8 @@ script = ExtResource("1_vut45")
 
 [node name="polygon" type="Polygon2D" parent="." unique_id=789737179]
 color = Color(1, 1, 1, 0.15686275)
-polygon = PackedVector2Array(-1, -1, -1, 1, 1, 1, 1, -1)
+polygon = PackedVector2Array(-0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

@@ -1,0 +1,600 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://componentes/laser_patterns_test.gd" id="demo"]
+[ext_resource type="Script" path="res://screen_manager/screen_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://screen_manager/screen.gd" id="screen"]
+[ext_resource type="Script" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="pcam"]
+[ext_resource type="Script" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="host"]
+[ext_resource type="PackedScene" path="res://componentes/laser.tscn" id="laser"]
+[ext_resource type="PackedScene" path="res://componentes/laser_group.tscn" id="group"]
+[ext_resource type="PackedScene" path="res://componentes/laser_button.tscn" id="button"]
+[ext_resource type="PackedScene" path="res://testes/player.tscn" id="player"]
+[sub_resource type="RectangleShape2D" id="block"]
+size = Vector2(24, 24)
+[sub_resource type="RectangleShape2D" id="wall"]
+size = Vector2(16, 60)
+
+[node name="LaserPatternsTest" type="Node2D"]
+script = ExtResource("demo")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(428, 250)
+zoom = Vector2(0.72, 0.72)
+process_callback = 0
+
+[node name="PhantomCameraHost" type="Node" parent="Camera2D"]
+script = ExtResource("host")
+process_priority = 300
+process_physics_priority = 300
+
+[node name="Probe" parent="." instance=ExtResource("player") node_paths=PackedStringArray("screen_manager")]
+position = Vector2(588, 443)
+z_index = 5
+screen_manager = NodePath("../ScreenManager")
+
+[node name="ScreenManager" type="Node2D" parent="." node_paths=PackedStringArray("player")]
+script = ExtResource("manager")
+player = NodePath("../Probe")
+
+[node name="screen_0" type="Node2D" parent="ScreenManager" node_paths=PackedStringArray("camera", "default_checkpoint")]
+script = ExtResource("screen")
+camera = NodePath("Camera")
+default_checkpoint = NodePath("Checkpoint")
+
+[node name="Camera" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(428, 250)
+script = ExtResource("pcam")
+zoom = Vector2(0.72, 0.72)
+
+[node name="Checkpoint" type="Marker2D" parent="ScreenManager/screen_0"]
+position = Vector2(588, 443)
+
+[node name="Independent" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(16, 40)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/Independent"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/Independent"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "1. INDEPENDENTE"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/Independent"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Laser" parent="ScreenManager/screen_0/Independent" instance=ExtResource("laser")]
+position = Vector2(32, 76)
+off_time = 0.8
+warning_time = 0.4
+on_time = 1
+
+[node name="Start" parent="ScreenManager/screen_0/Independent/Laser"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Independent/Laser"]
+position = Vector2(200, 0)
+
+[node name="DelayOff" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(296, 40)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/DelayOff"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/DelayOff"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "2. DELAY DESLIGADO"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/DelayOff"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Laser" parent="ScreenManager/screen_0/DelayOff" instance=ExtResource("laser")]
+position = Vector2(32, 76)
+initial_delay = 3
+off_time = 0.6
+warning_time = 0.35
+on_time = 0.8
+
+[node name="Start" parent="ScreenManager/screen_0/DelayOff/Laser"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/DelayOff/Laser"]
+position = Vector2(200, 0)
+
+[node name="DelayOn" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(576, 40)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/DelayOn"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/DelayOn"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "3. DELAY LIGADO"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/DelayOn"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Laser" parent="ScreenManager/screen_0/DelayOn" instance=ExtResource("laser")]
+position = Vector2(32, 76)
+initial_delay = 3
+delay_starts_on = true
+off_time = 0.6
+warning_time = 0.35
+on_time = 0.8
+
+[node name="Start" parent="ScreenManager/screen_0/DelayOn/Laser"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/DelayOn/Laser"]
+position = Vector2(200, 0)
+
+[node name="Simultaneous" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(16, 184)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/Simultaneous"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/Simultaneous"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "4. SIMULTÂNEOS"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/Simultaneous"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Group" parent="ScreenManager/screen_0/Simultaneous" instance=ExtResource("group")]
+pattern = 1
+off_time = 0.8
+warning_time = 0.4
+on_time = 0.8
+
+[node name="Laser0" parent="ScreenManager/screen_0/Simultaneous/Group" instance=ExtResource("laser")]
+position = Vector2(32, 57)
+
+[node name="Start" parent="ScreenManager/screen_0/Simultaneous/Group/Laser0"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Simultaneous/Group/Laser0"]
+position = Vector2(200, 0)
+
+[node name="Laser1" parent="ScreenManager/screen_0/Simultaneous/Group" instance=ExtResource("laser")]
+position = Vector2(32, 81)
+
+[node name="Start" parent="ScreenManager/screen_0/Simultaneous/Group/Laser1"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Simultaneous/Group/Laser1"]
+position = Vector2(200, 0)
+
+[node name="Laser2" parent="ScreenManager/screen_0/Simultaneous/Group" instance=ExtResource("laser")]
+position = Vector2(32, 105)
+
+[node name="Start" parent="ScreenManager/screen_0/Simultaneous/Group/Laser2"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Simultaneous/Group/Laser2"]
+position = Vector2(200, 0)
+
+[node name="Alternating" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(296, 184)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/Alternating"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/Alternating"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "5. ALTERNADOS"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/Alternating"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Group" parent="ScreenManager/screen_0/Alternating" instance=ExtResource("group")]
+pattern = 2
+off_time = 1
+warning_time = 0.2
+on_time = 0.8
+
+[node name="Laser0" parent="ScreenManager/screen_0/Alternating/Group" instance=ExtResource("laser")]
+position = Vector2(32, 57)
+
+[node name="Start" parent="ScreenManager/screen_0/Alternating/Group/Laser0"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Alternating/Group/Laser0"]
+position = Vector2(200, 0)
+
+[node name="Laser1" parent="ScreenManager/screen_0/Alternating/Group" instance=ExtResource("laser")]
+position = Vector2(32, 81)
+
+[node name="Start" parent="ScreenManager/screen_0/Alternating/Group/Laser1"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Alternating/Group/Laser1"]
+position = Vector2(200, 0)
+
+[node name="Laser2" parent="ScreenManager/screen_0/Alternating/Group" instance=ExtResource("laser")]
+position = Vector2(32, 105)
+
+[node name="Start" parent="ScreenManager/screen_0/Alternating/Group/Laser2"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Alternating/Group/Laser2"]
+position = Vector2(200, 0)
+
+[node name="Sequence" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(576, 184)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/Sequence"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/Sequence"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "6. SEQUÊNCIA"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/Sequence"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Group" parent="ScreenManager/screen_0/Sequence" instance=ExtResource("group")]
+pattern = 3
+sequence_step = 0.3
+off_time = 0.6
+warning_time = 0.15
+on_time = 0.45
+
+[node name="Laser0" parent="ScreenManager/screen_0/Sequence/Group" instance=ExtResource("laser")]
+position = Vector2(45, 56)
+
+[node name="Start" parent="ScreenManager/screen_0/Sequence/Group/Laser0"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Sequence/Group/Laser0"]
+position = Vector2(0, 62)
+
+[node name="Laser1" parent="ScreenManager/screen_0/Sequence/Group" instance=ExtResource("laser")]
+position = Vector2(101, 56)
+
+[node name="Start" parent="ScreenManager/screen_0/Sequence/Group/Laser1"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Sequence/Group/Laser1"]
+position = Vector2(0, 62)
+
+[node name="Laser2" parent="ScreenManager/screen_0/Sequence/Group" instance=ExtResource("laser")]
+position = Vector2(157, 56)
+
+[node name="Start" parent="ScreenManager/screen_0/Sequence/Group/Laser2"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Sequence/Group/Laser2"]
+position = Vector2(0, 62)
+
+[node name="Laser3" parent="ScreenManager/screen_0/Sequence/Group" instance=ExtResource("laser")]
+position = Vector2(213, 56)
+
+[node name="Start" parent="ScreenManager/screen_0/Sequence/Group/Laser3"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Sequence/Group/Laser3"]
+position = Vector2(0, 62)
+
+[node name="MovingPlatform" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(16, 328)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/MovingPlatform"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/MovingPlatform"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "7. PLATAFORMA MÓVEL"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/MovingPlatform"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Platform" type="AnimatableBody2D" parent="ScreenManager/screen_0/MovingPlatform"]
+position = Vector2(132, 76)
+collision_layer = 4
+sync_to_physics = false
+
+[node name="Visual" type="Polygon2D" parent="ScreenManager/screen_0/MovingPlatform/Platform"]
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)
+color = Color(0.27, 0.5, 0.6, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="ScreenManager/screen_0/MovingPlatform/Platform"]
+shape = SubResource("block")
+
+[node name="Laser" parent="ScreenManager/screen_0/MovingPlatform" instance=ExtResource("laser")]
+position = Vector2(32, 76)
+mode = 1
+
+[node name="Start" parent="ScreenManager/screen_0/MovingPlatform/Laser"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/MovingPlatform/Laser"]
+position = Vector2(200, 0)
+
+[node name="Diagonal" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(296, 328)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/Diagonal"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/Diagonal"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "8. LASER MÓVEL / DIAGONAL"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/Diagonal"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Wall" type="StaticBody2D" parent="ScreenManager/screen_0/Diagonal"]
+position = Vector2(132, 78)
+collision_layer = 4
+
+[node name="Visual" type="Polygon2D" parent="ScreenManager/screen_0/Diagonal/Wall"]
+polygon = PackedVector2Array(-8, -30, 8, -30, 8, 30, -8, 30)
+color = Color(0.27, 0.5, 0.6, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="ScreenManager/screen_0/Diagonal/Wall"]
+shape = SubResource("wall")
+
+[node name="Laser" parent="ScreenManager/screen_0/Diagonal" instance=ExtResource("laser")]
+position = Vector2(132, 76)
+mode = 1
+
+[node name="Start" parent="ScreenManager/screen_0/Diagonal/Laser"]
+position = Vector2(-100, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Diagonal/Laser"]
+position = Vector2(100, 0)
+
+[node name="Buttons" type="Node2D" parent="ScreenManager/screen_0"]
+position = Vector2(576, 328)
+
+[node name="Background" type="Polygon2D" parent="ScreenManager/screen_0/Buttons"]
+polygon = PackedVector2Array(0, 0, 264, 0, 264, 132, 0, 132)
+color = Color(0.045, 0.07, 0.1, 1)
+
+[node name="Title" type="Label" parent="ScreenManager/screen_0/Buttons"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "9. BOTÕES POR CONTATO"
+
+[node name="Status" type="Label" parent="ScreenManager/screen_0/Buttons"]
+offset_left = 8
+offset_top = 23
+offset_right = 266
+offset_bottom = 45
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9, 0.75, 0.2, 1)
+text = ""
+
+[node name="Group" parent="ScreenManager/screen_0/Buttons" instance=ExtResource("group")]
+start_enabled = false
+off_time = 0.5
+warning_time = 0.3
+on_time = 0.8
+
+[node name="Laser0" parent="ScreenManager/screen_0/Buttons/Group" instance=ExtResource("laser")]
+position = Vector2(32, 59)
+
+[node name="Start" parent="ScreenManager/screen_0/Buttons/Group/Laser0"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Buttons/Group/Laser0"]
+position = Vector2(200, 0)
+
+[node name="Laser1" parent="ScreenManager/screen_0/Buttons/Group" instance=ExtResource("laser")]
+position = Vector2(32, 79)
+
+[node name="Start" parent="ScreenManager/screen_0/Buttons/Group/Laser1"]
+position = Vector2(0, 0)
+
+[node name="End" parent="ScreenManager/screen_0/Buttons/Group/Laser1"]
+position = Vector2(200, 0)
+
+[node name="StartButton" parent="ScreenManager/screen_0/Buttons" instance=ExtResource("button") node_paths=PackedStringArray("targets")]
+position = Vector2(36, 115)
+targets = [NodePath("../Group")]
+action = 0
+start_mode = 1
+color = Color(0.2, 1, 0.3, 1)
+
+[node name="StopButton" parent="ScreenManager/screen_0/Buttons" instance=ExtResource("button") node_paths=PackedStringArray("targets")]
+position = Vector2(228, 115)
+targets = [NodePath("../Group")]
+action = 1
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="StartCaption" type="Label" parent="ScreenManager/screen_0/Buttons"]
+offset_left = 22
+offset_top = 92
+offset_right = 280
+offset_bottom = 114
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "INICIAR"
+
+[node name="StopCaption" type="Label" parent="ScreenManager/screen_0/Buttons"]
+offset_left = 204
+offset_top = 92
+offset_right = 462
+offset_bottom = 114
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "PARAR"
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Title" type="Label" parent="HUD"]
+offset_left = 8
+offset_top = 4
+offset_right = 266
+offset_bottom = 26
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "LABORATÓRIO DE LASERS"
+
+[node name="Hint" type="Label" parent="HUD"]
+offset_left = 300
+offset_top = 7
+offset_right = 558
+offset_bottom = 29
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "O astronauta testa os botões automaticamente."
+
+[node name="Restart" type="Button" parent="HUD"]
+offset_left = 8
+offset_top = 335
+offset_right = 107
+offset_bottom = 357
+text = "Morrer / reiniciar"
+theme_override_font_sizes/font_size = 9
+
+[node name="Leave" type="Button" parent="HUD"]
+offset_left = 111
+offset_top = 335
+offset_right = 210
+offset_bottom = 357
+text = "Sair da tela"
+theme_override_font_sizes/font_size = 9
+
+[node name="Enter" type="Button" parent="HUD"]
+offset_left = 214
+offset_top = 335
+offset_right = 313
+offset_bottom = 357
+text = "Entrar na tela"
+theme_override_font_sizes/font_size = 9
+
+[node name="Start" type="Button" parent="HUD"]
+offset_left = 317
+offset_top = 335
+offset_right = 416
+offset_bottom = 357
+text = "Grupo iniciar"
+theme_override_font_sizes/font_size = 9
+
+[node name="Stop" type="Button" parent="HUD"]
+offset_left = 420
+offset_top = 335
+offset_right = 519
+offset_bottom = 357
+text = "Grupo parar"
+theme_override_font_sizes/font_size = 9
+
+[node name="State" type="Label" parent="HUD"]
+offset_left = 526
+offset_top = 339
+offset_right = 784
+offset_bottom = 361
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+text = "TELA ATIVA"
+
+[connection signal="pressed" from="HUD/Restart" to="." method="restart_demo"]
+
+[connection signal="pressed" from="HUD/Leave" to="." method="leave_screen"]
+
+[connection signal="pressed" from="HUD/Enter" to="." method="enter_screen"]
+
+[connection signal="pressed" from="HUD/Start" to="." method="start_group"]
+
+[connection signal="pressed" from="HUD/Stop" to="." method="stop_group"]

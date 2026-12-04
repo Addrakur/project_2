@@ -1,0 +1,6 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://componentes/interactable_item.tscn" id="1"]
+[ext_resource type="Script" path="res://componentes/laser_button.gd" id="2"]
+[node name="LaserButton" instance=ExtResource("1")]
+script = ExtResource("2")
+color = Color(0.2, 0.8, 1, 1)

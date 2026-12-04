@@ -8,7 +8,14 @@ extends Node2D
 var starting_screen_index: float = 0
 var current_screen: float
 
+func collect_screens() -> void:
+	screens.clear()
+	for child in get_children():
+		if child is Screen:
+			screens.append(child)
+
 func _ready() -> void:
+	collect_screens()
 	var starting_screen: Screen = screens[screens.find(screens[starting_screen_index])]
 	starting_screen.activate()
 	for screen in screens:
@@ -39,6 +46,7 @@ func _initialize_cameras(starting_camera: PhantomCamera2D) -> void:
 		scene_camera.force_update_scroll()
 
 func player_die():
+	screens[int(current_screen)].reset_lasers()
 	player.velocity = Vector2.ZERO
 	player.position = current_checkpoint.position
 	player.fuel = player.max_fuel

@@ -1,15 +1,16 @@
 [gd_scene format=3 uid="uid://ce8inhhllvvk2"]
 
 [ext_resource type="Script" uid="uid://b7qe75mlqfe6x" path="res://componentes/portal.gd" id="1_e3wpy"]
-[ext_resource type="Texture2D" uid="uid://tcm8jqsp6rw4" path="res://assets/componentes/portal.png" id="1_qrxrd"]
+
+[ext_resource type="Texture2D" path="res://assets/16x16/componentes/portal.png" id="1_qrxrd"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_e3wpy"]
-radius = 3.0
-height = 60.0
+radius = 1.5
+height = 30
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fs31t"]
-radius = 8.0
-height = 60.0
+radius = 4
+height = 30
 
 [node name="portal" type="Area2D" unique_id=1025801985]
 collision_layer = 4
@@ -19,20 +20,24 @@ script = ExtResource("1_e3wpy")
 texture = ExtResource("1_qrxrd")
 
 [node name="collision" type="CollisionShape2D" parent="." unique_id=1381055571]
-position = Vector2(-3, 0)
+position = Vector2(-1.5, 0)
 shape = SubResource("CapsuleShape2D_e3wpy")
 debug_color = Color(0.951574, 0.018650377, 0.5562045, 0.41960785)
+one_way_collision_margin = 0.5
 
 [node name="exit_point" type="Marker2D" parent="." unique_id=1618885431]
-position = Vector2(-27, 0)
+position = Vector2(-13.5, 0)
 
 [node name="player_can_go_through" type="Area2D" parent="." unique_id=284752081]
 collision_layer = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="player_can_go_through" unique_id=677803064]
-position = Vector2(-14, 0)
+position = Vector2(-7, 0)
 shape = SubResource("CapsuleShape2D_fs31t")
+one_way_collision_margin = 0.5
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
 [connection signal="body_entered" from="player_can_go_through" to="." method="_on_player_can_go_through_body_entered"]
+
 [connection signal="body_exited" from="player_can_go_through" to="." method="_on_player_can_go_through_body_exited"]

@@ -8,6 +8,8 @@ extends CharacterBody2D
 @export var side_to_side_force: float 
 @export var air_side_to_side_force: float
 @export var no_gravity_directional_force: float
+## Decay of the dimensionless directional-force accumulator.
+@export var directional_force_decay: float = 10.0
 @export var floor_delta_towards_zero: float
 @export var air_delta_towards_zero: float
 @export var speed: float
@@ -182,7 +184,7 @@ func move_side_logic(delta: float, side_to_side_current_force: float, current_ma
 		if side_force > -max_side_force:
 			side_force -= side_to_side_current_force
 	else:
-		side_force = move_toward(side_force, 0, floor_delta_towards_zero)
+		side_force = move_toward(side_force, 0, directional_force_decay)
 	
 	if velocity.x > current_max_running_speed and Input.is_action_pressed("right") or velocity.x < -current_max_running_speed and Input.is_action_pressed("left"):
 		side_velocity = 0
@@ -203,7 +205,7 @@ func move_up_down_logic(delta: float, up_down_current_force: float, current_max_
 		if up_down_force > -max_side_force:
 				up_down_force -= up_down_current_force
 	else:
-		up_down_force = move_toward(up_down_force, 0, floor_delta_towards_zero)
+		up_down_force = move_toward(up_down_force, 0, directional_force_decay)
 	
 	if velocity.y > current_max_running_speed and Input.is_action_pressed("down") or velocity.y < -current_max_running_speed and Input.is_action_pressed("up"):
 		up_down_velocity = 0

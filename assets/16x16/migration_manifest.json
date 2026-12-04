@@ -1,0 +1,745 @@
+{
+  "world_scale": 0.5,
+  "tile_size": [
+    16,
+    16
+  ],
+  "viewport_preserved": [
+    640,
+    360
+  ],
+  "camera_zoom_multiplier": 2,
+  "lab_ground": "res://assets/tilesets/lab_ground.png (unchanged)",
+  "geometry": {
+    "counts": {
+      "scenes": 44,
+      "nodes": 3721,
+      "tiles": 91,
+      "curves": 94,
+      "shapes": 350,
+      "animations": 264,
+      "cameras": 117
+    },
+    "findings": []
+  },
+  "movement": {
+    "jump": {
+      "max_difference_normalized_to_tiles": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rocket_diagonal": {
+      "max_difference_normalized_to_tiles": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rocket_up": {
+      "max_difference_normalized_to_tiles": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "walk": {
+      "max_difference_normalized_to_tiles": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_gravity": {
+      "max_difference_normalized_to_tiles": [
+        0.0038512349128719814,
+        0.0022627115249700402,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "active_levels_tested": 10,
+  "pack_export": "Windows Desktop PCK passed",
+  "images": [
+    {
+      "after": [
+        224,
+        64
+      ],
+      "before": [
+        448,
+        128
+      ],
+      "source": "res://assets/ground_tileset_ph-export.png",
+      "target": "res://assets/16x16/ground_tileset_ph-export.png"
+    },
+    {
+      "after": [
+        272,
+        64
+      ],
+      "before": [
+        544,
+        128
+      ],
+      "source": "res://assets/ground_tileset_ph.png",
+      "target": "res://assets/16x16/ground_tileset_ph.png"
+    },
+    {
+      "after": [
+        416,
+        80
+      ],
+      "before": [
+        832,
+        160
+      ],
+      "source": "res://assets/kill_tileset.png",
+      "target": "res://assets/16x16/kill_tileset.png"
+    },
+    {
+      "after": [
+        16,
+        16
+      ],
+      "before": [
+        32,
+        32
+      ],
+      "source": "res://assets/componentes/black_hole.png",
+      "target": "res://assets/16x16/componentes/black_hole.png"
+    },
+    {
+      "after": [
+        32,
+        32
+      ],
+      "before": [
+        64,
+        64
+      ],
+      "source": "res://assets/componentes/black_hole_pull_area.png",
+      "target": "res://assets/16x16/componentes/black_hole_pull_area.png"
+    },
+    {
+      "after": [
+        80,
+        8
+      ],
+      "before": [
+        160,
+        16
+      ],
+      "source": "res://assets/componentes/fragile_ground.png",
+      "target": "res://assets/16x16/componentes/fragile_ground.png"
+    },
+    {
+      "after": [
+        10,
+        10
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "source": "res://assets/componentes/fuel_pickup.png",
+      "target": "res://assets/16x16/componentes/fuel_pickup.png"
+    },
+    {
+      "after": [
+        2,
+        1
+      ],
+      "before": [
+        4,
+        2
+      ],
+      "source": "res://assets/componentes/path_trace.png",
+      "target": "res://assets/16x16/componentes/path_trace.png"
+    },
+    {
+      "after": [
+        5,
+        33
+      ],
+      "before": [
+        10,
+        66
+      ],
+      "source": "res://assets/componentes/portal.png",
+      "target": "res://assets/16x16/componentes/portal.png"
+    },
+    {
+      "after": [
+        33,
+        33
+      ],
+      "before": [
+        66,
+        66
+      ],
+      "source": "res://assets/componentes/portal_omni.png",
+      "target": "res://assets/16x16/componentes/portal_omni.png"
+    },
+    {
+      "after": [
+        48,
+        48
+      ],
+      "before": [
+        96,
+        96
+      ],
+      "source": "res://assets/componentes/lab/alien_pc.png",
+      "target": "res://assets/16x16/componentes/lab/alien_pc.png"
+    },
+    {
+      "after": [
+        48,
+        32
+      ],
+      "before": [
+        96,
+        64
+      ],
+      "source": "res://assets/componentes/lab/computer.png",
+      "target": "res://assets/16x16/componentes/lab/computer.png"
+    },
+    {
+      "after": [
+        55,
+        44
+      ],
+      "before": [
+        110,
+        87
+      ],
+      "source": "res://assets/componentes/lab/crystal.png",
+      "target": "res://assets/16x16/componentes/lab/crystal.png"
+    },
+    {
+      "after": [
+        36,
+        36
+      ],
+      "before": [
+        72,
+        72
+      ],
+      "source": "res://assets/componentes/lab/door_1.png",
+      "target": "res://assets/16x16/componentes/lab/door_1.png"
+    },
+    {
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        40,
+        40
+      ],
+      "source": "res://assets/componentes/lab/door_2.png",
+      "target": "res://assets/16x16/componentes/lab/door_2.png"
+    },
+    {
+      "after": [
+        13,
+        13
+      ],
+      "before": [
+        26,
+        26
+      ],
+      "source": "res://assets/componentes/lab/door_button_color.png",
+      "target": "res://assets/16x16/componentes/lab/door_button_color.png"
+    },
+    {
+      "after": [
+        13,
+        13
+      ],
+      "before": [
+        26,
+        26
+      ],
+      "source": "res://assets/componentes/lab/door_button_color_interacted.png",
+      "target": "res://assets/16x16/componentes/lab/door_button_color_interacted.png"
+    },
+    {
+      "after": [
+        13,
+        13
+      ],
+      "before": [
+        26,
+        26
+      ],
+      "source": "res://assets/componentes/lab/door_button_frame.png",
+      "target": "res://assets/16x16/componentes/lab/door_button_frame.png"
+    },
+    {
+      "after": [
+        14,
+        2
+      ],
+      "before": [
+        28,
+        4
+      ],
+      "source": "res://assets/componentes/lab/laser_beam.png",
+      "target": "res://assets/16x16/componentes/lab/laser_beam.png"
+    },
+    {
+      "after": [
+        14,
+        2
+      ],
+      "before": [
+        28,
+        4
+      ],
+      "source": "res://assets/componentes/lab/laser_beam_off.png",
+      "target": "res://assets/16x16/componentes/lab/laser_beam_off.png"
+    },
+    {
+      "after": [
+        6,
+        8
+      ],
+      "before": [
+        12,
+        16
+      ],
+      "source": "res://assets/componentes/lab/laser_shooter.png",
+      "target": "res://assets/16x16/componentes/lab/laser_shooter.png"
+    },
+    {
+      "after": [
+        16,
+        8
+      ],
+      "before": [
+        32,
+        16
+      ],
+      "source": "res://assets/componentes/lab/on_off_plat.png",
+      "target": "res://assets/16x16/componentes/lab/on_off_plat.png"
+    },
+    {
+      "after": [
+        37,
+        2
+      ],
+      "before": [
+        74,
+        4
+      ],
+      "source": "res://assets/componentes/lab/plataform.png",
+      "target": "res://assets/16x16/componentes/lab/plataform.png"
+    },
+    {
+      "after": [
+        11,
+        3
+      ],
+      "before": [
+        22,
+        5
+      ],
+      "source": "res://assets/componentes/metal_door/metal_door_base.png",
+      "target": "res://assets/16x16/componentes/metal_door/metal_door_base.png"
+    },
+    {
+      "after": [
+        12,
+        11
+      ],
+      "before": [
+        24,
+        21
+      ],
+      "source": "res://assets/componentes/metal_door/metal_door_end.png",
+      "target": "res://assets/16x16/componentes/metal_door/metal_door_end.png"
+    },
+    {
+      "after": [
+        11,
+        8
+      ],
+      "before": [
+        22,
+        16
+      ],
+      "source": "res://assets/componentes/metal_door/metal_door_loop.png",
+      "target": "res://assets/16x16/componentes/metal_door/metal_door_loop.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/mountains_1.png",
+      "target": "res://assets/16x16/forest/mountains_1.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/mountains_2.png",
+      "target": "res://assets/16x16/forest/mountains_2.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/mountains_3.png",
+      "target": "res://assets/16x16/forest/mountains_3.png"
+    },
+    {
+      "after": [
+        40,
+        40
+      ],
+      "before": [
+        80,
+        80
+      ],
+      "source": "res://assets/forest/moving_enemy.png",
+      "target": "res://assets/16x16/forest/moving_enemy.png"
+    },
+    {
+      "after": [
+        16,
+        16
+      ],
+      "before": [
+        32,
+        32
+      ],
+      "source": "res://assets/forest/moving_enemy_small.png",
+      "target": "res://assets/16x16/forest/moving_enemy_small.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/parallax.png",
+      "target": "res://assets/16x16/forest/parallax.png"
+    },
+    {
+      "after": [
+        64,
+        22
+      ],
+      "before": [
+        128,
+        44
+      ],
+      "source": "res://assets/forest/plat_creature.png",
+      "target": "res://assets/16x16/forest/plat_creature.png"
+    },
+    {
+      "after": [
+        112,
+        22
+      ],
+      "before": [
+        224,
+        44
+      ],
+      "source": "res://assets/forest/plat_creature_2.png",
+      "target": "res://assets/16x16/forest/plat_creature_2.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/sky.png",
+      "target": "res://assets/16x16/forest/sky.png"
+    },
+    {
+      "after": [
+        323,
+        228
+      ],
+      "before": [
+        646,
+        456
+      ],
+      "source": "res://assets/forest/tree_1.png",
+      "target": "res://assets/16x16/forest/tree_1.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/trees_1.png",
+      "target": "res://assets/16x16/forest/trees_1.png"
+    },
+    {
+      "after": [
+        804,
+        600
+      ],
+      "before": [
+        1608,
+        1200
+      ],
+      "source": "res://assets/forest/trees_2.png",
+      "target": "res://assets/16x16/forest/trees_2.png"
+    },
+    {
+      "after": [
+        64,
+        16
+      ],
+      "before": [
+        128,
+        32
+      ],
+      "source": "res://assets/player/player_idle.png",
+      "target": "res://assets/16x16/player/player_idle.png"
+    },
+    {
+      "after": [
+        16,
+        16
+      ],
+      "before": [
+        32,
+        32
+      ],
+      "source": "res://assets/player/player_sprite.png",
+      "target": "res://assets/16x16/player/player_sprite.png"
+    },
+    {
+      "after": [
+        76,
+        19
+      ],
+      "before": [
+        152,
+        38
+      ],
+      "source": "res://assets/player/player_walk.png",
+      "target": "res://assets/16x16/player/player_walk.png"
+    },
+    {
+      "after": [
+        48,
+        16
+      ],
+      "before": [
+        96,
+        32
+      ],
+      "source": "res://assets/player/rocket.png",
+      "target": "res://assets/16x16/player/rocket.png"
+    },
+    {
+      "after": [
+        64,
+        64
+      ],
+      "before": [
+        128,
+        128
+      ],
+      "source": "res://assets/tilesets/forest_background_1.png",
+      "target": "res://assets/16x16/tilesets/forest_background_1.png"
+    },
+    {
+      "after": [
+        224,
+        64
+      ],
+      "before": [
+        448,
+        128
+      ],
+      "source": "res://assets/tilesets/forest_ground.png",
+      "target": "res://assets/16x16/tilesets/forest_ground.png"
+    },
+    {
+      "after": [
+        96,
+        96
+      ],
+      "before": [
+        192,
+        192
+      ],
+      "source": "res://assets/tilesets/lightning_tile.png",
+      "target": "res://assets/16x16/tilesets/lightning_tile.png"
+    },
+    {
+      "after": [
+        16,
+        16
+      ],
+      "before": [
+        32,
+        32
+      ],
+      "source": "res://assets/tilesets/map_limit.png",
+      "target": "res://assets/16x16/tilesets/map_limit.png"
+    },
+    {
+      "after": [
+        208,
+        64
+      ],
+      "before": [
+        416,
+        128
+      ],
+      "source": "res://assets/tilesets/mushroom_caves_ground.png",
+      "target": "res://assets/16x16/tilesets/mushroom_caves_ground.png"
+    },
+    {
+      "after": [
+        208,
+        64
+      ],
+      "before": [
+        416,
+        128
+      ],
+      "source": "res://assets/tilesets/place_holder_ground.png",
+      "target": "res://assets/16x16/tilesets/place_holder_ground.png"
+    },
+    {
+      "after": [
+        224,
+        64
+      ],
+      "before": [
+        448,
+        128
+      ],
+      "source": "res://assets/tilesets/prison_ground.png",
+      "target": "res://assets/16x16/tilesets/prison_ground.png"
+    },
+    {
+      "after": [
+        160,
+        240
+      ],
+      "before": [
+        320,
+        480
+      ],
+      "source": "res://assets/tilesets/prison_wall.png",
+      "target": "res://assets/16x16/tilesets/prison_wall.png"
+    },
+    {
+      "after": [
+        208,
+        64
+      ],
+      "before": [
+        416,
+        128
+      ],
+      "source": "res://assets/tilesets/rock_tileset.png",
+      "target": "res://assets/16x16/tilesets/rock_tileset.png"
+    },
+    {
+      "after": [
+        32,
+        96
+      ],
+      "before": [
+        64,
+        192
+      ],
+      "source": "res://assets/tilesets/root_tile.png",
+      "target": "res://assets/16x16/tilesets/root_tile.png"
+    },
+    {
+      "source": "res://assets/componentes/lab/cone_light.jpg",
+      "target": "res://assets/16x16/componentes/lab/cone_light.png",
+      "before": [
+        531,
+        612
+      ],
+      "after": [
+        266,
+        306
+      ]
+    }
+  ],
+  "astronaut": {
+    "tool": "built-in image_gen",
+    "idle": "res://assets/16x16/player/player_idle.png",
+    "walk": "res://assets/16x16/player/player_walk.png",
+    "processing": "Sprite cells extracted, resized to native 16px idle and 19px walk frames (half of original 32px/38px), quantized to a six-color palette with binary transparent alpha.",
+    "prompts": [
+      "Create a production pixel-art sprite sheet for a Godot game being migrated from 32px tiles to 16px tiles. Reference images show the existing tiny astronaut: dark near-black large helmet, pale blue-grey rim, small white-grey spacesuit, tiny orange/brown accent, facing RIGHT. Preserve this exact simple existing design and palette, no redesign. One transparent sheet ONLY, logical size 128 x 64 pixels, displayed enlarged using nearest-neighbor if needed. Strict grid: 4 equal columns and 2 equal rows, each logical cell 32x32. Top row: four 16x16 idle astronaut animation frames with almost identical pose, centered inside each cell. Bottom row: four 16x16 walking astronaut animation frames, facing right. Crisp single-pixel outline and deliberately sparse pixel clusters, no antialiasing, no gradients, no text, no shadows, no extra props. All eight sprites centered exactly in their cells and identical body height. The astronaut holds no rocket in these body sprites because the game renders its rocket separately. Keep the head/body proportions of the first reference image.",
+      "Edit this sprite sheet into a usable TRANSPARENT PNG sprite sheet. REMOVE ALL white background, shadows, square cell boundaries, floor and all photography effects. Retain ONLY the eight astronaut silhouettes with sharp edges and actual transparent alpha outside silhouettes. Retain exact regular 4 columns by 2 rows cell arrangement, same framing. Preserve each astronaut design and walking poses. All colors flat solid pixel art with a 6 color palette: near-black helmet/outline, dark blue helmet, pale gray helmet rim, medium gray suit, white suit highlight, small orange glove and boot accents. No antialiasing, gradients or shadows. This is a game sprite sheet, not a photograph or illustration of sprites. Preserve the central vertical alignment and proportions of all eight characters. Genuine transparent alpha mandatory."
+    ]
+  },
+  "other_art": "Native half-resolution PNG variants of original artwork, nearest-neighbor sampling preserving palette and frame layout.",
+  "existing_runtime_messages": [
+    "Missing limit targets in some scenes",
+    "Convex polygon decomposition failures in two existing scenes"
+  ],
+  "cleanup": {
+    "removed_source_assets": 55,
+    "removed_import_files": 53,
+    "original_source_paths_in_manifest": "Historical provenance only; old source files were deleted at user request.",
+    "retained": "Native 16x16 assets, converted TileSet resources, and unchanged lab_ground.png",
+    "scenes_loaded_after_cleanup": 44,
+    "pack_export_after_cleanup": "passed"
+  }
+}
