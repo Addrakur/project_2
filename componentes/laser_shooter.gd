@@ -2,12 +2,19 @@
 extends LaserBeam
 
 # Compatibility for existing level instances. New levels can use laser.tscn.
+## Referência antiga ao primeiro marcador; é transferida para origin_a para manter as fases existentes compatíveis.
 @export var laser_origin_a: Marker2D
+## Referência antiga ao segundo marcador; é transferida para origin_b para manter as fases existentes compatíveis.
 @export var laser_origin_b: Marker2D
+## Tempo ligado do sistema antigo, em segundos. Converte-se em on_time, com mínimo efetivo de 0,1 segundo.
 @export var laser_time_on: float = 2.0
+## Intervalo desligado do sistema antigo, em segundos. Converte-se em off_time, com mínimo efetivo de 0,1 segundo.
 @export var laser_cooldown: float = 2.0
+## Espera inicial antiga, em segundos. Converte-se em initial_delay, com mínimo efetivo de 0,1 segundo.
 @export var laser_start_delay: float = 0.0
+## Polígono externo do sistema antigo. É desativado durante o jogo porque o novo laser calcula sua própria colisão.
 @export var laser_collision: CollisionPolygon2D
+## Multiplicador antigo da velocidade do aviso. A duração convertida é 2 dividido por este valor; valores não positivos usam 1.
 @export var turning_on_speed: float = 1.0
 
 func _ready() -> void:
@@ -27,10 +34,12 @@ func _ready() -> void:
 		$EmitterA.hide()
 		$EmitterB.hide()
 
+## time: Instante efetivo em segundos usado para consultar o ciclo.
 func sample_phase(time: float) -> Phase:
 	if time < initial_delay:
 		return super.sample_phase(time)
 	return super.sample_phase(time + off_time)
 
+## time: Instante efetivo em segundos usado para consultar o ciclo.
 func sample_warning(time: float) -> float:
 	return super.sample_warning(time + off_time)

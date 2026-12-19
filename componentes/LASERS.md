@@ -17,15 +17,21 @@ Testes repetíveis, executados a partir da pasta do projeto:
 ```text
 godot --headless --path . --script res://componentes/tests/laser_behavior_checks.gd
 godot --headless --path . --script res://componentes/tests/laser_patterns_checks.gd
+godot --headless --path . --script res://componentes/tests/laser_persistence_checks.gd
 ```
 
 O segundo teste acompanha vários ciclos reais de física e os contatos do
 astronauta, além de conferir a sincronização, a sequência e os obstáculos móveis.
+O terceiro salva e reabre a demonstração três vezes e confere se os marcadores
+e as instâncias editáveis foram preservados.
 
 ## Laser independente
 
 1. Instancie `componentes/laser.tscn` dentro da `screen_N` correspondente.
-2. Mova os marcadores `Start` e `End` para posicionar os dois emissores.
+2. Para mover os marcadores `Start` e `End`, habilite **Editable Children**
+   (Filhos editáveis) na instância do laser e posicione os dois emissores.
+   Ao editar lasers dentro de uma instância de grupo, habilite essa opção no
+   grupo também. Isso preserva os ajustes dos marcadores ao salvar a cena.
 3. Configure `Off Time`, `Warning Time` e `On Time` no Inspector.
 
 O feixe sai das duas extremidades. Paredes, portas fechadas e plataformas

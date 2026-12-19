@@ -1364,6 +1364,17 @@ default_checkpoint = NodePath("2_1")
 moving_objs_animation = [NodePath("plat_group_1/AnimationPlayer")]
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
+[node name="screen_changer_2_1" parent="ScreenManager/screen_2" node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("10_apxjo")]
+screen_manager = NodePath("../..")
+new_screen = NodePath("../../screen_1")
+old_screen = NodePath("..")
+door_shape = NodePath("Polygon2D")
+checkpoint = NodePath("../../screen_1/1_2")
+
+[node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_2/screen_changer_2_1"]
+visible = false
+polygon = PackedVector2Array(832, -280, 880, -280, 880, -264, 832, -264)
+
 [node name="2" type="Node2D" parent="ScreenManager/screen_2" unique_id=2067198852 node_paths=PackedStringArray("follow_target", "follow_path")]
 top_level = true
 position = Vector2(856, -776)

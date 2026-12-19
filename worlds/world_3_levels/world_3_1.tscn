@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bkhgk7hulyh0o"]
+
+[ext_resource type="Script" uid="uid://bnvqoglkbsle4" path="res://worlds/world.gd" id="1_7flgd"]
+[ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="2_rks5q"]
+[ext_resource type="TileSet" uid="uid://cjnmb0mcxq6kp" path="res://assets/16x16/themes/contencao_ia.tres" id="3_rks5q"]
+[ext_resource type="Script" uid="uid://cmnl8rde72dq3" path="res://screen_manager/screen_manager.gd" id="3_uouty"]
+[ext_resource type="Script" uid="uid://c6q8tsrrnwhev" path="res://screen_manager/screen.gd" id="4_s0etf"]
+[ext_resource type="TileSet" uid="uid://tf1gt216nwwj" path="res://assets/16x16/themes/estufa.tres" id="6_n6pj3"]
+[ext_resource type="TileSet" path="res://assets/16x16/themes/usina.tres" id="7_jqp7m"]
+
+[node name="world_3_1" type="Node2D" unique_id=975585937]
+script = ExtResource("1_7flgd")
+metadata/_custom_type_script = "uid://bnvqoglkbsle4"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1684696930]
+physics_interpolation_mode = 1
+position = Vector2(264, -520)
+zoom = Vector2(1.2, 1.2)
+process_callback = 0
+editor_draw_limits = true
+
+[node name="PhantomCameraHost" type="Node" parent="Camera2D" unique_id=1419950019]
+process_priority = 300
+process_physics_priority = 300
+script = ExtResource("2_rks5q")
+metadata/_custom_type_script = "uid://bd046eokvcnu2"
+
+[node name="ScreenManager" type="Node2D" parent="." unique_id=1234008343]
+script = ExtResource("3_uouty")
+metadata/_custom_type_script = "uid://cmnl8rde72dq3"
+
+[node name="screen_0" type="Node2D" parent="ScreenManager" unique_id=357922664]
+script = ExtResource("4_s0etf")
+metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
+
+[node name="objs" type="Node2D" parent="." unique_id=995648044]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="objs" unique_id=795205378]
+tile_set = ExtResource("3_rks5q")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="objs" unique_id=1701417931]
+tile_set = ExtResource("6_n6pj3")
+
+[node name="TileMapLayer3" type="TileMapLayer" parent="objs" unique_id=1994092755]
+tile_set = ExtResource("7_jqp7m")

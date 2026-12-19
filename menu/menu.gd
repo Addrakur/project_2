@@ -21,3 +21,15 @@ func _on_2_1_pressed() -> void:
 
 func _on_2_2_pressed() -> void:
 	get_tree().change_scene_to_file("uid://id7nbtb2r8g")
+
+
+func _on_2_3_pressed() -> void:
+	get_tree().change_scene_to_file("uid://drd56j2a4i2uj")
+
+
+func _on_2_4_pressed() -> void:
+	get_tree().change_scene_to_file("uid://cwmi0pcpo0i5y")
+
+
+func _on_2_5_pressed() -> void:
+	get_tree().change_scene_to_file("uid://bxa6px8thdhx8")

@@ -69,6 +69,30 @@ offset_right = 130.0
 offset_bottom = 127.0
 text = "2-2"
 
+[node name="2_3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 96.0
+offset_right = 194.0
+offset_bottom = 127.0
+text = "2-3"
+
+[node name="2_4" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 96.0
+offset_right = 258.0
+offset_bottom = 127.0
+text = "2-4"
+
+[node name="2_5" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 288.0
+offset_top = 96.0
+offset_right = 322.0
+offset_bottom = 127.0
+text = "2-5"
+
 [connection signal="pressed" from="Control/1_1" to="." method="_on_1_1_pressed"]
 [connection signal="pressed" from="Control/1_2" to="." method="_on_1_2_pressed"]
 [connection signal="pressed" from="Control/1_3" to="." method="_on_1_3_pressed"]
@@ -76,3 +100,9 @@ text = "2-2"
 [connection signal="pressed" from="Control/1_5" to="." method="_on_1_5_pressed"]
 [connection signal="pressed" from="Control/2_1" to="." method="_on_2_1_pressed"]
 [connection signal="pressed" from="Control/2_2" to="." method="_on_2_2_pressed"]
+
+[connection signal="pressed" from="Control/2_3" to="." method="_on_2_3_pressed"]
+
+[connection signal="pressed" from="Control/2_4" to="." method="_on_2_4_pressed"]
+
+[connection signal="pressed" from="Control/2_5" to="." method="_on_2_5_pressed"]

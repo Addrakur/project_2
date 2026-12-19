@@ -20,6 +20,8 @@
 [ext_resource type="PackedScene" uid="uid://bc0h52fcbkhl2" path="res://componentes/level_select.tscn" id="16_40mqc"]
 [ext_resource type="PackedScene" uid="uid://cwejeh6yahf8j" path="res://componentes/screen_select_button.tscn" id="17_8jvfq"]
 
+[ext_resource type="PackedScene" uid="uid://cckpemnvqsmct" path="res://screen_manager/screen_changer.tscn" id="screen_transition"]
+
 [sub_resource type="Resource" id="Resource_np80s"]
 script = ExtResource("6_470js")
 duration = 0.5
@@ -3640,6 +3642,20 @@ default_checkpoint = NodePath("0_1")
 doors = [NodePath("door_1"), NodePath("door_2")]
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
+[node name="screen_changer_0_1" parent="ScreenManager/screen_0" node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("screen_transition")]
+screen_manager = NodePath("../..")
+new_screen = NodePath("../../screen_1")
+old_screen = NodePath("..")
+door_shape = NodePath("Polygon2D")
+checkpoint = NodePath("../../screen_1/1_1")
+
+[node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_0/screen_changer_0_1"]
+visible = false
+polygon = PackedVector2Array(536, -96, 552, -96, 552, -32, 536, -32)
+
+[node name="0_2" type="Marker2D" parent="ScreenManager/screen_0"]
+position = Vector2(504, -40)
+
 [node name="0" type="Node2D" parent="ScreenManager/screen_0" unique_id=974141482]
 position = Vector2(264, -152)
 script = ExtResource("5_tsdqa")
@@ -4236,6 +4252,31 @@ default_checkpoint = NodePath("1_1")
 doors = [NodePath("door_1"), NodePath("door_2")]
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
 
+[node name="screen_changer_1_2" parent="ScreenManager/screen_1" node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("screen_transition")]
+screen_manager = NodePath("../..")
+new_screen = NodePath("../../screen_2")
+old_screen = NodePath("..")
+door_shape = NodePath("Polygon2D")
+checkpoint = NodePath("../../screen_2/2_1")
+
+[node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_1/screen_changer_1_2"]
+visible = false
+polygon = PackedVector2Array(1072, -160, 1088, -160, 1088, -96, 1072, -96)
+
+[node name="screen_changer_1_0" parent="ScreenManager/screen_1" node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("screen_transition")]
+screen_manager = NodePath("../..")
+new_screen = NodePath("../../screen_0")
+old_screen = NodePath("..")
+door_shape = NodePath("Polygon2D")
+checkpoint = NodePath("../../screen_0/0_2")
+
+[node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_1/screen_changer_1_0"]
+visible = false
+polygon = PackedVector2Array(504, -96, 520, -96, 520, -32, 504, -32)
+
+[node name="1_2" type="Marker2D" parent="ScreenManager/screen_1"]
+position = Vector2(1048, -104)
+
 [node name="1" type="Node2D" parent="ScreenManager/screen_1" unique_id=659260599]
 position = Vector2(800, 0)
 script = ExtResource("5_tsdqa")
@@ -4371,6 +4412,17 @@ camera = NodePath("2")
 default_checkpoint = NodePath("2_1")
 doors = [NodePath("door_1"), NodePath("door_2")]
 metadata/_custom_type_script = "uid://c6q8tsrrnwhev"
+
+[node name="screen_changer_2_1" parent="ScreenManager/screen_2" node_paths=PackedStringArray("screen_manager", "new_screen", "old_screen", "door_shape", "checkpoint") instance=ExtResource("screen_transition")]
+screen_manager = NodePath("../..")
+new_screen = NodePath("../../screen_1")
+old_screen = NodePath("..")
+door_shape = NodePath("Polygon2D")
+checkpoint = NodePath("../../screen_1/1_2")
+
+[node name="Polygon2D" type="Polygon2D" parent="ScreenManager/screen_2/screen_changer_2_1"]
+visible = false
+polygon = PackedVector2Array(1040, -160, 1056, -160, 1056, -96, 1040, -96)
 
 [node name="2" type="Node2D" parent="ScreenManager/screen_2" unique_id=1329571325]
 position = Vector2(1336, -200)
